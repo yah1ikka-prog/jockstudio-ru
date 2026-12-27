@@ -1,0 +1,1081 @@
+{
+ "name": "SaveLoad App",
+ "size": [
+  2048,
+  1024
+ ],
+ "paragraphs": [
+  {
+   "id": 0,
+   "box": [
+    1402,
+    22,
+    1564,
+    46
+   ],
+   "n_lines": 1,
+   "line_h": 24.0,
+   "pitch": null,
+   "color": "cyan",
+   "text": "SaveDetails",
+   "lines": [
+    {
+     "box": [
+      1402,
+      22,
+      1564,
+      46
+     ],
+     "text": "SaveDetails",
+     "score": 0.87
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "box": [
+    176,
+    23,
+    1124,
+    126
+   ],
+   "n_lines": 3,
+   "line_h": 27.7,
+   "pitch": 37.5,
+   "color": "white",
+   "text": "Time for a break or just looking to record your progress before a big moment? Perhaps you're looking to continue where you last stopped or want to make a different choice from a scene? The [c]Save / Load App[/c] is the perfect record-keeping app!",
+   "lines": [
+    {
+     "box": [
+      179,
+      23,
+      1124,
+      50
+     ],
+     "text": "Time for a break or just looking to record your progress before a big moment? Perhaps",
+     "score": 0.93
+    },
+    {
+     "box": [
+      177,
+      60,
+      1124,
+      88
+     ],
+     "text": "you're looking to continue where you last stopped or want to make a different choice from",
+     "score": 0.93
+    },
+    {
+     "box": [
+      176,
+      98,
+      863,
+      126
+     ],
+     "text": "a scene? The Save / Load App is the perfect record-keeping app!",
+     "score": 0.92
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "box": [
+    1359,
+    88,
+    2016,
+    142
+   ],
+   "n_lines": 2,
+   "line_h": 23.0,
+   "pitch": 31.0,
+   "color": "white",
+   "text": "ShowsyouSaveFiledetails,includingthenameofthechosen save slot, date of the save, an icon to indicate which character",
+   "lines": [
+    {
+     "box": [
+      1361,
+      88,
+      2016,
+      111
+     ],
+     "text": "ShowsyouSaveFiledetails,includingthenameofthechosen",
+     "score": 0.95
+    },
+    {
+     "box": [
+      1359,
+      119,
+      2011,
+      142
+     ],
+     "text": "save slot, date of the save, an icon to indicate which character",
+     "score": 0.88
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "box": [
+    1359,
+    178,
+    1570,
+    204
+   ],
+   "n_lines": 1,
+   "line_h": 26.0,
+   "pitch": null,
+   "color": "white",
+   "text": "your game stopped.",
+   "lines": [
+    {
+     "box": [
+      1359,
+      178,
+      1570,
+      204
+     ],
+     "text": "your game stopped.",
+     "score": 0.84
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "box": [
+    119,
+    291,
+    171,
+    321
+   ],
+   "n_lines": 1,
+   "line_h": 30.0,
+   "pitch": null,
+   "color": "cyan",
+   "text": "iii",
+   "lines": [
+    {
+     "box": [
+      119,
+      291,
+      171,
+      321
+     ],
+     "text": "iii",
+     "score": 0.58
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "box": [
+    934,
+    311,
+    972,
+    325
+   ],
+   "n_lines": 1,
+   "line_h": 14.0,
+   "pitch": null,
+   "color": "white",
+   "text": "ORACLE",
+   "lines": [
+    {
+     "box": [
+      934,
+      311,
+      972,
+      325
+     ],
+     "text": "ORACLE",
+     "score": 0.74
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "box": [
+    1528,
+    321,
+    1559,
+    332
+   ],
+   "n_lines": 1,
+   "line_h": 11.0,
+   "pitch": null,
+   "color": "white",
+   "text": "NOV 30",
+   "lines": [
+    {
+     "box": [
+      1528,
+      321,
+      1559,
+      332
+     ],
+     "text": "NOV 30",
+     "score": 0.83
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "box": [
+    1755,
+    331,
+    1986,
+    363
+   ],
+   "n_lines": 1,
+   "line_h": 32.0,
+   "pitch": null,
+   "color": "cyan",
+   "text": "Save File Options",
+   "lines": [
+    {
+     "box": [
+      1755,
+      331,
+      1986,
+      363
+     ],
+     "text": "Save File Options",
+     "score": 0.88
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "box": [
+    961,
+    344,
+    1109,
+    367
+   ],
+   "n_lines": 1,
+   "line_h": 23.0,
+   "pitch": null,
+   "color": "white",
+   "text": "SAVE/ LOAD",
+   "lines": [
+    {
+     "box": [
+      961,
+      344,
+      1109,
+      367
+     ],
+     "text": "SAVE/ LOAD",
+     "score": 0.87
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "box": [
+    60,
+    347,
+    337,
+    387
+   ],
+   "n_lines": 2,
+   "line_h": 20.5,
+   "pitch": 19.0,
+   "color": "cyan",
+   "text": "Note-thisfeatureisnotavailable in the Jock Studio Demo.",
+   "lines": [
+    {
+     "box": [
+      61,
+      347,
+      337,
+      367
+     ],
+     "text": "Note-thisfeatureisnotavailable",
+     "score": 0.94
+    },
+    {
+     "box": [
+      60,
+      366,
+      261,
+      387
+     ],
+     "text": "in the Jock Studio Demo.",
+     "score": 0.91
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "box": [
+    1346,
+    376,
+    1380,
+    387
+   ],
+   "n_lines": 1,
+   "line_h": 11.0,
+   "pitch": null,
+   "color": "white",
+   "text": "fock Studio",
+   "lines": [
+    {
+     "box": [
+      1346,
+      376,
+      1380,
+      387
+     ],
+     "text": "fock Studio",
+     "score": 0.79
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "box": [
+    1012,
+    377,
+    1057,
+    391
+   ],
+   "n_lines": 1,
+   "line_h": 14.0,
+   "pitch": null,
+   "color": "white",
+   "text": "Jock studio",
+   "lines": [
+    {
+     "box": [
+      1012,
+      377,
+      1057,
+      391
+     ],
+     "text": "Jock studio",
+     "score": 0.8
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "box": [
+    1713,
+    394,
+    1986,
+    539
+   ],
+   "n_lines": 5,
+   "line_h": 26.0,
+   "pitch": 28.5,
+   "color": "white",
+   "text": "These buttons allowyou to [c]Save or Load[/c] a game, rename the [c]Save Slot,[/c] or delete an existing save. APlease note-deleting",
+   "lines": [
+    {
+     "box": [
+      1714,
+      394,
+      1970,
+      418
+     ],
+     "text": "These buttons allowyou",
+     "score": 0.87
+    },
+    {
+     "box": [
+      1713,
+      422,
+      1966,
+      448
+     ],
+     "text": "to Save or Load a game,",
+     "score": 0.9
+    },
+    {
+     "box": [
+      1714,
+      454,
+      1976,
+      477
+     ],
+     "text": "rename the Save Slot, or",
+     "score": 0.85
+    },
+    {
+     "box": [
+      1714,
+      482,
+      1960,
+      508
+     ],
+     "text": "delete an existing save.",
+     "score": 0.9
+    },
+    {
+     "box": [
+      1726,
+      508,
+      1986,
+      539
+     ],
+     "text": "APlease note-deleting",
+     "score": 0.88
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "box": [
+    657,
+    439,
+    739,
+    456
+   ],
+   "n_lines": 1,
+   "line_h": 17.0,
+   "pitch": null,
+   "color": "white",
+   "text": "Select Color",
+   "lines": [
+    {
+     "box": [
+      657,
+      439,
+      739,
+      456
+     ],
+     "text": "Select Color",
+     "score": 0.87
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "box": [
+    957,
+    475,
+    974,
+    487
+   ],
+   "n_lines": 1,
+   "line_h": 12.0,
+   "pitch": null,
+   "color": "white",
+   "text": "84",
+   "lines": [
+    {
+     "box": [
+      957,
+      475,
+      974,
+      487
+     ],
+     "text": "84",
+     "score": 0.67
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "box": [
+    1095,
+    475,
+    1111,
+    486
+   ],
+   "n_lines": 1,
+   "line_h": 11.0,
+   "pitch": null,
+   "color": "white",
+   "text": "86",
+   "lines": [
+    {
+     "box": [
+      1095,
+      475,
+      1111,
+      486
+     ],
+     "text": "86",
+     "score": 0.66
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "box": [
+    1028,
+    477,
+    1042,
+    485
+   ],
+   "n_lines": 1,
+   "line_h": 8.0,
+   "pitch": null,
+   "color": "white",
+   "text": "85",
+   "lines": [
+    {
+     "box": [
+      1028,
+      477,
+      1042,
+      485
+     ],
+     "text": "85",
+     "score": 0.64
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "box": [
+    1269,
+    504,
+    1352,
+    537
+   ],
+   "n_lines": 2,
+   "line_h": 17.0,
+   "pitch": 16.0,
+   "color": "white",
+   "text": "SaveName Save Date",
+   "lines": [
+    {
+     "box": [
+      1270,
+      504,
+      1352,
+      521
+     ],
+     "text": "SaveName",
+     "score": 0.87
+    },
+    {
+     "box": [
+      1269,
+      520,
+      1324,
+      537
+     ],
+     "text": "Save Date",
+     "score": 0.85
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "box": [
+    1713,
+    542,
+    1972,
+    565
+   ],
+   "n_lines": 1,
+   "line_h": 23.0,
+   "pitch": null,
+   "color": "white",
+   "text": "saves [c]cannot be undone.[/c]",
+   "lines": [
+    {
+     "box": [
+      1713,
+      542,
+      1972,
+      565
+     ],
+     "text": "saves cannot be undone.",
+     "score": 0.84
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "box": [
+    958,
+    550,
+    974,
+    562
+   ],
+   "n_lines": 1,
+   "line_h": 12.0,
+   "pitch": null,
+   "color": "white",
+   "text": "87",
+   "lines": [
+    {
+     "box": [
+      958,
+      550,
+      974,
+      562
+     ],
+     "text": "87",
+     "score": 0.61
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "box": [
+    1026,
+    550,
+    1044,
+    562
+   ],
+   "n_lines": 1,
+   "line_h": 12.0,
+   "pitch": null,
+   "color": "white",
+   "text": "88",
+   "lines": [
+    {
+     "box": [
+      1026,
+      550,
+      1044,
+      562
+     ],
+     "text": "88",
+     "score": 0.65
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "box": [
+    210,
+    557,
+    420,
+    587
+   ],
+   "n_lines": 1,
+   "line_h": 30.0,
+   "pitch": null,
+   "color": "cyan",
+   "text": "Save Slot Pages",
+   "lines": [
+    {
+     "box": [
+      210,
+      557,
+      420,
+      587
+     ],
+     "text": "Save Slot Pages",
+     "score": 0.85
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "box": [
+    175,
+    620,
+    411,
+    676
+   ],
+   "n_lines": 2,
+   "line_h": 27.5,
+   "pitch": 28.0,
+   "color": "white",
+   "text": "Each page has [c]15 selectable Save Slots,[/c]",
+   "lines": [
+    {
+     "box": [
+      178,
+      620,
+      363,
+      647
+     ],
+     "text": "Each page has 15",
+     "score": 0.87
+    },
+    {
+     "box": [
+      175,
+      648,
+      411,
+      676
+     ],
+     "text": "selectable Save Slots,",
+     "score": 0.86
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "box": [
+    1658,
+    671,
+    1749,
+    701
+   ],
+   "n_lines": 1,
+   "line_h": 30.0,
+   "pitch": null,
+   "color": "cyan",
+   "text": "Legend",
+   "lines": [
+    {
+     "box": [
+      1658,
+      671,
+      1749,
+      701
+     ],
+     "text": "Legend",
+     "score": 0.8
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "box": [
+    178,
+    682,
+    399,
+    702
+   ],
+   "n_lines": 1,
+   "line_h": 20.0,
+   "pitch": null,
+   "color": "white",
+   "text": "andallslotsmustbe",
+   "lines": [
+    {
+     "box": [
+      178,
+      682,
+      399,
+      702
+     ],
+     "text": "andallslotsmustbe",
+     "score": 0.88
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "box": [
+    961,
+    700,
+    971,
+    709
+   ],
+   "n_lines": 1,
+   "line_h": 9.0,
+   "pitch": null,
+   "color": "white",
+   "text": "13",
+   "lines": [
+    {
+     "box": [
+      961,
+      700,
+      971,
+      709
+     ],
+     "text": "13",
+     "score": 0.66
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "box": [
+    1098,
+    701,
+    1107,
+    709
+   ],
+   "n_lines": 1,
+   "line_h": 8.0,
+   "pitch": null,
+   "color": "white",
+   "text": "15",
+   "lines": [
+    {
+     "box": [
+      1098,
+      701,
+      1107,
+      709
+     ],
+     "text": "15",
+     "score": 0.5
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "box": [
+    176,
+    707,
+    405,
+    767
+   ],
+   "n_lines": 2,
+   "line_h": 28.0,
+   "pitch": 33.0,
+   "color": "white",
+   "text": "filled before enabling the next page.",
+   "lines": [
+    {
+     "box": [
+      176,
+      707,
+      405,
+      736
+     ],
+     "text": "filled before enabling",
+     "score": 0.86
+    },
+    {
+     "box": [
+      176,
+      740,
+      328,
+      767
+     ],
+     "text": "the next page.",
+     "score": 0.81
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "box": [
+    1759,
+    740,
+    1829,
+    760
+   ],
+   "n_lines": 1,
+   "line_h": 20.0,
+   "pitch": null,
+   "color": "white",
+   "text": "Rename",
+   "lines": [
+    {
+     "box": [
+      1759,
+      740,
+      1829,
+      760
+     ],
+     "text": "Rename",
+     "score": 0.78
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "box": [
+    1217,
+    771,
+    1273,
+    792
+   ],
+   "n_lines": 1,
+   "line_h": 21.0,
+   "pitch": null,
+   "color": "white",
+   "text": "Save",
+   "lines": [
+    {
+     "box": [
+      1217,
+      771,
+      1273,
+      792
+     ],
+     "text": "Save",
+     "score": 0.79
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "box": [
+    1308,
+    771,
+    1360,
+    792
+   ],
+   "n_lines": 1,
+   "line_h": 21.0,
+   "pitch": null,
+   "color": "cyan",
+   "text": "Load",
+   "lines": [
+    {
+     "box": [
+      1308,
+      771,
+      1360,
+      792
+     ],
+     "text": "Load",
+     "score": 0.8
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "box": [
+    1019,
+    776,
+    1048,
+    790
+   ],
+   "n_lines": 1,
+   "line_h": 14.0,
+   "pitch": null,
+   "color": "white",
+   "text": "1abed",
+   "lines": [
+    {
+     "box": [
+      1019,
+      776,
+      1048,
+      790
+     ],
+     "text": "1abed",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "box": [
+    855,
+    782,
+    908,
+    820
+   ],
+   "n_lines": 1,
+   "line_h": 38.0,
+   "pitch": null,
+   "color": "white",
+   "text": "55",
+   "lines": [
+    {
+     "box": [
+      855,
+      782,
+      908,
+      820
+     ],
+     "text": "55",
+     "score": 0.66
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "box": [
+    482,
+    830,
+    578,
+    877
+   ],
+   "n_lines": 1,
+   "line_h": 47.0,
+   "pitch": null,
+   "color": "cyan",
+   "text": "555",
+   "lines": [
+    {
+     "box": [
+      482,
+      830,
+      578,
+      877
+     ],
+     "text": "555",
+     "score": 0.56
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "box": [
+    1761,
+    865,
+    1889,
+    882
+   ],
+   "n_lines": 1,
+   "line_h": 17.0,
+   "pitch": null,
+   "color": "white",
+   "text": "DeleteSaveFile",
+   "lines": [
+    {
+     "box": [
+      1761,
+      865,
+      1889,
+      882
+     ],
+     "text": "DeleteSaveFile",
+     "score": 0.81
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "box": [
+    1545,
+    883,
+    1574,
+    893
+   ],
+   "n_lines": 1,
+   "line_h": 10.0,
+   "pitch": null,
+   "color": "white",
+   "text": "Return",
+   "lines": [
+    {
+     "box": [
+      1545,
+      883,
+      1574,
+      893
+     ],
+     "text": "Return",
+     "score": 0.83
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "box": [
+    1760,
+    926,
+    1856,
+    946
+   ],
+   "n_lines": 1,
+   "line_h": 20.0,
+   "pitch": null,
+   "color": "white",
+   "text": "Back/Next",
+   "lines": [
+    {
+     "box": [
+      1760,
+      926,
+      1856,
+      946
+     ],
+     "text": "Back/Next",
+     "score": 0.8
+    }
+   ]
+  }
+ ]
+}

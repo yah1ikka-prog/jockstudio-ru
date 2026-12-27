@@ -1,0 +1,1241 @@
+{
+ "name": "Outfit Selection",
+ "size": [
+  2048,
+  1024
+ ],
+ "paragraphs": [
+  {
+   "id": 0,
+   "box": [
+    1733,
+    12,
+    1927,
+    45
+   ],
+   "n_lines": 1,
+   "line_h": 33.0,
+   "pitch": null,
+   "color": "cyan",
+   "text": "Selected Stage",
+   "lines": [
+    {
+     "box": [
+      1733,
+      12,
+      1927,
+      45
+     ],
+     "text": "Selected Stage",
+     "score": 0.89
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "box": [
+    1228,
+    27,
+    1413,
+    56
+   ],
+   "n_lines": 1,
+   "line_h": 29.0,
+   "pitch": null,
+   "color": "cyan",
+   "text": "Outfit Preview",
+   "lines": [
+    {
+     "box": [
+      1228,
+      27,
+      1413,
+      56
+     ],
+     "text": "Outfit Preview",
+     "score": 0.85
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "box": [
+    173,
+    42,
+    970,
+    105
+   ],
+   "n_lines": 2,
+   "line_h": 26.5,
+   "pitch": 37.0,
+   "color": "white",
+   "text": "Get your fashion game on with part two of the [c]Photoshoot Plan[/c] which involves choosing the clothes for your Jocks - or none at all!",
+   "lines": [
+    {
+     "box": [
+      173,
+      42,
+      970,
+      69
+     ],
+     "text": "Get your fashion game on with part two of the Photoshoot Plan which involves",
+     "score": 0.92
+    },
+    {
+     "box": [
+      174,
+      79,
+      704,
+      105
+     ],
+     "text": "choosing the clothes for your Jocks - or none at all!",
+     "score": 0.93
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "box": [
+    1686,
+    75,
+    1994,
+    130
+   ],
+   "n_lines": 2,
+   "line_h": 26.0,
+   "pitch": 28.0,
+   "color": "white",
+   "text": "See what [c]Stage[/c] you selected in the previous page,",
+   "lines": [
+    {
+     "box": [
+      1688,
+      75,
+      1889,
+      100
+     ],
+     "text": "See what Stage you",
+     "score": 0.88
+    },
+    {
+     "box": [
+      1686,
+      103,
+      1994,
+      130
+     ],
+     "text": "selected in the previous page,",
+     "score": 0.89
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "box": [
+    1180,
+    96,
+    1501,
+    178
+   ],
+   "n_lines": 3,
+   "line_h": 24.3,
+   "pitch": 29.5,
+   "color": "white",
+   "text": "Get a glimpse of what your currently selected Jock looks like in the [c]Outfit[/c] of your choice!",
+   "lines": [
+    {
+     "box": [
+      1182,
+      96,
+      1453,
+      121
+     ],
+     "text": "Get a glimpse of what your",
+     "score": 0.84
+    },
+    {
+     "box": [
+      1180,
+      125,
+      1484,
+      150
+     ],
+     "text": "currently selected Jock looks",
+     "score": 0.91
+    },
+    {
+     "box": [
+      1181,
+      155,
+      1501,
+      178
+     ],
+     "text": "like in the Outfit of your choice!",
+     "score": 0.86
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "box": [
+    1688,
+    135,
+    2003,
+    155
+   ],
+   "n_lines": 1,
+   "line_h": 20.0,
+   "pitch": null,
+   "color": "white",
+   "text": "as well as the selected variant.",
+   "lines": [
+    {
+     "box": [
+      1688,
+      135,
+      2003,
+      155
+     ],
+     "text": "as well as the selected variant.",
+     "score": 0.87
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "box": [
+    82,
+    195,
+    325,
+    224
+   ],
+   "n_lines": 1,
+   "line_h": 29.0,
+   "pitch": null,
+   "color": "cyan",
+   "text": "Character Selector",
+   "lines": [
+    {
+     "box": [
+      82,
+      195,
+      325,
+      224
+     ],
+     "text": "Character Selector",
+     "score": 0.82
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "box": [
+    1727,
+    212,
+    1915,
+    240
+   ],
+   "n_lines": 1,
+   "line_h": 28.0,
+   "pitch": null,
+   "color": "cyan",
+   "text": "Outfit Selector",
+   "lines": [
+    {
+     "box": [
+      1727,
+      212,
+      1915,
+      240
+     ],
+     "text": "Outfit Selector",
+     "score": 0.91
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "box": [
+    37,
+    260,
+    371,
+    487
+   ],
+   "n_lines": 8,
+   "line_h": 23.6,
+   "pitch": 29.1,
+   "color": "white",
+   "text": "Select each [c]Character[/c] toview theirportraits and [c]Performance[/c] Stats.Then,select an [c]Outfit[/c] for them,andtheiriconwillbe updatedtoreflectyour choice of [c]Outfit.AYou cannot proceed[/c] to the next page until all Jocks have beenassigned an Outfit!",
+   "lines": [
+    {
+     "box": [
+      37,
+      260,
+      344,
+      285
+     ],
+     "text": "Select each Character toview",
+     "score": 0.84
+    },
+    {
+     "box": [
+      37,
+      289,
+      369,
+      314
+     ],
+     "text": "theirportraits and Performance",
+     "score": 0.86
+    },
+    {
+     "box": [
+      37,
+      319,
+      355,
+      341
+     ],
+     "text": "Stats.Then,select an Outfit for",
+     "score": 0.91
+    },
+    {
+     "box": [
+      39,
+      349,
+      316,
+      369
+     ],
+     "text": "them,andtheiriconwillbe",
+     "score": 0.85
+    },
+    {
+     "box": [
+      38,
+      377,
+      371,
+      400
+     ],
+     "text": "updatedtoreflectyour choice of",
+     "score": 0.89
+    },
+    {
+     "box": [
+      37,
+      405,
+      369,
+      430
+     ],
+     "text": "Outfit.AYou cannot proceed to",
+     "score": 0.92
+    },
+    {
+     "box": [
+      37,
+      434,
+      326,
+      460
+     ],
+     "text": "the next page until all Jocks",
+     "score": 0.91
+    },
+    {
+     "box": [
+      38,
+      464,
+      339,
+      487
+     ],
+     "text": "have beenassigned an Outfit!",
+     "score": 0.86
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "box": [
+    481,
+    269,
+    584,
+    315
+   ],
+   "n_lines": 1,
+   "line_h": 46.0,
+   "pitch": null,
+   "color": "white",
+   "text": "ACE",
+   "lines": [
+    {
+     "box": [
+      481,
+      269,
+      584,
+      315
+     ],
+     "text": "ACE",
+     "score": 0.66
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "box": [
+    1680,
+    269,
+    1936,
+    496
+   ],
+   "n_lines": 8,
+   "line_h": 24.0,
+   "pitch": 28.7,
+   "color": "white",
+   "text": "A list of all available [c]Outfits[/c] for the Jocks during the Photoshoot [c]Phase.Outfits[/c] are unlocked throughout the story, and different [c]Stages[/c] have different outfits available!",
+   "lines": [
+    {
+     "box": [
+      1683,
+      269,
+      1892,
+      292
+     ],
+     "text": "A list of all available",
+     "score": 0.9
+    },
+    {
+     "box": [
+      1682,
+      298,
+      1892,
+      323
+     ],
+     "text": "Outfits for the Jocks",
+     "score": 0.85
+    },
+    {
+     "box": [
+      1683,
+      329,
+      1913,
+      352
+     ],
+     "text": "during the Photoshoot",
+     "score": 0.85
+    },
+    {
+     "box": [
+      1683,
+      357,
+      1868,
+      380
+     ],
+     "text": "Phase.Outfits are",
+     "score": 0.89
+    },
+    {
+     "box": [
+      1683,
+      387,
+      1936,
+      410
+     ],
+     "text": "unlocked throughout the",
+     "score": 0.89
+    },
+    {
+     "box": [
+      1682,
+      413,
+      1882,
+      439
+     ],
+     "text": "story, and different",
+     "score": 0.89
+    },
+    {
+     "box": [
+      1683,
+      444,
+      1904,
+      467
+     ],
+     "text": "Stages have different",
+     "score": 0.85
+    },
+    {
+     "box": [
+      1680,
+      470,
+      1856,
+      496
+     ],
+     "text": "outfits available!",
+     "score": 0.89
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "box": [
+    866,
+    275,
+    1396,
+    317
+   ],
+   "n_lines": 1,
+   "line_h": 42.0,
+   "pitch": null,
+   "color": "white",
+   "text": "PHOTOSHOOT OUTFITS",
+   "lines": [
+    {
+     "box": [
+      866,
+      275,
+      1396,
+      317
+     ],
+     "text": "PHOTOSHOOT OUTFITS",
+     "score": 0.9
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "box": [
+    500,
+    315,
+    674,
+    342
+   ],
+   "n_lines": 1,
+   "line_h": 27.0,
+   "pitch": null,
+   "color": "white",
+   "text": "ANDERSON",
+   "lines": [
+    {
+     "box": [
+      500,
+      315,
+      674,
+      342
+     ],
+     "text": "ANDERSON",
+     "score": 0.78
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "box": [
+    1384,
+    355,
+    1477,
+    369
+   ],
+   "n_lines": 1,
+   "line_h": 14.0,
+   "pitch": null,
+   "color": "white",
+   "text": "FILMING ROOM",
+   "lines": [
+    {
+     "box": [
+      1384,
+      355,
+      1477,
+      369
+     ],
+     "text": "FILMING ROOM",
+     "score": 0.89
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "box": [
+    1408,
+    378,
+    1450,
+    395
+   ],
+   "n_lines": 1,
+   "line_h": 17.0,
+   "pitch": null,
+   "color": "white",
+   "text": "COUCH",
+   "lines": [
+    {
+     "box": [
+      1408,
+      378,
+      1450,
+      395
+     ],
+     "text": "COUCH",
+     "score": 0.67
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "box": [
+    887,
+    466,
+    947,
+    483
+   ],
+   "n_lines": 1,
+   "line_h": 17.0,
+   "pitch": null,
+   "color": "white",
+   "text": "BRYCE",
+   "lines": [
+    {
+     "box": [
+      887,
+      466,
+      947,
+      483
+     ],
+     "text": "BRYCE",
+     "score": 0.75
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "box": [
+    1657,
+    545,
+    1829,
+    572
+   ],
+   "n_lines": 1,
+   "line_h": 27.0,
+   "pitch": null,
+   "color": "cyan",
+   "text": "Oracle Phone",
+   "lines": [
+    {
+     "box": [
+      1657,
+      545,
+      1829,
+      572
+     ],
+     "text": "Oracle Phone",
+     "score": 0.86
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "box": [
+    137,
+    598,
+    379,
+    624
+   ],
+   "n_lines": 1,
+   "line_h": 26.0,
+   "pitch": null,
+   "color": "cyan",
+   "text": "Selected Character",
+   "lines": [
+    {
+     "box": [
+      137,
+      598,
+      379,
+      624
+     ],
+     "text": "Selected Character",
+     "score": 0.92
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "box": [
+    1613,
+    601,
+    1998,
+    704
+   ],
+   "n_lines": 4,
+   "line_h": 22.5,
+   "pitch": 27.0,
+   "color": "white",
+   "text": "AccessyourOraclePhoneifyouneed any quick references or [c]help! Note - this feature is not available in the Jock StudioDemo.[/c]",
+   "lines": [
+    {
+     "box": [
+      1614,
+      601,
+      1998,
+      624
+     ],
+     "text": "AccessyourOraclePhoneifyouneed",
+     "score": 0.93
+    },
+    {
+     "box": [
+      1613,
+      630,
+      1914,
+      654
+     ],
+     "text": "any quick references or help!",
+     "score": 0.89
+    },
+    {
+     "box": [
+      1613,
+      665,
+      1930,
+      686
+     ],
+     "text": "Note - this feature is not available in the",
+     "score": 0.9
+    },
+    {
+     "box": [
+      1613,
+      682,
+      1758,
+      704
+     ],
+     "text": "Jock StudioDemo.",
+     "score": 0.85
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "box": [
+    89,
+    657,
+    372,
+    800
+   ],
+   "n_lines": 5,
+   "line_h": 24.4,
+   "pitch": 29.2,
+   "color": "white",
+   "text": "Displays a [c]portrait[/c] of your currently-selected character,aswellas their [c]current Performance Stats[/c] for easy reference.",
+   "lines": [
+    {
+     "box": [
+      89,
+      657,
+      358,
+      687
+     ],
+     "text": "Displays a portrait of your",
+     "score": 0.91
+    },
+    {
+     "box": [
+      90,
+      689,
+      284,
+      712
+     ],
+     "text": "currently-selected",
+     "score": 0.94
+    },
+    {
+     "box": [
+      91,
+      718,
+      358,
+      738
+     ],
+     "text": "character,aswellas their",
+     "score": 0.88
+    },
+    {
+     "box": [
+      89,
+      746,
+      372,
+      769
+     ],
+     "text": "current Performance Stats",
+     "score": 0.89
+    },
+    {
+     "box": [
+      89,
+      774,
+      285,
+      800
+     ],
+     "text": "for easy reference.",
+     "score": 0.91
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "box": [
+    1010,
+    671,
+    1070,
+    690
+   ],
+   "n_lines": 1,
+   "line_h": 19.0,
+   "pitch": null,
+   "color": "white",
+   "text": "AVAN",
+   "lines": [
+    {
+     "box": [
+      1010,
+      671,
+      1070,
+      690
+     ],
+     "text": "AVAN",
+     "score": 0.72
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "box": [
+    760,
+    673,
+    821,
+    690
+   ],
+   "n_lines": 1,
+   "line_h": 17.0,
+   "pitch": null,
+   "color": "white",
+   "text": "YUUTO",
+   "lines": [
+    {
+     "box": [
+      760,
+      673,
+      821,
+      690
+     ],
+     "text": "YUUTO",
+     "score": 0.82
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "box": [
+    888,
+    745,
+    941,
+    758
+   ],
+   "n_lines": 1,
+   "line_h": 13.0,
+   "pitch": null,
+   "color": "white",
+   "text": "ZAYNE",
+   "lines": [
+    {
+     "box": [
+      888,
+      745,
+      941,
+      758
+     ],
+     "text": "ZAYNE",
+     "score": 0.72
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "box": [
+    1160,
+    748,
+    1263,
+    771
+   ],
+   "n_lines": 1,
+   "line_h": 23.0,
+   "pitch": null,
+   "color": "white",
+   "text": "UNDIESI",
+   "lines": [
+    {
+     "box": [
+      1160,
+      748,
+      1263,
+      771
+     ],
+     "text": "UNDIESI",
+     "score": 0.82
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "box": [
+    1669,
+    769,
+    1757,
+    799
+   ],
+   "n_lines": 1,
+   "line_h": 30.0,
+   "pitch": null,
+   "color": "cyan",
+   "text": "Legend",
+   "lines": [
+    {
+     "box": [
+      1669,
+      769,
+      1757,
+      799
+     ],
+     "text": "Legend",
+     "score": 0.82
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "box": [
+    1196,
+    800,
+    1325,
+    826
+   ],
+   "n_lines": 2,
+   "line_h": 13.0,
+   "pitch": 13.0,
+   "color": "white",
+   "text": "Leave only a litte to the imagination in your undies!",
+   "lines": [
+    {
+     "box": [
+      1206,
+      800,
+      1320,
+      813
+     ],
+     "text": "Leave only a litte to the",
+     "score": 0.83
+    },
+    {
+     "box": [
+      1196,
+      813,
+      1325,
+      826
+     ],
+     "text": "imagination in your undies!",
+     "score": 0.92
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "box": [
+    1918,
+    830,
+    1970,
+    854
+   ],
+   "n_lines": 1,
+   "line_h": 24.0,
+   "pitch": null,
+   "color": "white",
+   "text": "Libido",
+   "lines": [
+    {
+     "box": [
+      1918,
+      830,
+      1970,
+      854
+     ],
+     "text": "Libido",
+     "score": 0.86
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "box": [
+    1726,
+    833,
+    1794,
+    853
+   ],
+   "n_lines": 1,
+   "line_h": 20.0,
+   "pitch": null,
+   "color": "white",
+   "text": "Stamina",
+   "lines": [
+    {
+     "box": [
+      1726,
+      833,
+      1794,
+      853
+     ],
+     "text": "Stamina",
+     "score": 0.87
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "box": [
+    802,
+    834,
+    885,
+    861
+   ],
+   "n_lines": 1,
+   "line_h": 27.0,
+   "pitch": null,
+   "color": "white",
+   "text": "BACK",
+   "lines": [
+    {
+     "box": [
+      802,
+      834,
+      885,
+      861
+     ],
+     "text": "BACK",
+     "score": 0.76
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "box": [
+    997,
+    834,
+    1077,
+    861
+   ],
+   "n_lines": 1,
+   "line_h": 27.0,
+   "pitch": null,
+   "color": "white",
+   "text": "NEXT",
+   "lines": [
+    {
+     "box": [
+      997,
+      834,
+      1077,
+      861
+     ],
+     "text": "NEXT",
+     "score": 0.75
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "box": [
+    1725,
+    889,
+    1765,
+    912
+   ],
+   "n_lines": 1,
+   "line_h": 23.0,
+   "pitch": null,
+   "color": "white",
+   "text": "Skill",
+   "lines": [
+    {
+     "box": [
+      1725,
+      889,
+      1765,
+      912
+     ],
+     "text": "Skill",
+     "score": 0.81
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "box": [
+    1917,
+    890,
+    1975,
+    913
+   ],
+   "n_lines": 1,
+   "line_h": 23.0,
+   "pitch": null,
+   "color": "white",
+   "text": "Charm",
+   "lines": [
+    {
+     "box": [
+      1917,
+      890,
+      1975,
+      913
+     ],
+     "text": "Charm",
+     "score": 0.82
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "box": [
+    517,
+    939,
+    898,
+    964
+   ],
+   "n_lines": 1,
+   "line_h": 25.0,
+   "pitch": null,
+   "color": "white",
+   "text": "Return to the Stage Selection screen.",
+   "lines": [
+    {
+     "box": [
+      517,
+      939,
+      898,
+      964
+     ],
+     "text": "Return to the Stage Selection screen.",
+     "score": 0.9
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "box": [
+    977,
+    939,
+    1506,
+    992
+   ],
+   "n_lines": 2,
+   "line_h": 23.5,
+   "pitch": 30.0,
+   "color": "white",
+   "text": "Proceed to Photoshoot Review. clickedonceallJockshavebeenassignedanoutfit!",
+   "lines": [
+    {
+     "box": [
+      977,
+      939,
+      1298,
+      963
+     ],
+     "text": "Proceed to Photoshoot Review.",
+     "score": 0.88
+    },
+    {
+     "box": [
+      978,
+      969,
+      1506,
+      992
+     ],
+     "text": "clickedonceallJockshavebeenassignedanoutfit!",
+     "score": 0.92
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "box": [
+    1320,
+    939,
+    1453,
+    964
+   ],
+   "n_lines": 1,
+   "line_h": 25.0,
+   "pitch": null,
+   "color": "white",
+   "text": "Canonlybe",
+   "lines": [
+    {
+     "box": [
+      1320,
+      939,
+      1453,
+      964
+     ],
+     "text": "Canonlybe",
+     "score": 0.84
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "box": [
+    1917,
+    949,
+    1972,
+    972
+   ],
+   "n_lines": 1,
+   "line_h": 23.0,
+   "pitch": null,
+   "color": "white",
+   "text": "Power",
+   "lines": [
+    {
+     "box": [
+      1917,
+      949,
+      1972,
+      972
+     ],
+     "text": "Power",
+     "score": 0.83
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "box": [
+    1726,
+    950,
+    1814,
+    970
+   ],
+   "n_lines": 1,
+   "line_h": 20.0,
+   "pitch": null,
+   "color": "white",
+   "text": "Resistance",
+   "lines": [
+    {
+     "box": [
+      1726,
+      950,
+      1814,
+      970
+     ],
+     "text": "Resistance",
+     "score": 0.86
+    }
+   ]
+  }
+ ]
+}

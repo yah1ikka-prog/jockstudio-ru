@@ -1,0 +1,32 @@
+CGGallery.Title: ГАЛЕРЕЯ
+ControlPanel.Load: ЗАГРУЗИТЬ
+ControlPanel.Log: ЖУРНАЛ
+ControlPanel.Save: СОХРАНИТЬ
+ControlPanel.Settings: НАСТРОЙКИ
+ControlPanel.Tips: СОВЕТЫ
+ControlPanel.Title: В МЕНЮ
+ExternalScriptsBrowser.Info: Выберите сценарий
+ExternalScriptsBrowser.Title: ВНЕШНИЕ СЦЕНАРИИ
+General.Return: НАЗАД
+Naninovel.UI.ControlPanelTitleButton.ConfirmationMessage: Точно выйти в главное меню?\nНесохранённый прогресс будет потерян.
+Naninovel.UI.GameSettingsFontDropdown.DefaultFontName: По умолчанию
+Naninovel.UI.GameSettingsFontSizeDropdown.Default: По умолчанию
+Naninovel.UI.GameSettingsFontSizeDropdown.ExtraLarge: Очень крупный
+Naninovel.UI.GameSettingsFontSizeDropdown.Large: Крупный
+Naninovel.UI.GameSettingsFontSizeDropdown.Small: Мелкий
+Naninovel.UI.GameSettingsGraphicsDropdown.GraphicOption1: Очень низкое
+Naninovel.UI.GameSettingsGraphicsDropdown.GraphicOption2: Низкое
+Naninovel.UI.GameSettingsGraphicsDropdown.GraphicOption3: Среднее
+Naninovel.UI.GameSettingsGraphicsDropdown.GraphicOption4: Высокое
+Naninovel.UI.GameSettingsGraphicsDropdown.GraphicOption5: Очень высокое
+Naninovel.UI.GameSettingsGraphicsDropdown.GraphicOption6: Ультра
+Naninovel.UI.GameSettingsScreenModeDropdown.ExclusiveFullScreen: Полный экран
+Naninovel.UI.GameSettingsScreenModeDropdown.FullScreenWindow: Окно на весь экран
+Naninovel.UI.GameSettingsScreenModeDropdown.MaximizedWindow: Развёрнутое окно
+Naninovel.UI.GameSettingsScreenModeDropdown.Windowed: В окне
+Naninovel.UI.GameSettingsSkipModeDropdown.Everything: Всё
+Naninovel.UI.GameSettingsSkipModeDropdown.ReadOnly: Только прочитанное
+Naninovel.UI.GameStateSlot.EmptySlotLabel: Пусто
+Naninovel.UI.SaveLoadMenu.DeleteSaveSlotMessage: Точно удалить это сохранение?
+Naninovel.UI.SaveLoadMenu.OverwriteSaveSlotMessage: Точно перезаписать это сохранение?
+VariableInput.Submit: ГОТОВО

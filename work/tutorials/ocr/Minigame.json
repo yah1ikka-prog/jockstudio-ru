@@ -1,0 +1,1041 @@
+{
+ "name": "Minigame",
+ "size": [
+  2048,
+  1024
+ ],
+ "paragraphs": [
+  {
+   "id": 0,
+   "box": [
+    1381,
+    38,
+    1810,
+    66
+   ],
+   "n_lines": 1,
+   "line_h": 28.0,
+   "pitch": null,
+   "color": "cyan",
+   "text": "Difficulty,Score & Shots Indicator",
+   "lines": [
+    {
+     "box": [
+      1381,
+      38,
+      1810,
+      66
+     ],
+     "text": "Difficulty,Score & Shots Indicator",
+     "score": 0.89
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "box": [
+    174,
+    40,
+    1108,
+    103
+   ],
+   "n_lines": 2,
+   "line_h": 27.5,
+   "pitch": 36.0,
+   "color": "white",
+   "text": "Time to take some sexy photos! [c]Pick your pose[/c] and get the camera ready to get snapping - the pics will be quicker depending on the [c]Difficulty[/c] you selected!",
+   "lines": [
+    {
+     "box": [
+      175,
+      40,
+      1108,
+      68
+     ],
+     "text": "Time to take some sexy photos! Pick your pose and get the camera ready to get snapping -",
+     "score": 0.93
+    },
+    {
+     "box": [
+      174,
+      76,
+      841,
+      103
+     ],
+     "text": "the pics will be quicker depending on the Difficulty you selected!",
+     "score": 0.88
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "box": [
+    1344,
+    100,
+    1962,
+    127
+   ],
+   "n_lines": 1,
+   "line_h": 27.0,
+   "pitch": null,
+   "color": "white",
+   "text": "Your [c]Score[/c] is determined by how many stars you earn in the",
+   "lines": [
+    {
+     "box": [
+      1344,
+      100,
+      1962,
+      127
+     ],
+     "text": "Your Score is determined by how many stars you earn in the",
+     "score": 0.89
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "box": [
+    1346,
+    134,
+    1948,
+    154
+   ],
+   "n_lines": 1,
+   "line_h": 20.0,
+   "pitch": null,
+   "color": "white",
+   "text": "minigame.ThemoreStarsyouearn,thebetteryourScore,",
+   "lines": [
+    {
+     "box": [
+      1346,
+      134,
+      1948,
+      154
+     ],
+     "text": "minigame.ThemoreStarsyouearn,thebetteryourScore,",
+     "score": 0.93
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "box": [
+    1341,
+    158,
+    1939,
+    243
+   ],
+   "n_lines": 3,
+   "line_h": 24.7,
+   "pitch": 31.0,
+   "color": "white",
+   "text": "and the more Performance Stats you'll earn! Additionally. youcanseehowmanysuccessfulshotsyou'vecompleted, as well as how many moreyou need to achievea [c]Star![/c]",
+   "lines": [
+    {
+     "box": [
+      1341,
+      158,
+      1938,
+      186
+     ],
+     "text": "and the more Performance Stats you'll earn! Additionally.",
+     "score": 0.87
+    },
+    {
+     "box": [
+      1343,
+      191,
+      1939,
+      214
+     ],
+     "text": "youcanseehowmanysuccessfulshotsyou'vecompleted,",
+     "score": 0.93
+    },
+    {
+     "box": [
+      1343,
+      220,
+      1899,
+      243
+     ],
+     "text": "as well as how many moreyou need to achievea Star!",
+     "score": 0.88
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "box": [
+    82,
+    192,
+    254,
+    224
+   ],
+   "n_lines": 1,
+   "line_h": 32.0,
+   "pitch": null,
+   "color": "cyan",
+   "text": "Life Indicator",
+   "lines": [
+    {
+     "box": [
+      82,
+      192,
+      254,
+      224
+     ],
+     "text": "Life Indicator",
+     "score": 0.86
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "box": [
+    37,
+    257,
+    371,
+    369
+   ],
+   "n_lines": 4,
+   "line_h": 25.0,
+   "pitch": 29.7,
+   "color": "white",
+   "text": "Each time you make a mistake; [c]you lose a life.[/c] Run out of all Lives, and the minigame will end early with the default [c]Score![/c]",
+   "lines": [
+    {
+     "box": [
+      38,
+      257,
+      358,
+      282
+     ],
+     "text": "Each time you make a mistake;",
+     "score": 0.89
+    },
+    {
+     "box": [
+      37,
+      285,
+      331,
+      311
+     ],
+     "text": "you lose a life. Run out of all",
+     "score": 0.89
+    },
+    {
+     "box": [
+      38,
+      315,
+      371,
+      341
+     ],
+     "text": "Lives, and the minigame will end",
+     "score": 0.83
+    },
+    {
+     "box": [
+      38,
+      346,
+      330,
+      369
+     ],
+     "text": "early with the default Score!",
+     "score": 0.92
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "box": [
+    867,
+    281,
+    1074,
+    298
+   ],
+   "n_lines": 1,
+   "line_h": 17.0,
+   "pitch": null,
+   "color": "white",
+   "text": "FILMINGROOM-COUCH",
+   "lines": [
+    {
+     "box": [
+      867,
+      281,
+      1074,
+      298
+     ],
+     "text": "FILMINGROOM-COUCH",
+     "score": 0.93
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "box": [
+    1082,
+    282,
+    1112,
+    296
+   ],
+   "n_lines": 1,
+   "line_h": 14.0,
+   "pitch": null,
+   "color": "white",
+   "text": "UN",
+   "lines": [
+    {
+     "box": [
+      1082,
+      282,
+      1112,
+      296
+     ],
+     "text": "UN",
+     "score": 0.66
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "box": [
+    1122,
+    282,
+    1150,
+    297
+   ],
+   "n_lines": 1,
+   "line_h": 15.0,
+   "pitch": null,
+   "color": "white",
+   "text": "IES",
+   "lines": [
+    {
+     "box": [
+      1122,
+      282,
+      1150,
+      297
+     ],
+     "text": "IES",
+     "score": 0.65
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "box": [
+    1460,
+    297,
+    1488,
+    311
+   ],
+   "n_lines": 1,
+   "line_h": 14.0,
+   "pitch": null,
+   "color": "white",
+   "text": "TIME",
+   "lines": [
+    {
+     "box": [
+      1460,
+      297,
+      1488,
+      311
+     ],
+     "text": "TIME",
+     "score": 0.75
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "box": [
+    528,
+    299,
+    558,
+    313
+   ],
+   "n_lines": 1,
+   "line_h": 14.0,
+   "pitch": null,
+   "color": "white",
+   "text": "LIVES",
+   "lines": [
+    {
+     "box": [
+      528,
+      299,
+      558,
+      313
+     ],
+     "text": "LIVES",
+     "score": 0.82
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "box": [
+    1694,
+    302,
+    1776,
+    333
+   ],
+   "n_lines": 1,
+   "line_h": 31.0,
+   "pitch": null,
+   "color": "cyan",
+   "text": "Timer",
+   "lines": [
+    {
+     "box": [
+      1694,
+      302,
+      1776,
+      333
+     ],
+     "text": "Timer",
+     "score": 0.82
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "box": [
+    1441,
+    315,
+    1501,
+    363
+   ],
+   "n_lines": 1,
+   "line_h": 48.0,
+   "pitch": null,
+   "color": "white",
+   "text": "58",
+   "lines": [
+    {
+     "box": [
+      1441,
+      315,
+      1501,
+      363
+     ],
+     "text": "58",
+     "score": 0.67
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "box": [
+    1655,
+    367,
+    1954,
+    450
+   ],
+   "n_lines": 3,
+   "line_h": 23.0,
+   "pitch": 30.0,
+   "color": "white",
+   "text": "How long the minigame runs for.AWhenthetimer runs out, [c]the game is over![/c]",
+   "lines": [
+    {
+     "box": [
+      1657,
+      367,
+      1954,
+      390
+     ],
+     "text": "How long the minigame runs",
+     "score": 0.86
+    },
+    {
+     "box": [
+      1656,
+      397,
+      1898,
+      420
+     ],
+     "text": "for.AWhenthetimer",
+     "score": 0.89
+    },
+    {
+     "box": [
+      1655,
+      427,
+      1935,
+      450
+     ],
+     "text": "runs out, the game is over!",
+     "score": 0.88
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "box": [
+    123,
+    431,
+    316,
+    460
+   ],
+   "n_lines": 1,
+   "line_h": 29.0,
+   "pitch": null,
+   "color": "cyan",
+   "text": "Photo Shutters",
+   "lines": [
+    {
+     "box": [
+      123,
+      431,
+      316,
+      460
+     ],
+     "text": "Photo Shutters",
+     "score": 0.89
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "box": [
+    73,
+    491,
+    347,
+    519
+   ],
+   "n_lines": 1,
+   "line_h": 28.0,
+   "pitch": null,
+   "color": "white",
+   "text": "Photo shutters will appear",
+   "lines": [
+    {
+     "box": [
+      73,
+      491,
+      347,
+      519
+     ],
+     "text": "Photo shutters will appear",
+     "score": 0.87
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "box": [
+    1622,
+    504,
+    1813,
+    533
+   ],
+   "n_lines": 1,
+   "line_h": 29.0,
+   "pitch": null,
+   "color": "cyan",
+   "text": "Pose Selection",
+   "lines": [
+    {
+     "box": [
+      1622,
+      504,
+      1813,
+      533
+     ],
+     "text": "Pose Selection",
+     "score": 0.89
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "box": [
+    70,
+    525,
+    369,
+    637
+   ],
+   "n_lines": 4,
+   "line_h": 25.0,
+   "pitch": 27.3,
+   "color": "white",
+   "text": "randomlyaroundthescreen, [c]Click them before the ring closes[/c] to take a successful photo!",
+   "lines": [
+    {
+     "box": [
+      75,
+      525,
+      369,
+      545
+     ],
+     "text": "randomlyaroundthescreen,",
+     "score": 0.88
+    },
+    {
+     "box": [
+      73,
+      550,
+      347,
+      576
+     ],
+     "text": "Click them before the ring",
+     "score": 0.87
+    },
+    {
+     "box": [
+      72,
+      580,
+      350,
+      604
+     ],
+     "text": "closes to take a successful",
+     "score": 0.88
+    },
+    {
+     "box": [
+      70,
+      607,
+      143,
+      637
+     ],
+     "text": "photo!",
+     "score": 0.81
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "box": [
+    1578,
+    569,
+    2020,
+    710
+   ],
+   "n_lines": 5,
+   "line_h": 24.2,
+   "pitch": 28.5,
+   "color": "white",
+   "text": "At the start of the minigame, as well as witheachsuccessfulstar,choosethepose styleyourJockwillperform!Posestyles have no effect on the [c]Score,and[/c] are just for fun - pick the ones you want to see!",
+   "lines": [
+    {
+     "box": [
+      1581,
+      569,
+      1984,
+      592
+     ],
+     "text": "At the start of the minigame, as well as",
+     "score": 0.87
+    },
+    {
+     "box": [
+      1579,
+      597,
+      2020,
+      622
+     ],
+     "text": "witheachsuccessfulstar,choosethepose",
+     "score": 0.91
+    },
+    {
+     "box": [
+      1582,
+      628,
+      1998,
+      651
+     ],
+     "text": "styleyourJockwillperform!Posestyles",
+     "score": 0.94
+    },
+    {
+     "box": [
+      1581,
+      657,
+      1993,
+      680
+     ],
+     "text": "have no effect on the Score,and are just",
+     "score": 0.88
+    },
+    {
+     "box": [
+      1578,
+      683,
+      1982,
+      710
+     ],
+     "text": "for fun - pick the ones you want to see!",
+     "score": 0.91
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "box": [
+    345,
+    732,
+    436,
+    769
+   ],
+   "n_lines": 1,
+   "line_h": 37.0,
+   "pitch": null,
+   "color": "white",
+   "text": "Click!",
+   "lines": [
+    {
+     "box": [
+      345,
+      732,
+      436,
+      769
+     ],
+     "text": "Click!",
+     "score": 0.82
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "box": [
+    978,
+    740,
+    1048,
+    764
+   ],
+   "n_lines": 1,
+   "line_h": 24.0,
+   "pitch": null,
+   "color": "white",
+   "text": "POSEI",
+   "lines": [
+    {
+     "box": [
+      978,
+      740,
+      1048,
+      764
+     ],
+     "text": "POSEI",
+     "score": 0.75
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "box": [
+    1645,
+    765,
+    1962,
+    791
+   ],
+   "n_lines": 1,
+   "line_h": 26.0,
+   "pitch": null,
+   "color": "cyan",
+   "text": "Boosters&OraclePhone",
+   "lines": [
+    {
+     "box": [
+      1645,
+      765,
+      1962,
+      791
+     ],
+     "text": "Boosters&OraclePhone",
+     "score": 0.92
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "box": [
+    1617,
+    821,
+    1950,
+    935
+   ],
+   "n_lines": 4,
+   "line_h": 26.5,
+   "pitch": 30.3,
+   "color": "white",
+   "text": "See any active [c]Boosters[/c] for this minigame, as well as access the [c]Oracle Phone[/c] if you need help during the game!",
+   "lines": [
+    {
+     "box": [
+      1617,
+      821,
+      1945,
+      848
+     ],
+     "text": "See any active Boosters for this",
+     "score": 0.9
+    },
+    {
+     "box": [
+      1617,
+      851,
+      1950,
+      878
+     ],
+     "text": "minigame, as well as access the",
+     "score": 0.87
+    },
+    {
+     "box": [
+      1617,
+      879,
+      1926,
+      908
+     ],
+     "text": "Oracle Phone if you need help",
+     "score": 0.9
+    },
+    {
+     "box": [
+      1619,
+      912,
+      1797,
+      935
+     ],
+     "text": "during the game!",
+     "score": 0.79
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "box": [
+    585,
+    825,
+    647,
+    853
+   ],
+   "n_lines": 1,
+   "line_h": 28.0,
+   "pitch": null,
+   "color": "white",
+   "text": "ACE",
+   "lines": [
+    {
+     "box": [
+      585,
+      825,
+      647,
+      853
+     ],
+     "text": "ACE",
+     "score": 0.75
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "box": [
+    595,
+    855,
+    711,
+    875
+   ],
+   "n_lines": 1,
+   "line_h": 20.0,
+   "pitch": null,
+   "color": "white",
+   "text": "ANDERSON",
+   "lines": [
+    {
+     "box": [
+      595,
+      855,
+      711,
+      875
+     ],
+     "text": "ANDERSON",
+     "score": 0.83
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "box": [
+    872,
+    857,
+    930,
+    878
+   ],
+   "n_lines": 1,
+   "line_h": 21.0,
+   "pitch": null,
+   "color": "white",
+   "text": "QUIRKY",
+   "lines": [
+    {
+     "box": [
+      872,
+      857,
+      930,
+      878
+     ],
+     "text": "QUIRKY",
+     "score": 0.81
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "box": [
+    990,
+    857,
+    1035,
+    878
+   ],
+   "n_lines": 1,
+   "line_h": 21.0,
+   "pitch": null,
+   "color": "white",
+   "text": "SEXY",
+   "lines": [
+    {
+     "box": [
+      990,
+      857,
+      1035,
+      878
+     ],
+     "text": "SEXY",
+     "score": 0.77
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "box": [
+    1103,
+    858,
+    1143,
+    875
+   ],
+   "n_lines": 1,
+   "line_h": 17.0,
+   "pitch": null,
+   "color": "white",
+   "text": "COOL",
+   "lines": [
+    {
+     "box": [
+      1103,
+      858,
+      1143,
+      875
+     ],
+     "text": "COOL",
+     "score": 0.79
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "box": [
+    1356,
+    874,
+    1405,
+    887
+   ],
+   "n_lines": 1,
+   "line_h": 13.0,
+   "pitch": null,
+   "color": "white",
+   "text": "BOOSTER",
+   "lines": [
+    {
+     "box": [
+      1356,
+      874,
+      1405,
+      887
+     ],
+     "text": "BOOSTER",
+     "score": 0.87
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "box": [
+    644,
+    941,
+    1335,
+    995
+   ],
+   "n_lines": 2,
+   "line_h": 23.0,
+   "pitch": 34.0,
+   "color": "white",
+   "text": "See your currently focused jock. [c]Note-Some features in the Jock Studio Demo are going to be different in the final game.[/c]",
+   "lines": [
+    {
+     "box": [
+      645,
+      941,
+      973,
+      967
+     ],
+     "text": "See your currently focused jock.",
+     "score": 0.93
+    },
+    {
+     "box": [
+      644,
+      975,
+      1335,
+      995
+     ],
+     "text": "Note-Some features in the Jock Studio Demo are going to be different in the final game.",
+     "score": 0.89
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "box": [
+    1618,
+    957,
+    1937,
+    994
+   ],
+   "n_lines": 2,
+   "line_h": 18.5,
+   "pitch": 20.0,
+   "color": "cyan",
+   "text": "Note -this feature is not available in the JockStudioDemo.",
+   "lines": [
+    {
+     "box": [
+      1618,
+      957,
+      1937,
+      977
+     ],
+     "text": "Note -this feature is not available in the",
+     "score": 0.87
+    },
+    {
+     "box": [
+      1619,
+      977,
+      1763,
+      994
+     ],
+     "text": "JockStudioDemo.",
+     "score": 0.81
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2279 @@
+#Day1Quiz.1 ace
+Okay, let’s do this…
+Ладно, погнали…
+
+#Day1Quiz.2 ace
+These questions are pretty basic… Kind of like those personality quizzes you see online…
+Вопросы совсем простые… Прямо как в интернет-тестах на тип личности…
+
+#Day1Quiz.3 -
+How would you like to spend your weekend?
+Что будешь делать на выходных?
+
+#Day1Quiz.4 choice
+Hanging out with friends
+Тусить с друзьями
+
+#Day1Quiz.5 choice
+Doing chores
+Убираться дома
+
+#Day1Quiz.6 choice
+Gaming
+Рубиться в игры
+
+#Day1Quiz.7 choice
+Sleeping
+Спать
+
+#Day1Quiz.8 choice
+Going out
+Гулять по городу
+
+#Day1Quiz.9 choice
+TV & Chill
+Чиллить под сериал
+
+#Day1Quiz.a -
+What is your ideal vacation?
+Твой идеальный отдых — это…
+
+#Day1Quiz.b choice
+Roadtrip
+Роуд-трип
+
+#Day1Quiz.c choice
+Beach
+Пляж
+
+#Day1Quiz.d choice
+Big City
+Мегаполис
+
+#Day1Quiz.e choice
+Theme Park
+Парк аттракционов
+
+#Day1Quiz.f choice
+Mountains
+Горы
+
+#Day1Quiz.10 choice
+Stay-cation
+Родной диван
+
+#Day1Quiz.11 -
+What's your favorite ice cream flavor?
+Твой любимый вкус мороженого?
+
+#Day1Quiz.12 choice
+Strawberry
+Клубника
+
+#Day1Quiz.13 choice
+Mint Chocolate
+Мята с шоколадом
+
+#Day1Quiz.14 choice
+Cookies & Cream
+Печенье и сливки
+
+#Day1Quiz.15 choice
+Rocky Road
+Роки-роуд
+
+#Day1Quiz.16 choice
+Chocolate
+Шоколад
+
+#Day1Quiz.17 choice
+Vanilla
+Ваниль
+
+#Day1Quiz.18 -
+What's your favorite drink?
+Твой любимый напиток?
+
+#Day1Quiz.19 choice
+Milk
+Молоко
+
+#Day1Quiz.1a choice
+Water
+Вода
+
+#Day1Quiz.1b choice
+Alcohol
+Алкоголь
+
+#Day1Quiz.1c choice
+Soda
+Газировка
+
+#Day1Quiz.1d choice
+Juice
+Сок
+
+#Day1Quiz.1e choice
+Coffee
+Кофе
+
+#Day1Quiz.1f -
+What do you usually have for breakfast?
+Что обычно ешь на завтрак?
+
+#Day1Quiz.20 choice
+Cereal
+Хлопья
+
+#Day1Quiz.21 choice
+Toast
+Тосты
+
+#Day1Quiz.22 choice
+Bacon
+Бекон
+
+#Day1Quiz.23 choice
+Rice Meal
+Рис
+
+#Day1Quiz.24 choice
+Pancakes
+Панкейки
+
+#Day1Quiz.25 choice
+Eggs
+Яйца
+
+#Day1Quiz.26 -
+Can you cook?
+Готовить умеешь?
+
+#Day1Quiz.27 choice
+Do eggs count?
+Яичница считается?
+
+#Day1Quiz.28 choice
+I took cooking classes
+Ходил на кулинарные курсы
+
+#Day1Quiz.29 choice
+I make a mean grilled cheese!
+Мои сырные тосты — огонь!
+
+#Day1Quiz.2a choice
+I burn cereal
+Сжигаю даже хлопья
+
+#Day1Quiz.2b choice
+Call me Master Chef!
+Зови меня Мастер-шеф!
+
+#Day1Quiz.2c choice
+Since I was little
+С самого детства
+
+#Day1Quiz.2d -
+What's your preferred movie genre?
+Какой жанр кино тебе ближе?
+
+#Day1Quiz.2e choice
+Comedy
+Комедия
+
+#Day1Quiz.2f choice
+Fantasy
+Фэнтези
+
+#Day1Quiz.30 choice
+Action
+Боевик
+
+#Day1Quiz.31 choice
+Horror
+Ужасы
+
+#Day1Quiz.32 choice
+Mystery
+Детектив
+
+#Day1Quiz.33 choice
+Romance
+Мелодрама
+
+#Day1Quiz.34 -
+What was your favorite subject in school?
+Какой предмет в школе был у тебя любимым?
+
+#Day1Quiz.35 choice
+Math 
+Математика
+
+#Day1Quiz.36 choice
+Economics
+Экономика
+
+#Day1Quiz.37 choice
+History
+История
+
+#Day1Quiz.38 choice
+Recess
+Перемена
+
+#Day1Quiz.39 choice
+Science
+Естествознание
+
+#Day1Quiz.3a choice
+Physical Education
+Физкультура
+
+#Day1Quiz.3b -
+What's your favorite color?
+Твой любимый цвет?
+
+#Day1Quiz.3c choice
+Yellow
+Жёлтый
+
+#Day1Quiz.3d choice
+Blue
+Синий
+
+#Day1Quiz.3e choice
+Orange
+Оранжевый
+
+#Day1Quiz.3f choice
+Pink
+Розовый
+
+#Day1Quiz.40 choice
+Purple
+Фиолетовый
+
+#Day1Quiz.41 choice
+Red
+Красный
+
+#Day1Quiz.42 -
+How do you like to commute?
+Какой транспорт тебе по душе?
+
+#Day1Quiz.43 choice
+Bike
+Велосипед
+
+#Day1Quiz.44 choice
+Boat
+Лодка
+
+#Day1Quiz.45 choice
+Bus
+Автобус
+
+#Day1Quiz.46 choice
+Train
+Поезд
+
+#Day1Quiz.47 choice
+Plane
+Самолёт
+
+#Day1Quiz.48 choice
+Car
+Машина
+
+#Day1Quiz.49 -
+If you could have a superpower, what would it be?
+Будь у тебя суперспособность — какая?
+
+#Day1Quiz.4a choice
+Super Speed
+Суперскорость
+
+#Day1Quiz.4b choice
+X-Ray Vision
+Рентгеновское зрение
+
+#Day1Quiz.4c choice
+Invisibility
+Невидимость
+
+#Day1Quiz.4d choice
+Flight
+Полёт
+
+#Day1Quiz.4e choice
+Mind Control
+Контроль разума
+
+#Day1Quiz.4f choice
+Super Strength
+Суперсила
+
+#Day1Quiz.50 -
+What kind of weather do you enjoy the most?
+Какая погода тебе нравится больше всего?
+
+#Day1Quiz.51 choice
+Sunny
+Солнечная
+
+#Day1Quiz.52 choice
+Cloudy
+Облачная
+
+#Day1Quiz.53 choice
+Windy
+Ветреная
+
+#Day1Quiz.54 choice
+Rainy
+Дождливая
+
+#Day1Quiz.55 choice
+Stormy
+Грозовая
+
+#Day1Quiz.56 choice
+Snowy
+Снежная
+
+#Day1Quiz.57 -
+What would you bring to a deserted island?
+Что возьмёшь с собой на необитаемый остров?
+
+#Day1Quiz.58 choice
+Fishing Pole
+Удочку
+
+#Day1Quiz.59 choice
+Swimsuit
+Плавки
+
+#Day1Quiz.5a choice
+Phone
+Телефон
+
+#Day1Quiz.5b choice
+Life Jacket
+Спасательный жилет
+
+#Day1Quiz.5c choice
+Lighter
+Зажигалку
+
+#Day1Quiz.5d choice
+Machete
+Мачете
+
+#Day1Quiz.5e -
+If you could learn a musical instrument, what would it be?
+Какой музыкальный инструмент ты хотел бы освоить?
+
+#Day1Quiz.5f choice
+Percussion
+Перкуссию
+
+#Day1Quiz.60 choice
+Piano
+Пианино
+
+#Day1Quiz.61 choice
+Drums
+Барабаны
+
+#Day1Quiz.62 choice
+Flute
+Флейту
+
+#Day1Quiz.63 choice
+Saxophone
+Саксофон
+
+#Day1Quiz.64 choice
+Guitar
+Гитару
+
+#Day1Quiz.65 -
+What kind of music do you listen to?
+Какую музыку слушаешь?
+
+#Day1Quiz.66 choice
+Pop
+Поп
+
+#Day1Quiz.67 choice
+Classical
+Классику
+
+#Day1Quiz.68 choice
+Country
+Кантри
+
+#Day1Quiz.69 choice
+Rock
+Рок
+
+#Day1Quiz.6a choice
+Jazz
+Джаз
+
+#Day1Quiz.6b choice
+R&B
+R&B
+
+#Day1Quiz.6c -
+If you could have only one decoration on your desk, what would you choose?
+Если на столе можно держать только одно украшение — что выберешь?
+
+#Day1Quiz.6d choice
+Action Figure
+Фигурку героя
+
+#Day1Quiz.6e choice
+Nothing
+Ничего
+
+#Day1Quiz.6f choice
+Trophy
+Кубок
+
+#Day1Quiz.70 choice
+Fidget Toy
+Антистресс
+
+#Day1Quiz.71 choice
+Mood Light
+Ночник
+
+#Day1Quiz.72 choice
+Picture
+Фотографию
+
+#Day1Quiz.73 -
+What's the best way to cook a potato?
+Какая картошка самая вкусная?
+
+#Day1Quiz.74 choice
+Baked
+Печёная
+
+#Day1Quiz.75 choice
+Fried
+Жареная
+
+#Day1Quiz.76 choice
+Mashed
+Пюре
+
+#Day1Quiz.77 choice
+Croquettes
+Крокеты
+
+#Day1Quiz.78 choice
+Roasted
+По-деревенски
+
+#Day1Quiz.79 choice
+Salad
+В салате
+
+#Day1Quiz.7a -
+What are you wearing to a party?
+В чём пойдёшь на вечеринку?
+
+#Day1Quiz.7b choice
+A dino onesie. RAWR!
+В кигуруми динозавра. Р-Р-Р!
+
+#Day1Quiz.7c choice
+The best time to wear a striped sweater
+В полосатом свитере — самое время!
+
+#Day1Quiz.7d choice
+A trusty beer hat
+В верном пивном шлеме
+
+#Day1Quiz.7e choice
+My birthday suit!
+В чём мать родила!
+
+#Day1Quiz.7f choice
+Dress to impress
+При полном параде
+
+#Day1Quiz.80 choice
+What I always wear
+В чём всегда хожу
+
+#Day1Quiz.81 -
+When taking a shower, what do you reach for to clean yourself?
+За что хватаешься в душе, чтобы помыться?
+
+#Day1Quiz.82 choice
+A 'tabo'
+За ковшик
+
+#Day1Quiz.83 choice
+A bar of soap
+За кусок мыла
+
+#Day1Quiz.84 choice
+Nothing, just plain water
+Ни за что, хватит и воды
+
+#Day1Quiz.85 choice
+My dick
+За свой член
+
+#Day1Quiz.86 choice
+A loofah
+За мочалку
+
+#Day1Quiz.87 choice
+Body wash
+За гель для душа
+
+#Day1Quiz.88 -
+What sort of video games do you like to play?
+Какие видеоигры любишь?
+
+#Day1Quiz.89 choice
+RPG
+РПГ
+
+#Day1Quiz.8a choice
+Strategy
+Стратегии
+
+#Day1Quiz.8b choice
+Shooter
+Шутеры
+
+#Day1Quiz.8c choice
+Battle Royale
+Батл-рояли
+
+#Day1Quiz.8d choice
+Dating Sim
+Симуляторы свиданий
+
+#Day1Quiz.8e choice
+Fighting Games
+Файтинги
+
+#Day1Quiz.8f -
+If you only had one device, what would you pick?
+Если оставить тебе всего один гаджет — какой выберешь?
+
+#Day1Quiz.90 choice
+Desktop
+ПК
+
+#Day1Quiz.91 choice
+Laptop
+Ноутбук
+
+#Day1Quiz.92 choice
+Tablet
+Планшет
+
+#Day1Quiz.93 choice
+Console
+Консоль
+
+#Day1Quiz.94 choice
+Phone
+Телефон
+
+#Day1Quiz.95 choice
+Smart Watch
+Смарт-часы
+
+#Day1Quiz.96 -
+What would you order at a fast food chain?
+Что закажешь в фастфуде?
+
+#Day1Quiz.97 choice
+Taco
+Тако
+
+#Day1Quiz.98 choice
+Fries
+Картошку фри
+
+#Day1Quiz.99 choice
+Burger
+Бургер
+
+#Day1Quiz.9a choice
+Riceballs
+Онигири
+
+#Day1Quiz.9b choice
+Fried Chicken
+Жареную курицу
+
+#Day1Quiz.9c choice
+Chicken Nuggets
+Наггетсы
+
+#Day1Quiz.9d -
+What's your favorite fantasy class?
+Твой любимый класс в фэнтези?
+
+#Day1Quiz.9e choice
+Mage
+Маг
+
+#Day1Quiz.9f choice
+Healer
+Целитель
+
+#Day1Quiz.a0 choice
+Barbarian
+Варвар
+
+#Day1Quiz.a1 choice
+Rogue
+Разбойник
+
+#Day1Quiz.a2 choice
+Hunter
+Охотник
+
+#Day1Quiz.a3 choice
+Paladin
+Паладин
+
+#Day1Quiz.a4 -
+What unpopular food combination do you love?
+Какое странное сочетание еды ты обожаешь?
+
+#Day1Quiz.a5 choice
+Peanut Butter and Jelly
+Арахисовая паста с джемом
+
+#Day1Quiz.a6 choice
+Ice Cream and Fries
+Мороженое с картошкой фри
+
+#Day1Quiz.a7 choice
+Hot Sauce and Beer
+Пиво с острым соусом
+
+#Day1Quiz.a8 choice
+Dried Fish and Chocolate Porridge
+Сушёная рыба с шоколадной кашей
+
+#Day1Quiz.a9 choice
+Watermelon and Feta Cheese
+Арбуз с фетой
+
+#Day1Quiz.aa choice
+Grilled Cheese and Ketchup
+Сырный тост с кетчупом
+
+#Day1Quiz.ab -
+What's a fun party game?
+Во что весело играть на вечеринке?
+
+#Day1Quiz.ac choice
+Board Games
+В настолки
+
+#Day1Quiz.ad choice
+Card Games
+В карты
+
+#Day1Quiz.ae choice
+Beer Pong
+В бирпонг
+
+#Day1Quiz.af choice
+Twister
+В твистер
+
+#Day1Quiz.b0 choice
+Truth or Dare
+В правду или действие
+
+#Day1Quiz.b1 choice
+Arm Wrestling
+В армрестлинг
+
+#Day1Quiz.b2 -
+When sleeping, you usually sleep on your…
+Обычно ты спишь…
+
+#Day1Quiz.b3 choice
+Back
+На спине
+
+#Day1Quiz.b4 choice
+Side
+На боку
+
+#Day1Quiz.b5 choice
+Stomach
+На животе
+
+#Day1Quiz.b6 -
+What's the best time of the day?
+Какое время суток самое лучшее?
+
+#Day1Quiz.b7 choice
+Morning
+Утро
+
+#Day1Quiz.b8 choice
+Afternoon
+День
+
+#Day1Quiz.b9 choice
+Night
+Ночь
+
+#Day1Quiz.ba -
+Cats or Dogs?
+Кошки или собаки?
+
+#Day1Quiz.bb choice
+Cats
+Кошки
+
+#Day1Quiz.bc choice
+Dogs
+Собаки
+
+#Day1Quiz.bd choice
+Both!
+И те, и те!
+
+#Day1Quiz.be -
+When I play sports, I do it to…
+Я занимаюсь спортом, чтобы…
+
+#Day1Quiz.bf choice
+Play with my teammates
+Играть вместе с командой
+
+#Day1Quiz.c0 choice
+Get healthy and fit.
+Быть здоровым и в форме
+
+#Day1Quiz.c1 choice
+Showoff and win.
+Выпендриваться и побеждать
+
+#Day1Quiz.c2 -
+How do you pass the time between classes?
+Как коротаешь время между парами?
+
+#Day1Quiz.c3 choice
+Socializing
+Общаюсь
+
+#Day1Quiz.c4 choice
+Studying
+Учусь
+
+#Day1Quiz.c5 choice
+Drinking
+Выпиваю
+
+#Day1Quiz.c6 choice
+Snacking
+Перекусываю
+
+#Day1Quiz.c7 choice
+By Myself
+Сижу один
+
+#Day1Quiz.c8 choice
+Working Out
+Качаюсь
+
+#Day1Quiz.c9 ace
+It’s starting to get kinda personal… Should I really be answering these? 
+Что-то вопросы пошли личные… Мне точно стоит на такое отвечать?
+
+#Day1Quiz.ca -
+You win the lottery… 
+Ты выиграл в лотерею…
+
+#Day1Quiz.cb choice
+Share with the closest people
+Поделюсь с самыми близкими
+
+#Day1Quiz.cc choice
+Investments
+Инвестирую
+
+#Day1Quiz.cd choice
+Enjoy the luxurious lifestyle
+Заживу в роскоши
+
+#Day1Quiz.ce choice
+Charity
+Отдам на благотворительность
+
+#Day1Quiz.cf choice
+No amount of money can bring happiness
+Счастье ни за какие деньги не купишь
+
+#Day1Quiz.d0 choice
+Retire and live comfortably
+Уйду на покой и заживу с комфортом
+
+#Day1Quiz.d1 -
+When having a conflict with someone.. 
+Когда у тебя с кем-то конфликт…
+
+#Day1Quiz.d2 choice
+I concede to get it over with
+Уступаю, лишь бы всё кончилось
+
+#Day1Quiz.d3 choice
+I tend to get emotional
+Меня накрывает эмоциями
+
+#Day1Quiz.d4 choice
+I call a friend to vent 
+Звоню другу выговориться
+
+#Day1Quiz.d5 choice
+I try to distract or ignore it
+Отвлекаюсь или игнорирую
+
+#Day1Quiz.d6 choice
+I need my own space
+Мне нужно побыть одному
+
+#Day1Quiz.d7 choice
+I try to resolve it immediately
+Сразу стараюсь всё уладить
+
+#Day1Quiz.d8 -
+The ideal way to spend a birthday… 
+Идеальный день рождения — это…
+
+#Day1Quiz.d9 choice
+Spend it with a small group of family and friends 
+Посидеть в узком кругу родных и друзей
+
+#Day1Quiz.da choice
+Anything as long as it involves other people too
+Что угодно, лишь бы с людьми
+
+#Day1Quiz.db choice
+Have a huge party inviting lots of people
+Закатить огромную вечеринку на кучу народа
+
+#Day1Quiz.dc choice
+Doesn't matter. I keep forgetting
+Без разницы. Я вечно про него забываю
+
+#Day1Quiz.dd choice
+Experience something new
+Попробовать что-то новое
+
+#Day1Quiz.de choice
+I don't make it a big deal
+Я не делаю из этого события
+
+#Day1Quiz.df -
+What's the best thing about a party? 
+Что на вечеринке самое лучшее?
+
+#Day1Quiz.e0 choice
+Hanging with friends or people I already know
+Тусить с друзьями и знакомыми
+
+#Day1Quiz.e1 choice
+Planning the food, decorations and activities
+Продумывать еду, декор и развлечения
+
+#Day1Quiz.e2 choice
+Getting drunk and acting foolish
+Напиваться и творить дичь
+
+#Day1Quiz.e3 choice
+Dancing, joking and playing games
+Танцевать, шутить и играть
+
+#Day1Quiz.e4 choice
+Opportunity to meet new people
+Знакомиться с новыми людьми
+
+#Day1Quiz.e5 choice
+Nothing. It's loud and stressful
+Ничего. Там шумно и нервно
+
+#Day1Quiz.e6 -
+If you were to be the center of attention, it's because… 
+Если ты окажешься в центре внимания, то потому что…
+
+#Day1Quiz.e7 choice
+People like me
+Я нравлюсь людям
+
+#Day1Quiz.e8 choice
+I'm recognized for an achievement
+Меня отметили за достижение
+
+#Day1Quiz.e9 choice
+I did something embarrassing
+Я опозорился
+
+#Day1Quiz.ea choice
+I'm entertaining 
+Со мной весело
+
+#Day1Quiz.eb choice
+I have good looks
+Я хорош собой
+
+#Day1Quiz.ec choice
+I have a reputation
+У меня та ещё репутация
+
+#Day1Quiz.ed -
+What is most likely to make you feel hurt? 
+Что ранит тебя сильнее всего?
+
+#Day1Quiz.ee choice
+Feeling left out 
+Когда я остаюсь в стороне
+
+#Day1Quiz.ef choice
+Having my work criticized 
+Когда критикуют мою работу
+
+#Day1Quiz.f0 choice
+Being humiliated 
+Когда меня унижают
+
+#Day1Quiz.f1 choice
+Being secretly unwanted
+Когда мне втайне не рады
+
+#Day1Quiz.f2 choice
+Getting rejected 
+Когда меня отвергают
+
+#Day1Quiz.f3 choice
+When someone I care about is hurt
+Когда больно тому, кто мне дорог
+
+#Day1Quiz.f4 -
+What's the most comfortable way to communicate online? 
+Как тебе удобнее всего общаться в сети?
+
+#Day1Quiz.f5 choice
+A little bit of everything but with emojis 
+Всего понемногу, но с эмодзи
+
+#Day1Quiz.f6 choice
+Text messaging 
+В переписке
+
+#Day1Quiz.f7 choice
+An alternate account 
+Со второго аккаунта
+
+#Day1Quiz.f8 choice
+Not an option 
+Вообще никак
+
+#Day1Quiz.f9 choice
+Video Call 
+По видеосвязи
+
+#Day1Quiz.fa choice
+Voice Call 
+По голосовой связи
+
+#Day1Quiz.fb -
+What is your love language? 
+Какой у тебя язык любви?
+
+#Day1Quiz.fc choice
+Acts of Service 
+Помощь делом
+
+#Day1Quiz.fd choice
+Words of affirmation 
+Тёплые слова
+
+#Day1Quiz.fe choice
+Physical touch 
+Прикосновения
+
+#Day1Quiz.ff choice
+Anything 
+Любой
+
+#Day1Quiz.100 choice
+Giving and receiving Gifts 
+Подарки: дарить и получать
+
+#Day1Quiz.101 choice
+Quality time 
+Время вдвоём
+
+#Day1Quiz.102 -
+What weakness would you like to improve on? 
+Над какой своей слабостью хочешь поработать?
+
+#Day1Quiz.103 choice
+Worrying about what others think 
+Зависимость от чужого мнения
+
+#Day1Quiz.104 choice
+Overthinking 
+Самокопание
+
+#Day1Quiz.105 choice
+Being true to yourself 
+Неумение быть собой
+
+#Day1Quiz.106 choice
+Impatience and impulsiveness 
+Нетерпеливость и импульсивность
+
+#Day1Quiz.107 choice
+Being superficial 
+Поверхностность
+
+#Day1Quiz.108 choice
+Trust issues 
+Проблемы с доверием
+
+#Day1Quiz.109 -
+What do you envision to be your best personal achievement? 
+Что станет твоим главным личным достижением?
+
+#Day1Quiz.10a choice
+A happy social circle 
+Дружный круг общения
+
+#Day1Quiz.10b choice
+Loving yourself 
+Любовь к себе
+
+#Day1Quiz.10c choice
+Overcoming Adversity 
+Победа над трудностями
+
+#Day1Quiz.10d choice
+A fulfilling and worthwhile job 
+Стоящая работа по душе
+
+#Day1Quiz.10e choice
+A stable relationship 
+Стабильные отношения
+
+#Day1Quiz.10f choice
+A healthy mind and body 
+В здоровом теле здоровый дух
+
+#Day1Quiz.110 -
+What do you want your legacy to be? 
+Какой след ты хочешь оставить после себя?
+
+#Day1Quiz.111 choice
+Be remembered by my loved ones 
+Остаться в памяти близких
+
+#Day1Quiz.112 choice
+Change someone's life for the better 
+Изменить чью-то жизнь к лучшему
+
+#Day1Quiz.113 choice
+To live an authentic life and be an example 
+Жить по-настоящему и быть примером
+
+#Day1Quiz.114 choice
+Make an impact on the world 
+Повлиять на весь мир
+
+#Day1Quiz.115 choice
+I just want to live my life 
+Просто прожить свою жизнь
+
+#Day1Quiz.116 choice
+To develop a deep and meaningful connection 
+Найти по-настоящему глубокую связь
+
+#Day1Quiz.117 -
+College is… 
+Универ — это…
+
+#Day1Quiz.118 choice
+To make lifetime friends 
+Друзья на всю жизнь
+
+#Day1Quiz.119 choice
+To grow and learn 
+Рост и знания
+
+#Day1Quiz.11a choice
+A waste of money 
+Деньги на ветер
+
+#Day1Quiz.11b choice
+A chance for a better future 
+Шанс на лучшее будущее
+
+#Day1Quiz.11c choice
+Not worth my time 
+Трата моего времени
+
+#Day1Quiz.11d choice
+For a dream career 
+Путь к карьере мечты
+
+#Day1Quiz.11e -
+What does a relationship mean to you? 
+Что для тебя значат отношения?
+
+#Day1Quiz.11f choice
+It's as simple as loving and caring for each other 
+Всё просто: любить и заботиться друг о друге
+
+#Day1Quiz.120 choice
+Motivating each other to be their best versions 
+Мотивировать друг друга становиться лучше
+
+#Day1Quiz.121 choice
+Being true to ourselves without judgment 
+Быть собой и не бояться осуждения
+
+#Day1Quiz.122 choice
+Being accepted by each other despite all the flaws 
+Принимать друг друга со всеми недостатками
+
+#Day1Quiz.123 choice
+Giving each other space to pursue individual interests 
+Давать друг другу свободу для своих увлечений
+
+#Day1Quiz.124 choice
+Having each other's backs through the good and bad 
+Быть опорой друг другу и в горе, и в радости
+
+#Day1Quiz.125 -
+Time… 
+Время…
+
+#Day1Quiz.126 choice
+Time is never enough 
+Времени вечно не хватает
+
+#Day1Quiz.127 choice
+Time must be used wisely 
+Время надо тратить с умом
+
+#Day1Quiz.128 choice
+Time is money 
+Время — деньги
+
+#Day1Quiz.129 choice
+Hammer time! 
+Время приключений!
+
+#Day1Quiz.12a choice
+Time is but a stubborn illusion 
+Время — лишь упрямая иллюзия
+
+#Day1Quiz.12b choice
+ Time waits for no one 
+Время никого не ждёт
+
+#Day1Quiz.12c -
+Purpose is found… 
+Смысл жизни находишь…
+
+#Day1Quiz.12d choice
+With a special someone 
+Рядом с тем самым
+
+#Day1Quiz.12e choice
+Where you least expect it 
+Там, где совсем не ждёшь
+
+#Day1Quiz.12f choice
+Where you lost it 
+Там, где потерял
+
+#Day1Quiz.130 choice
+Within yourself 
+В самом себе
+
+#Day1Quiz.131 choice
+When you seek for it 
+Когда ищешь
+
+#Day1Quiz.132 choice
+When the time is right 
+Когда придёт время
+
+#Day1Quiz.133 -
+What role do you play in your friendships? 
+Какая у тебя роль в дружбе?
+
+#Day1Quiz.134 choice
+I offer support where I can 
+Поддерживаю чем могу
+
+#Day1Quiz.135 choice
+I find solutions and help fix things 
+Ищу решения и помогаю всё разрулить
+
+#Day1Quiz.136 choice
+I keep it real and tell things how they are 
+Не вру и режу правду-матку
+
+#Day1Quiz.137 choice
+I like to make my friends laugh 
+Люблю смешить друзей
+
+#Day1Quiz.138 choice
+What friendship? 
+Какая ещё дружба?
+
+#Day1Quiz.139 choice
+They always come to me for advice 
+Ко мне вечно идут за советом
+
+#Day1Quiz.13a -
+What would you do if someone wronged you? 
+Что сделаешь, если с тобой поступят подло?
+
+#Day1Quiz.13b choice
+I remember and learn from it 
+Запомню и сделаю выводы
+
+#Day1Quiz.13c choice
+I hold grudges 
+Затаю обиду
+
+#Day1Quiz.13d choice
+I would seek revenge 
+Отомщу
+
+#Day1Quiz.13e choice
+I try to forget it 
+Постараюсь забыть
+
+#Day1Quiz.13f choice
+Karma is real 
+Карма всё вернёт
+
+#Day1Quiz.140 choice
+I forgive and let go 
+Прощу и отпущу
+
+#Day1Quiz.141 -
+The biggest regret would be… 
+Самое большое сожаление — это…
+
+#Day1Quiz.142 choice
+Living for others' expectations 
+Жить ради чужих ожиданий
+
+#Day1Quiz.143 choice
+Not living in the moment 
+Не жить здесь и сейчас
+
+#Day1Quiz.144 choice
+Not living my truth 
+Не быть настоящим собой
+
+#Day1Quiz.145 choice
+Not standing up for myself 
+Не уметь за себя постоять
+
+#Day1Quiz.146 choice
+Chasing the wrong things 
+Гнаться не за тем
+
+#Day1Quiz.147 choice
+Not spending more time with people I love 
+Мало бывать с теми, кого люблю
+
+#Day1Quiz.148 -
+When you make a promise… 
+Когда ты даёшь обещание…
+
+#Day1Quiz.149 choice
+I make sure to fulfill it
+Обязательно выполняю
+
+#Day1Quiz.14a choice
+I do the best I can, and accept things may happen
+Делаю что могу, но всякое бывает
+
+#Day1Quiz.14b choice
+I don't make promises
+Я ничего не обещаю
+
+#Day1Quiz.14c -
+How competitive are you? 
+Насколько ты любишь соревноваться?
+
+#Day1Quiz.14d choice
+Not at all
+Вообще не люблю
+
+#Day1Quiz.14e choice
+I like a challenge
+Люблю вызовы
+
+#Day1Quiz.14f choice
+I want to win!
+Хочу побеждать!
+
+#Day1Quiz.150 -
+If you could time travel, where would you go? 
+Если бы ты мог путешествовать во времени — куда бы отправился?
+
+#Day1Quiz.151 choice
+Past 
+В прошлое
+
+#Day1Quiz.152 choice
+Present	 
+В настоящее
+
+#Day1Quiz.153 choice
+Future 
+В будущее
+
+#Day1Quiz.154 -
+Do you prefer to be around introverts or extroverts?
+Ты больше любишь компанию интровертов или экстравертов?
+
+#Day1Quiz.155 choice
+Introvert
+Интровертов
+
+#Day1Quiz.156 choice
+Extrovert
+Экстравертов
+
+#Day1Quiz.157 choice
+Both
+И тех, и других
+
+#Day1Quiz.158 ace
+Wait a minute… What? 
+Так, стоп… Чего?
+
+#Day1Quiz.159 ace
+Do these questions mean what I think they mean…? What do they even need these answers for? 
+Эти вопросы — про то самое, о чём я подумал?.. И зачем им вообще такие ответы?
+
+#Day1Quiz.15a ace
+Geez… What kind of survey did you give me, Matt? 
+Блин… Мэтт, ты что за анкету мне подсунул?
+
+#Day1Quiz.15b -
+What scent do you find attractive? 
+Что пахнет привлекательнее всего?
+
+#Day1Quiz.15c choice
+Baked Goods 
+Выпечка
+
+#Day1Quiz.15d choice
+Soap 
+Мыло
+
+#Day1Quiz.15e choice
+Sweat 
+Пот
+
+#Day1Quiz.15f choice
+Gasoline 
+Бензин
+
+#Day1Quiz.160 choice
+Fruit 
+Фрукты
+
+#Day1Quiz.161 choice
+Pine 
+Хвоя
+
+#Day1Quiz.162 -
+Size… 
+Размер…
+
+#Day1Quiz.163 choice
+Size doesn't matter
+Размер не имеет значения
+
+#Day1Quiz.164 choice
+Pick on someone your own size
+Найди кого-нибудь своего размера
+
+#Day1Quiz.165 choice
+Size is everything
+Размер решает всё
+
+#Day1Quiz.166 choice
+Comes in all shapes and sizes
+Размеры бывают всякие
+
+#Day1Quiz.167 choice
+Try something on for size
+Размер надо сперва примерить
+
+#Day1Quiz.168 choice
+ Size queen
+Беру только XXL
+
+#Day1Quiz.169 -
+How often should you shower? 
+Как часто надо ходить в душ?
+
+#Day1Quiz.16a choice
+When dirty 
+Когда грязный
+
+#Day1Quiz.16b choice
+At least twice a day 
+Минимум дважды в день
+
+#Day1Quiz.16c choice
+When I feel like it
+Когда захочется
+
+#Day1Quiz.16d choice
+Once a week
+Раз в неделю
+
+#Day1Quiz.16e choice
+Once a day
+Раз в день
+
+#Day1Quiz.16f choice
+Hygiene is key
+Гигиена — наше всё
+
+#Day1Quiz.170 -
+What muscles are the most appealing? 
+Какие мышцы самые привлекательные?
+
+#Day1Quiz.171 choice
+Legs 
+Ноги
+
+#Day1Quiz.172 choice
+Back 
+Спина
+
+#Day1Quiz.173 choice
+Glutes 
+Ягодицы
+
+#Day1Quiz.174 choice
+Arms 
+Руки
+
+#Day1Quiz.175 choice
+Abs 
+Пресс
+
+#Day1Quiz.176 choice
+Chest 
+Грудь
+
+#Day1Quiz.177 -
+Masturbation is… 
+Мастурбация — это…
+
+#Day1Quiz.178 choice
+Very nice 
+Очень приятно
+
+#Day1Quiz.179 choice
+Perfectly normal 
+Абсолютно нормально
+
+#Day1Quiz.17a choice
+Gay 
+По-гейски
+
+#Day1Quiz.17b choice
+Five times a day 
+Пять раз в день
+
+#Day1Quiz.17c choice
+Just foreplay 
+Просто прелюдия
+
+#Day1Quiz.17d choice
+Good for the body 
+Полезно для организма
+
+#Day1Quiz.17e -
+What facial feature endears you the most? 
+Что в лице цепляет тебя больше всего?
+
+#Day1Quiz.17f choice
+Cheeks 
+Щёки
+
+#Day1Quiz.180 choice
+Eyes 
+Глаза
+
+#Day1Quiz.181 choice
+Hair 
+Волосы
+
+#Day1Quiz.182 choice
+Ears 
+Уши
+
+#Day1Quiz.183 choice
+Lips
+Губы
+
+#Day1Quiz.184 choice
+Jaw
+Линия челюсти
+
+#Day1Quiz.185 -
+Which specific body part do you think is interesting? 
+Какая часть тела кажется тебе особенно интересной?
+
+#Day1Quiz.186 choice
+Feet 
+Ступни
+
+#Day1Quiz.187 choice
+Waist 
+Талия
+
+#Day1Quiz.188 choice
+Thighs 
+Бёдра
+
+#Day1Quiz.189 choice
+Shoulders 
+Плечи
+
+#Day1Quiz.18a choice
+Hands 
+Кисти рук
+
+#Day1Quiz.18b choice
+Neck 
+Шея
+
+#Day1Quiz.18c -
+At what pace do you prefer activities to be? 
+Какой темп занятий тебе по душе?
+
+#Day1Quiz.18d choice
+Normal 
+Обычный
+
+#Day1Quiz.18e choice
+Gentle 
+Нежный
+
+#Day1Quiz.18f choice
+Rough 
+Жёсткий
+
+#Day1Quiz.190 choice
+Fast 
+Быстрый
+
+#Day1Quiz.191 choice
+Slow 
+Медленный
+
+#Day1Quiz.192 choice
+Powerful 
+Мощный
+
+#Day1Quiz.193 -
+Sex education is... 
+Половое воспитание — это…
+
+#Day1Quiz.194 choice
+A good TV show 
+Годный сериал
+
+#Day1Quiz.195 choice
+Learned at school 
+Школьный предмет
+
+#Day1Quiz.196 choice
+Non-existent 
+То, чего не существует
+
+#Day1Quiz.197 choice
+What I'm studying right now 
+То, что я сейчас изучаю
+
+#Day1Quiz.198 choice
+My next lesson 
+Мой следующий урок
+
+#Day1Quiz.199 choice
+Through experience 
+Личный опыт
+
+#Day1Quiz.19a -
+What is something that both hurts and feels good? 
+Что одновременно и больно, и приятно?
+
+#Day1Quiz.19b choice
+Spanking 
+Шлепки
+
+#Day1Quiz.19c choice
+Getting a D+ 
+Кол с плюсом
+
+#Day1Quiz.19d choice
+The day after 
+Утро после
+
+#Day1Quiz.19e choice
+Sounding 
+Саундинг
+
+#Day1Quiz.19f choice
+Hair Pulling 
+Хватка за волосы
+
+#Day1Quiz.1a0 choice
+Choking 
+Придушивание
+
+#Day1Quiz.1a1 -
+Are you a big spoon or a little spoon?  
+Ты большая ложка или маленькая?
+
+#Day1Quiz.1a2 choice
+Little Spoon
+Маленькая
+
+#Day1Quiz.1a3 choice
+Big Spoon
+Большая
+
+#Day1Quiz.1a4 choice
+Depends on the mood.
+По настроению
+
+#Day1Quiz.1a5 -
+Preferred Undies?  
+Какие трусы предпочитаешь?
+
+#Day1Quiz.1a6 choice
+Boxers
+Боксеры
+
+#Day1Quiz.1a7 choice
+Briefs
+Слипы
+
+#Day1Quiz.1a8 choice
+Jockstraps
+Джоки
+
+#Day1Quiz.1a9 -
+What do you wear to bed?  
+В чём спишь?
+
+#Day1Quiz.1aa choice
+Nothing	
+Ни в чём
+
+#Day1Quiz.1ab choice
+Undies
+В трусах
+
+#Day1Quiz.1ac choice
+Pajamas
+В пижаме
+
+#Day1Quiz.1ad -
+What's your height preference for a partner?  
+Какого роста должен быть твой партнёр?
+
+#Day1Quiz.1ae choice
+Taller
+Выше меня
+
+#Day1Quiz.1af choice
+Shorter
+Ниже меня
+
+#Day1Quiz.1b0 choice
+Doesn't matter
+Неважно
+
+#Day1Quiz.1b1 -
+Hickies?  
+Засосы?
+
+#Day1Quiz.1b2 choice
+No way
+Ни за что
+
+#Day1Quiz.1b3 choice
+Yes, please
+Да, пожалуйста
+
+#Day1Quiz.1b4 -
+Fitness…
+Фитнес…
+
+#Day1Quiz.1b5 choice
+Does walking count? 
+Ходьба считается?
+
+#Day1Quiz.1b6 choice
+It's part of a healthy daily routine 
+Часть здорового распорядка дня
+
+#Day1Quiz.1b7 choice
+Getting out of bed 
+Вылезти из кровати
+
+#Day1Quiz.1b8 choice
+Dick in yo' mouth 
+…ни-ка мой член себе в рот
+
+#Day1Quiz.1b9 choice
+Sex burns calories 
+Секс сжигает калории
+
+#Day1Quiz.1ba choice
+People at the gym know me 
+В зале меня все знают
+
+#Day1Quiz.1bb ace
+Wha? What does this have to do with anything? 
+Чего? А это тут вообще при чём?
+
+#Day1Quiz.1bc ace
+Okay, I’m down to the last one… 
+Так, остался последний…
+
+#Day1Quiz.1bd -
+What useless power would you have? 
+Какая бесполезная суперспособность была бы у тебя?
+
+#Day1Quiz.1be choice
+Control Squirrels 
+Управление белками
+
+#Day1Quiz.1bf choice
+See three seconds into the future 
+Видение будущего на три секунды
+
+#Day1Quiz.1c0 choice
+Stench Generation 
+Генерация вони
+
+#Day1Quiz.1c1 choice
+Digest Anything 
+Переваривание чего угодно
+
+#Day1Quiz.1c2 choice
+Read your own mind 
+Чтение собственных мыслей
+
+#Day1Quiz.1c3 choice
+Grow arm hair at will 
+Рост волос на руках по желанию
+
+#Day1Quiz.1c4 -
+What secret agent alias sounds most interesting to you?
+Какой псевдоним для секретного агента звучит интереснее всего?
+
+#Day1Quiz.1c5 choice
+Neo Mendez
+Нео Мендес
+
+#Day1Quiz.1c6 choice
+Speedo Sound Sonic
+Соник Скорость Плавок
+
+#Day1Quiz.1c7 choice
+Deedee Megadoodoo
+Диди Мегакака
+
+#Day1Quiz.1c8 choice
+Youtoob Mizushima
+Ютуб Мидзусима
+
+#Day1Quiz.1c9 choice
+Feel Coolsong
+Фил Кулсонг
+
+#Day1Quiz.1ca choice
+James Manscape
+Джеймс Бритт
+
+#Day1Quiz.1cb -
+What drag name resonates to you the most?
+Какое дрэг-имя тебе ближе всего?
+
+#Day1Quiz.1cc choice
+Toes Tickles
+Щекотилия Пяткина
+
+#Day1Quiz.1cd choice
+Marie Cumdump
+Мари Кончи-Сюда
+
+#Day1Quiz.1ce choice
+Busty Ray Bottoms
+Бюстина Рэй Боттомс
+
+#Day1Quiz.1cf choice
+Was Abby
+Вася Би
+
+#Day1Quiz.1d0 choice
+Myschlong Jordan
+Майчлен Джордан
+
+#Day1Quiz.1d1 choice
+Daddy Thirdleg
+Папочка Третья Нога
+
+#Day1Quiz.1d2 -
+What's your spirit animal?
+Кто твоё тотемное животное?
+
+#Day1Quiz.1d3 choice
+Golden retriever with an energy drink
+Золотистый ретривер под энергетиком
+
+#Day1Quiz.1d4 choice
+Socially awkward penguin
+Социально неловкий пингвин
+
+#Day1Quiz.1d5 choice
+Hungover orangutan
+Орангутан с бодуна
+
+#Day1Quiz.1d6 choice
+Crispy cum sock
+Хрустящий дроч-носок
+
+#Day1Quiz.1d7 choice
+Kink Panther
+Кинковая пантера
+
+#Day1Quiz.1d8 choice
+A rock with googly eyes
+Булыжник с глазками
+
+#Day1Quiz.1d9 -
+What mythical creature would you like to ride? 
+Какое мифическое существо ты бы оседлал?
+
+#Day1Quiz.1da choice
+Cerberus 
+Цербера
+
+#Day1Quiz.1db choice
+Hydra 
+Гидру
+
+#Day1Quiz.1dc choice
+Centaur 
+Кентавра
+
+#Day1Quiz.1dd choice
+Chimera 
+Химеру
+
+#Day1Quiz.1de choice
+Pegasus 
+Пегаса
+
+#Day1Quiz.1df choice
+Minotaur 
+Минотавра
+
+#Day1Quiz.1e0 -
+What's your password? 
+Какой у тебя пароль?
+
+#Day1Quiz.1e1 choice
+My birthday 
+День рождения
+
+#Day1Quiz.1e2 choice
+A randomly generated password 
+Случайно сгенерированный
+
+#Day1Quiz.1e3 choice
+FunnyJoke69$ 
+FunnyJoke69$
+
+#Day1Quiz.1e4 choice
+password123 
+password123
+
+#Day1Quiz.1e5 choice
+My phone number reversed
+Мой номер задом наперёд
+
+#Day1Quiz.1e6 choice
+I don't need one
+Мне пароль не нужен
+
+#Day1Quiz.1e7 -
+If you were a pizza topping, what would you be?
+Будь ты начинкой для пиццы — то какой?
+
+#Day1Quiz.1e8 choice
+Mushroom - I'm a fun-gi, get it?
+Шампиньон — я же чемпиньон, сечёшь?
+
+#Day1Quiz.1e9 choice
+Cheese - For four times the stickiness
+Сыр — липну в четыре раза сильнее
+
+#Day1Quiz.1ea choice
+Olives - You either love me or hate me
+Оливки — меня либо любят, либо ненавидят
+
+#Day1Quiz.1eb choice
+Pineapple - Everyone fucking hates me
+Ананас — меня, блядь, ненавидят все
+
+#Day1Quiz.1ec choice
+Salami - I'm packed with meat and heat
+Салями — во мне полно мяса и огня
+
+#Day1Quiz.1ed choice
+Onions - I'll make you cry with every layer I peel
+Лук — кто меня раздевает, тот слёзы проливает
+
+#Day1Quiz.1ee -
+During a zombie apocalypse… 
+Начался зомби-апокалипсис…
+
+#Day1Quiz.1ef choice
+Accept the end of the world 
+Смирюсь с концом света
+
+#Day1Quiz.1f0 choice
+Fortify a safehouse / Find a hideout 
+Укреплю убежище / Найду укрытие
+
+#Day1Quiz.1f1 choice
+Secure myself a weapon 
+Раздобуду оружие
+
+#Day1Quiz.1f2 choice
+Eat them before they eat you 
+Съем их раньше, чем они меня
+
+#Day1Quiz.1f3 choice
+Gather supplies 
+Соберу припасы
+
+#Day1Quiz.1f4 choice
+Look for survivors 
+Поищу выживших
+
+#Day1Quiz.1f5 -
+If everyone's hair on their head turns into pasta, which works best?
+Если волосы у всех превратятся в макароны — какие лучше всего?
+
+#Day1Quiz.1f6 choice
+Fusilli - for those luscious curls
+Фузилли — ради роскошных кудрей
+
+#Day1Quiz.1f7 choice
+Macaroni - It's short enough to maintain
+Рожки — коротко и без мороки
+
+#Day1Quiz.1f8 choice
+Farfalle - It's shaped like a ribbon
+Фарфалле — они же как бантики
+
+#Day1Quiz.1f9 choice
+Ravioli - I can put stuff inside it 
+Равиоли — в них можно что-нибудь засунуть
+
+#Day1Quiz.1fa choice
+Spaghetti - I can style it 
+Спагетти — их можно уложить
+
+#Day1Quiz.1fb choice
+Lasagna - I can stack it 
+Лазанья — её можно сложить слоями
+
+#Day1Quiz.1fc -
+How do you answer your  phone? 
+Как ты отвечаешь на звонок?
+
+#Day1Quiz.1fd choice
+Hi, how are you? 
+Привет, как дела?
+
+#Day1Quiz.1fe choice
+Who is this? 
+Кто это?
+
+#Day1Quiz.1ff choice
+What do you want? 
+Чего надо?
+
+#Day1Quiz.200 choice
+No, this is Patrick
+Нет, это Патрик
+
+#Day1Quiz.201 choice
+Hey! What's up? 
+Здоров! Чё как?
+
+#Day1Quiz.202 choice
+Hello?
+Алло?
+
+#Day1Quiz.203 -
+In the hit BL game, Camp Buddy -  which is your first route?
+Чей рут в хитовой BL-игре Camp Buddy ты проходишь первым?
+
+#Day1Quiz.204 choice
+Hiro
+Хиро
+
+#Day1Quiz.205 choice
+Hunter
+Хантер
+
+#Day1Quiz.206 choice
+Yoichi
+Ёити
+
+#Day1Quiz.207 choice
+Keitaro
+Кэйтаро
+
+#Day1Quiz.208 choice
+Natsumi
+Нацуми
+
+#Day1Quiz.209 choice
+Taiga
+Тайга
+
+#Day1Quiz.20a -
+The best way to say goodbye is
+Лучший способ попрощаться — это…
+
+#Day1Quiz.20b choice
+Hasta la vista, baby.
+Аста ла виста, бейби.
+
+#Day1Quiz.20c choice
+May the force be with you…
+Да пребудет с тобой Сила…
+
+#Day1Quiz.20d choice
+Sashay… Away.
+Сашей… эвей.
+
+#Day1Quiz.20e choice
+Brofist!
+Брофист!
+
+#Day1Quiz.20f choice
+To be continued…
+Продолжение следует…
+
+#Day1Quiz.210 choice
+Live long and prosper.
+Живи долго и процветай.
+
+#Day1Quiz.211 -
+What petty offense would you most likely be caught for?
+За что тебя, скорее всего, повяжут по мелочи?
+
+#Day1Quiz.212 choice
+Jaywalking
+За переход на красный
+
+#Day1Quiz.213 choice
+Bribery
+За взятку
+
+#Day1Quiz.214 choice
+Public Intoxication
+За пьянку на улице
+
+#Day1Quiz.215 choice
+Indecent Exposure
+За обнажёнку на людях
+
+#Day1Quiz.216 choice
+Love Affair
+За интрижку
+
+#Day1Quiz.217 choice
+Trespassing
+За незаконное проникновение
+
+#Day1Quiz.218 -
+An old lady and a baby are tied to a railroad track…
+К рельсам привязаны старушка и младенец…
+
+#Day1Quiz.219 choice
+Save the old lady
+Спасу старушку
+
+#Day1Quiz.21a choice
+There's no train in that scenario
+Про поезд в условии ни слова
+
+#Day1Quiz.21b choice
+Choo-choo!
+Чух-чух!
+
+#Day1Quiz.21c choice
+Lie down on the tracks as well
+Лягу на рельсы рядом
+
+#Day1Quiz.21d choice
+Save both
+Спасу обоих
+
+#Day1Quiz.21e choice
+Save the baby
+Спасу младенца
+
+#Day1Quiz.21f -
+How do you think the world will end?
+Как, по-твоему, наступит конец света?
+
+#Day1Quiz.220 choice
+Solar flare
+Вспышка на Солнце
+
+#Day1Quiz.221 choice
+A great flood
+Великий потоп
+
+#Day1Quiz.222 choice
+Zero birth rate
+Нулевая рождаемость
+
+#Day1Quiz.223 choice
+Nuclear explosion
+Ядерный взрыв
+
+#Day1Quiz.224 choice
+With you~
+Вместе с тобой~
+
+#Day1Quiz.225 choice
+Plague
+Чума
+
+#Day1Quiz.226 -
+If you were to be reincarnated, what would you be?
+Если бы ты переродился, то кем?
+
+#Day1Quiz.227 choice
+Cheesecake
+Чизкейком
+
+#Day1Quiz.228 choice
+Slime
+Слизью
+
+#Day1Quiz.229 choice
+Glory Hole
+Глори-холом
+
+#Day1Quiz.22a choice
+Overlord
+Оверлордом
+
+#Day1Quiz.22b choice
+No thanks
+Нет уж, спасибо
+
+#Day1Quiz.22c choice
+Sword
+Мечом
+
+#Day1Quiz.22d -
+If your ass was a tree, what tree would it be?
+Если бы твоя задница была деревом — то каким?
+
+#Day1Quiz.22e choice
+What the…
+Какого…
+
+#Day1Quiz.22f choice
+My ass wouldn't ever be a tree.
+Моя задница деревом не будет никогда.
+
+#Day1Quiz.230 choice
+Willow?
+Ива?
+
+#SkipQuiz.1 -
+You have already completed the minigame before. Would you like to skip the quiz?
+Ты уже проходил эту мини-игру. Пропустить анкету?
+
+#SkipQuiz.2 choice
+Skip the Quiz
+Пропустить анкету
+
+#SkipQuiz.3 choice
+Proceed to Quiz
+Заполнить анкету
+
+#SkipQuiz.4 -
+Which sport is your preference?
+Какой спорт тебе ближе?
+
+#SkipQuiz.5 choice
+Soccer
+Футбол
+
+#SkipQuiz.6 choice
+Swimming
+Плавание
+
+#SkipQuiz.7 choice
+Wrestling
+Борьба
+
+#SkipQuiz.8 choice
+Volleyball
+Волейбол
+
+#SkipQuiz.9 choice
+Basketball
+Баскетбол
+
+#SkipQuiz.a choice
+Football
+Ам. футбол

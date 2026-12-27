@@ -1,0 +1,103 @@
+#~a75aca3e ace
+Whaa, it's been a long day...
+Уф-ф, ну и денёк выдался…
+
+#~176d940e ace
+I'd really need a good night of rest...
+Мне бы сейчас как следует выспаться…
+
+#~7f5e71f4 choice
+This is button 1
+Это кнопка 1
+
+#~7549f1c3 choice
+This is button 2
+Это кнопка 2
+
+#~17ee51d5 choice
+This is button 3
+Это кнопка 3
+
+#~f5483bc7 choice
+This is button 4
+Это кнопка 4
+
+#~262bc6da choice
+This is button 5
+Это кнопка 5
+
+#~3e92583c choice
+This is button 6
+Это кнопка 6
+
+#~2e2a665b ace
+button 1
+кнопка 1
+
+#~46867fb1 ace
+button 2
+кнопка 2
+
+#~6bd6401 ace
+button 3
+кнопка 3
+
+#~294908c4 ace
+button 4
+кнопка 4
+
+#~25fc9471 ace
+button 5
+кнопка 5
+
+#~23f0bf56 ace
+button 6
+кнопка 6
+
+#~c4054d0f ace
+Actually, I'll just head to the dorm and call it a day...
+Хотя нет, пойду-ка в общагу, на сегодня хватит…
+
+#~3a5c0a50 ace
+Let me get into eepy sleepy mode!
+Включаю режим «спатеньки»!
+
+#~2807e653 ace
+Muuuch better! Finally getting a break...
+Во-о-от, так-то лучше! Наконец-то передышка…
+
+#~e48d5164 ace
+After all that... 
+После всего этого…
+
+#~5e870b66 ace
+Action...
+Движа…
+
+#~3c55b1e5 ace
+Let's have some weeeeell deserved fun hehe~
+Можно и оторваться — заслу-у-уженно, хе-хе~
+
+#~e162fb6f ace
+I need to change my clothes first...
+Только сначала переоденусь…
+
+#~ecafe730 ace
+The exterior of the dorm is so peaceful...
+Как же спокойно возле общаги…
+
+#~12f2c4cf ace
+Oh! Leo is there! Should I go talk to him?
+О! Там Лео! Подойти поболтать?
+
+#~e290b662 ace
+Hey Leo! What's up?
+Привет, Лео! Как оно?
+
+#~952bb08d leo
+Hey Ace! I was heading to my room!
+Привет, Эйс! А я как раз к себе иду!
+
+#~1b1e3a6f leo
+I'm so tired... I've been studying all day...
+Я так вымотался… Весь день за учёбой просидел…

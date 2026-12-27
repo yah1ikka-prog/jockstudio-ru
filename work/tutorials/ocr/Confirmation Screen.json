@@ -1,0 +1,1267 @@
+{
+ "name": "Confirmation Screen",
+ "size": [
+  2048,
+  1024
+ ],
+ "paragraphs": [
+  {
+   "id": 0,
+   "box": [
+    173,
+    24,
+    1104,
+    125
+   ],
+   "n_lines": 3,
+   "line_h": 27.3,
+   "pitch": 35.0,
+   "color": "white",
+   "text": "Jocks,Camera,Action!ThePhotoshootPhaseallowsbothAceandtheJockstoperformin a photoshoot and increase their [c]Performance Stats![/c] Now that you've selected your stage and outfits, pick your focus, difficulty, and get that camera flashing!",
+   "lines": [
+    {
+     "box": [
+      178,
+      24,
+      1104,
+      47
+     ],
+     "text": "Jocks,Camera,Action!ThePhotoshootPhaseallowsbothAceandtheJockstoperformin",
+     "score": 0.92
+    },
+    {
+     "box": [
+      173,
+      59,
+      1103,
+      87
+     ],
+     "text": "a photoshoot and increase their Performance Stats! Now that you've selected your stage",
+     "score": 0.93
+    },
+    {
+     "box": [
+      173,
+      94,
+      877,
+      125
+     ],
+     "text": "and outfits, pick your focus, difficulty, and get that camera flashing!",
+     "score": 0.94
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "box": [
+    1307,
+    37,
+    1549,
+    66
+   ],
+   "n_lines": 1,
+   "line_h": 29.0,
+   "pitch": null,
+   "color": "cyan",
+   "text": "Focused Character",
+   "lines": [
+    {
+     "box": [
+      1307,
+      37,
+      1549,
+      66
+     ],
+     "text": "Focused Character",
+     "score": 0.89
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "box": [
+    1823,
+    89,
+    1980,
+    128
+   ],
+   "n_lines": 1,
+   "line_h": 39.0,
+   "pitch": null,
+   "color": "white",
+   "text": "FOCUS",
+   "lines": [
+    {
+     "box": [
+      1823,
+      89,
+      1980,
+      128
+     ],
+     "text": "FOCUS",
+     "score": 0.83
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "box": [
+    1270,
+    101,
+    1684,
+    129
+   ],
+   "n_lines": 1,
+   "line_h": 28.0,
+   "pitch": null,
+   "color": "white",
+   "text": "As the final part of the Photoshoot Plan,",
+   "lines": [
+    {
+     "box": [
+      1270,
+      101,
+      1684,
+      129
+     ],
+     "text": "As the final part of the Photoshoot Plan,",
+     "score": 0.9
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "box": [
+    1271,
+    134,
+    1676,
+    154
+   ],
+   "n_lines": 1,
+   "line_h": 20.0,
+   "pitch": null,
+   "color": "white",
+   "text": "chooseaJocktoFocus'on-hewill be",
+   "lines": [
+    {
+     "box": [
+      1271,
+      134,
+      1676,
+      154
+     ],
+     "text": "chooseaJocktoFocus'on-hewill be",
+     "score": 0.91
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "box": [
+    1269,
+    161,
+    1680,
+    188
+   ],
+   "n_lines": 1,
+   "line_h": 27.0,
+   "pitch": null,
+   "color": "white",
+   "text": "the character you play in the minigame,",
+   "lines": [
+    {
+     "box": [
+      1269,
+      161,
+      1680,
+      188
+     ],
+     "text": "the character you play in the minigame,",
+     "score": 0.91
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "box": [
+    1271,
+    194,
+    1707,
+    274
+   ],
+   "n_lines": 3,
+   "line_h": 22.0,
+   "pitch": 28.5,
+   "color": "white",
+   "text": "andyourperformancewilldirectlyimpact [c]howmuchPerformanceStatsheearns.[/c] Abetterperformance equalsmore [c]Stats![/c]",
+   "lines": [
+    {
+     "box": [
+      1272,
+      194,
+      1707,
+      214
+     ],
+     "text": "andyourperformancewilldirectlyimpact",
+     "score": 0.9
+    },
+    {
+     "box": [
+      1271,
+      221,
+      1681,
+      244
+     ],
+     "text": "howmuchPerformanceStatsheearns.",
+     "score": 0.9
+    },
+    {
+     "box": [
+      1271,
+      251,
+      1699,
+      274
+     ],
+     "text": "Abetterperformance equalsmore Stats!",
+     "score": 0.89
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "box": [
+    83,
+    199,
+    277,
+    226
+   ],
+   "n_lines": 1,
+   "line_h": 27.0,
+   "pitch": null,
+   "color": "cyan",
+   "text": "Stage Selected",
+   "lines": [
+    {
+     "box": [
+      83,
+      199,
+      277,
+      226
+     ],
+     "text": "Stage Selected",
+     "score": 0.88
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "box": [
+    37,
+    257,
+    351,
+    312
+   ],
+   "n_lines": 2,
+   "line_h": 25.5,
+   "pitch": 32.0,
+   "color": "white",
+   "text": "Shows your selection of [c]Stage[/c] and its variant.",
+   "lines": [
+    {
+     "box": [
+      37,
+      257,
+      351,
+      285
+     ],
+     "text": "Shows your selection of Stage",
+     "score": 0.89
+    },
+    {
+     "box": [
+      38,
+      289,
+      194,
+      312
+     ],
+     "text": "and its variant.",
+     "score": 0.91
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "box": [
+    774,
+    282,
+    1243,
+    321
+   ],
+   "n_lines": 1,
+   "line_h": 39.0,
+   "pitch": null,
+   "color": "white",
+   "text": "PHOTOSHOOTAPLAN",
+   "lines": [
+    {
+     "box": [
+      774,
+      282,
+      1243,
+      321
+     ],
+     "text": "PHOTOSHOOTAPLAN",
+     "score": 0.91
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "box": [
+    538,
+    292,
+    638,
+    311
+   ],
+   "n_lines": 1,
+   "line_h": 19.0,
+   "pitch": null,
+   "color": "white",
+   "text": "FILMING ROOM",
+   "lines": [
+    {
+     "box": [
+      538,
+      292,
+      638,
+      311
+     ],
+     "text": "FILMING ROOM",
+     "score": 0.87
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "box": [
+    569,
+    320,
+    608,
+    334
+   ],
+   "n_lines": 1,
+   "line_h": 14.0,
+   "pitch": null,
+   "color": "white",
+   "text": "COUCH",
+   "lines": [
+    {
+     "box": [
+      569,
+      320,
+      608,
+      334
+     ],
+     "text": "COUCH",
+     "score": 0.82
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "box": [
+    1267,
+    337,
+    1502,
+    373
+   ],
+   "n_lines": 1,
+   "line_h": 36.0,
+   "pitch": null,
+   "color": "white",
+   "text": "SELECT [c]FOCUS[/c]",
+   "lines": [
+    {
+     "box": [
+      1267,
+      337,
+      1502,
+      373
+     ],
+     "text": "SELECT FOCUS",
+     "score": 0.9
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "box": [
+    144,
+    378,
+    388,
+    407
+   ],
+   "n_lines": 1,
+   "line_h": 29.0,
+   "pitch": null,
+   "color": "cyan",
+   "text": "Character Selector",
+   "lines": [
+    {
+     "box": [
+      144,
+      378,
+      388,
+      407
+     ],
+     "text": "Character Selector",
+     "score": 0.85
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "box": [
+    1687,
+    434,
+    1906,
+    463
+   ],
+   "n_lines": 1,
+   "line_h": 29.0,
+   "pitch": null,
+   "color": "cyan",
+   "text": "BoosterSelector",
+   "lines": [
+    {
+     "box": [
+      1687,
+      434,
+      1906,
+      463
+     ],
+     "text": "BoosterSelector",
+     "score": 0.88
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "box": [
+    98,
+    441,
+    381,
+    582
+   ],
+   "n_lines": 5,
+   "line_h": 23.6,
+   "pitch": 29.2,
+   "color": "white",
+   "text": "Shows you which Jocks are wearingwhichcostume. Additionally,Jockscanbe clicked on to select who is [c]Focused'.[/c]",
+   "lines": [
+    {
+     "box": [
+      98,
+      441,
+      381,
+      466
+     ],
+     "text": "Shows you which Jocks are",
+     "score": 0.87
+    },
+    {
+     "box": [
+      99,
+      472,
+      348,
+      495
+     ],
+     "text": "wearingwhichcostume.",
+     "score": 0.89
+    },
+    {
+     "box": [
+      99,
+      501,
+      368,
+      524
+     ],
+     "text": "Additionally,Jockscanbe",
+     "score": 0.89
+    },
+    {
+     "box": [
+      98,
+      530,
+      371,
+      553
+     ],
+     "text": "clicked on to select who is",
+     "score": 0.9
+    },
+    {
+     "box": [
+      101,
+      558,
+      207,
+      582
+     ],
+     "text": "Focused'.",
+     "score": 0.74
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "box": [
+    1643,
+    502,
+    1984,
+    727
+   ],
+   "n_lines": 8,
+   "line_h": 23.2,
+   "pitch": 29.1,
+   "color": "white",
+   "text": "Optionally,selectaboosterto [c]assistwithPerformanceStat[/c] gains during the photoshoot for all [c]Jocks.Boosters[/c] canbe acquired through various means around Olympus University. [c]Note - this feature is not available in the Jock StudioDemo.[/c]",
+   "lines": [
+    {
+     "box": [
+      1646,
+      502,
+      1955,
+      525
+     ],
+     "text": "Optionally,selectaboosterto",
+     "score": 0.93
+    },
+    {
+     "box": [
+      1645,
+      531,
+      1949,
+      554
+     ],
+     "text": "assistwithPerformanceStat",
+     "score": 0.89
+    },
+    {
+     "box": [
+      1644,
+      559,
+      1970,
+      585
+     ],
+     "text": "gains during the photoshoot for",
+     "score": 0.9
+    },
+    {
+     "box": [
+      1644,
+      589,
+      1918,
+      613
+     ],
+     "text": "all Jocks.Boosters canbe",
+     "score": 0.88
+    },
+    {
+     "box": [
+      1645,
+      619,
+      1984,
+      642
+     ],
+     "text": "acquired through various means",
+     "score": 0.88
+    },
+    {
+     "box": [
+      1643,
+      648,
+      1930,
+      673
+     ],
+     "text": "around Olympus University.",
+     "score": 0.91
+    },
+    {
+     "box": [
+      1643,
+      684,
+      1964,
+      705
+     ],
+     "text": "Note - this feature is not available in the",
+     "score": 0.92
+    },
+    {
+     "box": [
+      1644,
+      706,
+      1791,
+      727
+     ],
+     "text": "Jock StudioDemo.",
+     "score": 0.88
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "box": [
+    556,
+    576,
+    602,
+    590
+   ],
+   "n_lines": 1,
+   "line_h": 14.0,
+   "pitch": null,
+   "color": "white",
+   "text": "DEREK",
+   "lines": [
+    {
+     "box": [
+      556,
+      576,
+      602,
+      590
+     ],
+     "text": "DEREK",
+     "score": 0.79
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "box": [
+    828,
+    579,
+    855,
+    594
+   ],
+   "n_lines": 1,
+   "line_h": 15.0,
+   "pitch": null,
+   "color": "white",
+   "text": "LEO",
+   "lines": [
+    {
+     "box": [
+      828,
+      579,
+      855,
+      594
+     ],
+     "text": "LEO",
+     "score": 0.74
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "box": [
+    1097,
+    580,
+    1135,
+    591
+   ],
+   "n_lines": 1,
+   "line_h": 11.0,
+   "pitch": null,
+   "color": "white",
+   "text": "AVAN",
+   "lines": [
+    {
+     "box": [
+      1097,
+      580,
+      1135,
+      591
+     ],
+     "text": "AVAN",
+     "score": 0.79
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "box": [
+    1224,
+    594,
+    1272,
+    607
+   ],
+   "n_lines": 1,
+   "line_h": 13.0,
+   "pitch": null,
+   "color": "white",
+   "text": "ZAYNE",
+   "lines": [
+    {
+     "box": [
+      1224,
+      594,
+      1272,
+      607
+     ],
+     "text": "ZAYNE",
+     "score": 0.79
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "box": [
+    689,
+    595,
+    741,
+    612
+   ],
+   "n_lines": 1,
+   "line_h": 17.0,
+   "pitch": null,
+   "color": "white",
+   "text": "BRYCE",
+   "lines": [
+    {
+     "box": [
+      689,
+      595,
+      741,
+      612
+     ],
+     "text": "BRYCE",
+     "score": 0.75
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "box": [
+    957,
+    599,
+    983,
+    610
+   ],
+   "n_lines": 1,
+   "line_h": 11.0,
+   "pitch": null,
+   "color": "white",
+   "text": "ACE",
+   "lines": [
+    {
+     "box": [
+      957,
+      599,
+      983,
+      610
+     ],
+     "text": "ACE",
+     "score": 0.74
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "box": [
+    142,
+    644,
+    376,
+    671
+   ],
+   "n_lines": 1,
+   "line_h": 27.0,
+   "pitch": null,
+   "color": "cyan",
+   "text": "DifficultySelector",
+   "lines": [
+    {
+     "box": [
+      142,
+      644,
+      376,
+      671
+     ],
+     "text": "DifficultySelector",
+     "score": 0.89
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "box": [
+    671,
+    684,
+    717,
+    701
+   ],
+   "n_lines": 1,
+   "line_h": 17.0,
+   "pitch": null,
+   "color": "white",
+   "text": "EASY",
+   "lines": [
+    {
+     "box": [
+      671,
+      684,
+      717,
+      701
+     ],
+     "text": "EASY",
+     "score": 0.79
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "box": [
+    804,
+    684,
+    853,
+    701
+   ],
+   "n_lines": 1,
+   "line_h": 17.0,
+   "pitch": null,
+   "color": "white",
+   "text": "HARD",
+   "lines": [
+    {
+     "box": [
+      804,
+      684,
+      853,
+      701
+     ],
+     "text": "HARD",
+     "score": 0.77
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "box": [
+    858,
+    684,
+    937,
+    701
+   ],
+   "n_lines": 1,
+   "line_h": 17.0,
+   "pitch": null,
+   "color": "white",
+   "text": "EXTREME",
+   "lines": [
+    {
+     "box": [
+      858,
+      684,
+      937,
+      701
+     ],
+     "text": "EXTREME",
+     "score": 0.85
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "box": [
+    728,
+    686,
+    795,
+    700
+   ],
+   "n_lines": 1,
+   "line_h": 14.0,
+   "pitch": null,
+   "color": "white",
+   "text": "NORMAL",
+   "lines": [
+    {
+     "box": [
+      728,
+      686,
+      795,
+      700
+     ],
+     "text": "NORMAL",
+     "score": 0.65
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "box": [
+    105,
+    705,
+    403,
+    733
+   ],
+   "n_lines": 1,
+   "line_h": 28.0,
+   "pitch": null,
+   "color": "white",
+   "text": "Select the [c]Difficulty[/c] level for",
+   "lines": [
+    {
+     "box": [
+      105,
+      705,
+      403,
+      733
+     ],
+     "text": "Select the Difficulty level for",
+     "score": 0.9
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "box": [
+    104,
+    739,
+    405,
+    878
+   ],
+   "n_lines": 5,
+   "line_h": 23.4,
+   "pitch": 28.8,
+   "color": "white",
+   "text": "theminigameofthefocused character.Higher difficulties are more challenging, but offera higher [c]Performance Stat[/c] reward!",
+   "lines": [
+    {
+     "box": [
+      108,
+      739,
+      400,
+      759
+     ],
+     "text": "theminigameofthefocused",
+     "score": 0.91
+    },
+    {
+     "box": [
+      106,
+      767,
+      405,
+      790
+     ],
+     "text": "character.Higher difficulties",
+     "score": 0.91
+    },
+    {
+     "box": [
+      104,
+      794,
+      377,
+      821
+     ],
+     "text": "are more challenging, but",
+     "score": 0.89
+    },
+    {
+     "box": [
+      106,
+      825,
+      394,
+      848
+     ],
+     "text": "offera higher Performance",
+     "score": 0.87
+    },
+    {
+     "box": [
+      105,
+      854,
+      239,
+      878
+     ],
+     "text": "Stat reward!",
+     "score": 0.87
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "box": [
+    733,
+    749,
+    856,
+    766
+   ],
+   "n_lines": 1,
+   "line_h": 17.0,
+   "pitch": null,
+   "color": "white",
+   "text": "DIFFICULTY",
+   "lines": [
+    {
+     "box": [
+      733,
+      749,
+      856,
+      766
+     ],
+     "text": "DIFFICULTY",
+     "score": 0.78
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "box": [
+    1186,
+    749,
+    1287,
+    766
+   ],
+   "n_lines": 1,
+   "line_h": 17.0,
+   "pitch": null,
+   "color": "white",
+   "text": "BOOSTER",
+   "lines": [
+    {
+     "box": [
+      1186,
+      749,
+      1287,
+      766
+     ],
+     "text": "BOOSTER",
+     "score": 0.82
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "box": [
+    1506,
+    808,
+    1946,
+    981
+   ],
+   "n_lines": 6,
+   "line_h": 25.8,
+   "pitch": 29.4,
+   "color": "white",
+   "text": "Skips the Photoshoot Minigame, giving all characters a default [minimum] score. [c]APlease[/c] note-you [c]can skip[/c] individual minigames after pressing [c]'Go'[/c] and only play the ones you want, if you do not wish to skip all minigames.",
+   "lines": [
+    {
+     "box": [
+      1507,
+      808,
+      1946,
+      833
+     ],
+     "text": "Skips the Photoshoot Minigame, giving all",
+     "score": 0.9
+    },
+    {
+     "box": [
+      1506,
+      838,
+      1906,
+      862
+     ],
+     "text": "characters a default [minimum] score.",
+     "score": 0.88
+    },
+    {
+     "box": [
+      1513,
+      867,
+      1925,
+      893
+     ],
+     "text": "APlease note-you can skip individual",
+     "score": 0.89
+    },
+    {
+     "box": [
+      1506,
+      895,
+      1914,
+      922
+     ],
+     "text": "minigames after pressing 'Go' and only",
+     "score": 0.89
+    },
+    {
+     "box": [
+      1506,
+      924,
+      1935,
+      951
+     ],
+     "text": "play the ones you want, if you do not wish",
+     "score": 0.9
+    },
+    {
+     "box": [
+      1506,
+      955,
+      1738,
+      981
+     ],
+     "text": "to skip all minigames.",
+     "score": 0.91
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "box": [
+    976,
+    819,
+    1056,
+    861
+   ],
+   "n_lines": 1,
+   "line_h": 42.0,
+   "pitch": null,
+   "color": "white",
+   "text": "GO!",
+   "lines": [
+    {
+     "box": [
+      976,
+      819,
+      1056,
+      861
+     ],
+     "text": "GO!",
+     "score": 0.73
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "box": [
+    1155,
+    827,
+    1229,
+    859
+   ],
+   "n_lines": 1,
+   "line_h": 32.0,
+   "pitch": null,
+   "color": "white",
+   "text": "SKIP",
+   "lines": [
+    {
+     "box": [
+      1155,
+      827,
+      1229,
+      859
+     ],
+     "text": "SKIP",
+     "score": 0.76
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "box": [
+    794,
+    828,
+    879,
+    855
+   ],
+   "n_lines": 1,
+   "line_h": 27.0,
+   "pitch": null,
+   "color": "white",
+   "text": "BACK",
+   "lines": [
+    {
+     "box": [
+      794,
+      828,
+      879,
+      855
+     ],
+     "text": "BACK",
+     "score": 0.79
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "box": [
+    978,
+    913,
+    1453,
+    996
+   ],
+   "n_lines": 3,
+   "line_h": 26.0,
+   "pitch": 29.0,
+   "color": "white",
+   "text": "Start the Photoshoot Minigame with the selected [c]Stage, Costume, Focused[/c] character, [c]Difficulty[/c] and [c]Boosters![/c]",
+   "lines": [
+    {
+     "box": [
+      979,
+      913,
+      1392,
+      938
+     ],
+     "text": "Start the Photoshoot Minigame with the",
+     "score": 0.94
+    },
+    {
+     "box": [
+      978,
+      941,
+      1453,
+      969
+     ],
+     "text": "selected Stage, Costume, Focused character,",
+     "score": 0.93
+    },
+    {
+     "box": [
+      980,
+      971,
+      1228,
+      996
+     ],
+     "text": "Difficulty and Boosters!",
+     "score": 0.9
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "box": [
+    487,
+    950,
+    917,
+    970
+   ],
+   "n_lines": 1,
+   "line_h": 20.0,
+   "pitch": null,
+   "color": "white",
+   "text": "ReturntothePhotoshootOutfitSelection.",
+   "lines": [
+    {
+     "box": [
+      487,
+      950,
+      917,
+      970
+     ],
+     "text": "ReturntothePhotoshootOutfitSelection.",
+     "score": 0.94
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,955 @@
+{
+ "name": "Health App",
+ "size": [
+  2048,
+  1024
+ ],
+ "paragraphs": [
+  {
+   "id": 0,
+   "box": [
+    174,
+    23,
+    1008,
+    121
+   ],
+   "n_lines": 3,
+   "line_h": 25.0,
+   "pitch": 37.5,
+   "color": "white",
+   "text": "Need to know more about Ace's health? The [c]Health App,[/c] accessible through your Oracle Phone, lets you see various information about Ace's [c]Resources[/c] and [c]Performance Stats![/c]",
+   "lines": [
+    {
+     "box": [
+      174,
+      23,
+      1008,
+      48
+     ],
+     "text": "Need to know more about Ace's health? The Health App, accessible through your",
+     "score": 0.92
+    },
+    {
+     "box": [
+      174,
+      58,
+      944,
+      85
+     ],
+     "text": "Oracle Phone, lets you see various information about Ace's Resources and",
+     "score": 0.89
+    },
+    {
+     "box": [
+      176,
+      98,
+      381,
+      121
+     ],
+     "text": "Performance Stats!",
+     "score": 0.87
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "box": [
+    1448,
+    57,
+    1628,
+    87
+   ],
+   "n_lines": 1,
+   "line_h": 30.0,
+   "pitch": null,
+   "color": "cyan",
+   "text": "Hunger Meter",
+   "lines": [
+    {
+     "box": [
+      1448,
+      57,
+      1628,
+      87
+     ],
+     "text": "Hunger Meter",
+     "score": 0.86
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "box": [
+    1403,
+    122,
+    1700,
+    205
+   ],
+   "n_lines": 3,
+   "line_h": 22.7,
+   "pitch": 30.0,
+   "color": "white",
+   "text": "Shows Ace's current [c]Hunger[/c] levels.SeeResourceStats tutorial for more details!",
+   "lines": [
+    {
+     "box": [
+      1404,
+      122,
+      1700,
+      147
+     ],
+     "text": "Shows Ace's current Hunger",
+     "score": 0.9
+    },
+    {
+     "box": [
+      1405,
+      154,
+      1680,
+      174
+     ],
+     "text": "levels.SeeResourceStats",
+     "score": 0.89
+    },
+    {
+     "box": [
+      1403,
+      182,
+      1661,
+      205
+     ],
+     "text": "tutorial for more details!",
+     "score": 0.89
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "box": [
+    77,
+    197,
+    253,
+    227
+   ],
+   "n_lines": 1,
+   "line_h": 30.0,
+   "pitch": null,
+   "color": "cyan",
+   "text": "EnergyMeter",
+   "lines": [
+    {
+     "box": [
+      77,
+      197,
+      253,
+      227
+     ],
+     "text": "EnergyMeter",
+     "score": 0.75
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "box": [
+    1137,
+    251,
+    1547,
+    327
+   ],
+   "n_lines": 1,
+   "line_h": 76.0,
+   "pitch": null,
+   "color": "cyan",
+   "text": "555555555555555",
+   "lines": [
+    {
+     "box": [
+      1137,
+      251,
+      1547,
+      327
+     ],
+     "text": "555555555555555",
+     "score": 0.7
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "box": [
+    29,
+    258,
+    388,
+    346
+   ],
+   "n_lines": 3,
+   "line_h": 28.0,
+   "pitch": 28.5,
+   "color": "white",
+   "text": "Shows Ace's current available [c]Energy.[/c] Portions of the meter may change color as you gain energy",
+   "lines": [
+    {
+     "box": [
+      30,
+      258,
+      342,
+      283
+     ],
+     "text": "Shows Ace's current available",
+     "score": 0.89
+    },
+    {
+     "box": [
+      29,
+      287,
+      388,
+      315
+     ],
+     "text": "Energy. Portions of the meter may",
+     "score": 0.9
+    },
+    {
+     "box": [
+      29,
+      315,
+      363,
+      346
+     ],
+     "text": "change color as you gain energy",
+     "score": 0.93
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "box": [
+    910,
+    301,
+    950,
+    318
+   ],
+   "n_lines": 1,
+   "line_h": 17.0,
+   "pitch": null,
+   "color": "white",
+   "text": "GRACLE",
+   "lines": [
+    {
+     "box": [
+      910,
+      301,
+      950,
+      318
+     ],
+     "text": "GRACLE",
+     "score": 0.76
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "box": [
+    961,
+    330,
+    1054,
+    359
+   ],
+   "n_lines": 1,
+   "line_h": 29.0,
+   "pitch": null,
+   "color": "white",
+   "text": "HEALTH",
+   "lines": [
+    {
+     "box": [
+      961,
+      330,
+      1054,
+      359
+     ],
+     "text": "HEALTH",
+     "score": 0.81
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "box": [
+    29,
+    349,
+    368,
+    400
+   ],
+   "n_lines": 2,
+   "line_h": 22.5,
+   "pitch": 26.0,
+   "color": "white",
+   "text": "[c]above100%.SeeResourceStats[/c] tutorial for more details!",
+   "lines": [
+    {
+     "box": [
+      32,
+      349,
+      368,
+      369
+     ],
+     "text": "above100%.SeeResourceStats",
+     "score": 0.89
+    },
+    {
+     "box": [
+      29,
+      375,
+      289,
+      400
+     ],
+     "text": "tutorial for more details!",
+     "score": 0.92
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "box": [
+    1716,
+    359,
+    1896,
+    386
+   ],
+   "n_lines": 1,
+   "line_h": 27.0,
+   "pitch": null,
+   "color": "cyan",
+   "text": "Status Effects",
+   "lines": [
+    {
+     "box": [
+      1716,
+      359,
+      1896,
+      386
+     ],
+     "text": "Status Effects",
+     "score": 0.9
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "box": [
+    1672,
+    420,
+    1906,
+    533
+   ],
+   "n_lines": 4,
+   "line_h": 25.0,
+   "pitch": 30.0,
+   "color": "white",
+   "text": "[c]AnyStatusEffects[/c] currently affecting Ace.Hover over the status to see its effect.",
+   "lines": [
+    {
+     "box": [
+      1672,
+      420,
+      1864,
+      446
+     ],
+     "text": "AnyStatusEffects",
+     "score": 0.89
+    },
+    {
+     "box": [
+      1672,
+      449,
+      1866,
+      477
+     ],
+     "text": "currently affecting",
+     "score": 0.91
+    },
+    {
+     "box": [
+      1672,
+      481,
+      1876,
+      504
+     ],
+     "text": "Ace.Hover over the",
+     "score": 0.88
+    },
+    {
+     "box": [
+      1672,
+      510,
+      1906,
+      533
+     ],
+     "text": "status to see its effect.",
+     "score": 0.88
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "box": [
+    931,
+    478,
+    983,
+    503
+   ],
+   "n_lines": 1,
+   "line_h": 25.0,
+   "pitch": null,
+   "color": "white",
+   "text": "100%",
+   "lines": [
+    {
+     "box": [
+      931,
+      478,
+      983,
+      503
+     ],
+     "text": "100%",
+     "score": 0.73
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "box": [
+    1048,
+    478,
+    1093,
+    504
+   ],
+   "n_lines": 1,
+   "line_h": 26.0,
+   "pitch": null,
+   "color": "white",
+   "text": "10%",
+   "lines": [
+    {
+     "box": [
+      1048,
+      478,
+      1093,
+      504
+     ],
+     "text": "10%",
+     "score": 0.71
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "box": [
+    1001,
+    559,
+    1019,
+    570
+   ],
+   "n_lines": 1,
+   "line_h": 11.0,
+   "pitch": null,
+   "color": "white",
+   "text": "Activa",
+   "lines": [
+    {
+     "box": [
+      1001,
+      559,
+      1019,
+      570
+     ],
+     "text": "Activa",
+     "score": 0.69
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "box": [
+    152,
+    569,
+    396,
+    598
+   ],
+   "n_lines": 1,
+   "line_h": 29.0,
+   "pitch": null,
+   "color": "cyan",
+   "text": "Performance Stats",
+   "lines": [
+    {
+     "box": [
+      152,
+      569,
+      396,
+      598
+     ],
+     "text": "Performance Stats",
+     "score": 0.89
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "box": [
+    903,
+    603,
+    954,
+    624
+   ],
+   "n_lines": 1,
+   "line_h": 21.0,
+   "pitch": null,
+   "color": "white",
+   "text": "STATS",
+   "lines": [
+    {
+     "box": [
+      903,
+      603,
+      954,
+      624
+     ],
+     "text": "STATS",
+     "score": 0.82
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "box": [
+    1790,
+    606,
+    1880,
+    637
+   ],
+   "n_lines": 1,
+   "line_h": 31.0,
+   "pitch": null,
+   "color": "cyan",
+   "text": "Legend",
+   "lines": [
+    {
+     "box": [
+      1790,
+      606,
+      1880,
+      637
+     ],
+     "text": "Legend",
+     "score": 0.83
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "box": [
+    1171,
+    615,
+    1324,
+    644
+   ],
+   "n_lines": 2,
+   "line_h": 15.5,
+   "pitch": 13.0,
+   "color": "white",
+   "text": "Stats influence performance during filming sessions and determine",
+   "lines": [
+    {
+     "box": [
+      1171,
+      615,
+      1324,
+      630
+     ],
+     "text": "Stats influence performance during",
+     "score": 0.93
+    },
+    {
+     "box": [
+      1171,
+      628,
+      1309,
+      644
+     ],
+     "text": "filming sessions and determine",
+     "score": 0.91
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "box": [
+    110,
+    628,
+    367,
+    738
+   ],
+   "n_lines": 4,
+   "line_h": 24.0,
+   "pitch": 29.0,
+   "color": "white",
+   "text": "Shows Ace's current [c]Performance Stats.[/c] See Performance Stats tutorial for more details!",
+   "lines": [
+    {
+     "box": [
+      111,
+      628,
+      325,
+      651
+     ],
+     "text": "Shows Ace's current",
+     "score": 0.88
+    },
+    {
+     "box": [
+      111,
+      656,
+      313,
+      681
+     ],
+     "text": "Performance Stats.",
+     "score": 0.9
+    },
+    {
+     "box": [
+      110,
+      685,
+      352,
+      710
+     ],
+     "text": "See Performance Stats",
+     "score": 0.89
+    },
+    {
+     "box": [
+      112,
+      715,
+      367,
+      738
+     ],
+     "text": "tutorial for more details!",
+     "score": 0.91
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "box": [
+    931,
+    635,
+    960,
+    652
+   ],
+   "n_lines": 1,
+   "line_h": 17.0,
+   "pitch": null,
+   "color": "white",
+   "text": "STR",
+   "lines": [
+    {
+     "box": [
+      931,
+      635,
+      960,
+      652
+     ],
+     "text": "STR",
+     "score": 0.62
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "box": [
+    1060,
+    637,
+    1085,
+    651
+   ],
+   "n_lines": 1,
+   "line_h": 14.0,
+   "pitch": null,
+   "color": "white",
+   "text": "RES",
+   "lines": [
+    {
+     "box": [
+      1060,
+      637,
+      1085,
+      651
+     ],
+     "text": "RES",
+     "score": 0.69
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "box": [
+    1170,
+    639,
+    1311,
+    655
+   ],
+   "n_lines": 1,
+   "line_h": 16.0,
+   "pitch": null,
+   "color": "white",
+   "text": "character endings and scenarios.",
+   "lines": [
+    {
+     "box": [
+      1170,
+      639,
+      1311,
+      655
+     ],
+     "text": "character endings and scenarios.",
+     "score": 0.93
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "box": [
+    1859,
+    661,
+    1986,
+    681
+   ],
+   "n_lines": 1,
+   "line_h": 20.0,
+   "pitch": null,
+   "color": "cyan",
+   "text": "[STA]Stamina",
+   "lines": [
+    {
+     "box": [
+      1859,
+      661,
+      1986,
+      681
+     ],
+     "text": "[STA]Stamina",
+     "score": 0.82
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "box": [
+    1095,
+    698,
+    1119,
+    713
+   ],
+   "n_lines": 1,
+   "line_h": 15.0,
+   "pitch": null,
+   "color": "white",
+   "text": "STA",
+   "lines": [
+    {
+     "box": [
+      1095,
+      698,
+      1119,
+      713
+     ],
+     "text": "STA",
+     "score": 0.64
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "box": [
+    1858,
+    718,
+    1959,
+    741
+   ],
+   "n_lines": 1,
+   "line_h": 23.0,
+   "pitch": null,
+   "color": "white",
+   "text": "[c][SKL][/c] Skill",
+   "lines": [
+    {
+     "box": [
+      1858,
+      718,
+      1959,
+      741
+     ],
+     "text": "[SKL] Skill",
+     "score": 0.85
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "box": [
+    931,
+    757,
+    957,
+    772
+   ],
+   "n_lines": 1,
+   "line_h": 15.0,
+   "pitch": null,
+   "color": "white",
+   "text": "LBO",
+   "lines": [
+    {
+     "box": [
+      931,
+      757,
+      957,
+      772
+     ],
+     "text": "LBO",
+     "score": 0.51
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "box": [
+    1059,
+    757,
+    1085,
+    772
+   ],
+   "n_lines": 1,
+   "line_h": 15.0,
+   "pitch": null,
+   "color": "cyan",
+   "text": "SKL",
+   "lines": [
+    {
+     "box": [
+      1059,
+      757,
+      1085,
+      772
+     ],
+     "text": "SKL",
+     "score": 0.57
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "box": [
+    1859,
+    778,
+    2009,
+    801
+   ],
+   "n_lines": 1,
+   "line_h": 23.0,
+   "pitch": null,
+   "color": "white",
+   "text": "[c][RES][/c] Resistance",
+   "lines": [
+    {
+     "box": [
+      1859,
+      778,
+      2009,
+      801
+     ],
+     "text": "[RES] Resistance",
+     "score": 0.81
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "box": [
+    1859,
+    835,
+    1972,
+    855
+   ],
+   "n_lines": 1,
+   "line_h": 20.0,
+   "pitch": null,
+   "color": "white",
+   "text": "[c][LBD][/c] Libido",
+   "lines": [
+    {
+     "box": [
+      1859,
+      835,
+      1972,
+      855
+     ],
+     "text": "[LBD] Libido",
+     "score": 0.76
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "box": [
+    1858,
+    893,
+    1977,
+    916
+   ],
+   "n_lines": 1,
+   "line_h": 23.0,
+   "pitch": null,
+   "color": "white",
+   "text": "[c][CHA][/c] Charm",
+   "lines": [
+    {
+     "box": [
+      1858,
+      893,
+      1977,
+      916
+     ],
+     "text": "[CHA] Charm",
+     "score": 0.86
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "box": [
+    1856,
+    953,
+    1979,
+    976
+   ],
+   "n_lines": 1,
+   "line_h": 23.0,
+   "pitch": null,
+   "color": "white",
+   "text": "[c][ Pow ][/c] Power",
+   "lines": [
+    {
+     "box": [
+      1856,
+      953,
+      1979,
+      976
+     ],
+     "text": "[ Pow ] Power",
+     "score": 0.75
+    }
+   ]
+  }
+ ]
+}

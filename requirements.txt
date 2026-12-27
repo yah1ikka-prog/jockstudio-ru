@@ -1,0 +1,9 @@
+UnityPy==1.25.2
+fonttools==4.69.1
+pillow==13.0.0
+numpy==2.5.5
+opencv-python==5.1.0.95
+etcpak==0.9.15
+dnfile==0.18.0
+# нужно только для повторного распознавания текста на картинках обучения (tools/tut_ocr.py)
+rapidocr-onnxruntime==1.2.3

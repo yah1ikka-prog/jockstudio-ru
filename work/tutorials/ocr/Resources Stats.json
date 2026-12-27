@@ -1,0 +1,905 @@
+{
+ "name": "Resources Stats",
+ "size": [
+  2048,
+  1024
+ ],
+ "paragraphs": [
+  {
+   "id": 0,
+   "box": [
+    174,
+    42,
+    1026,
+    104
+   ],
+   "n_lines": 2,
+   "line_h": 25.5,
+   "pitch": 34.0,
+   "color": "white",
+   "text": "[c]Resource Stats[/c] area key element that determine Ace's overall health and mood. The lower these Stats go, the more difficult it will be for Ace to perform activities!",
+   "lines": [
+    {
+     "box": [
+      176,
+      42,
+      1012,
+      65
+     ],
+     "text": "Resource Stats area key element that determine Ace's overall health and mood.",
+     "score": 0.88
+    },
+    {
+     "box": [
+      174,
+      76,
+      1026,
+      104
+     ],
+     "text": "The lower these Stats go, the more difficult it will be for Ace to perform activities!",
+     "score": 0.93
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "box": [
+    173,
+    215,
+    361,
+    282
+   ],
+   "n_lines": 1,
+   "line_h": 67.0,
+   "pitch": null,
+   "color": "cyan",
+   "text": "Energy",
+   "lines": [
+    {
+     "box": [
+      173,
+      215,
+      361,
+      282
+     ],
+     "text": "Energy",
+     "score": 0.8
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "box": [
+    858,
+    218,
+    990,
+    271
+   ],
+   "n_lines": 1,
+   "line_h": 53.0,
+   "pitch": null,
+   "color": "cyan",
+   "text": "Time",
+   "lines": [
+    {
+     "box": [
+      858,
+      218,
+      990,
+      271
+     ],
+     "text": "Time",
+     "score": 0.71
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "box": [
+    1542,
+    219,
+    1736,
+    278
+   ],
+   "n_lines": 1,
+   "line_h": 59.0,
+   "pitch": null,
+   "color": "cyan",
+   "text": "Hunger",
+   "lines": [
+    {
+     "box": [
+      1542,
+      219,
+      1736,
+      278
+     ],
+     "text": "Hunger",
+     "score": 0.82
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "box": [
+    65,
+    322,
+    610,
+    468
+   ],
+   "n_lines": 5,
+   "line_h": 25.2,
+   "pitch": 30.5,
+   "color": "white",
+   "text": "Ace's [c]Energy -[/c] every time an [c]Action[/c] or [c]Event[/c] is played, it will deplete the energy meter. If the meteris depleted completely,Acewill be exhausted and forced to return to his room torest and end the current day!",
+   "lines": [
+    {
+     "box": [
+      65,
+      322,
+      559,
+      351
+     ],
+     "text": "Ace's Energy - every time an Action or Event is",
+     "score": 0.89
+    },
+    {
+     "box": [
+      67,
+      354,
+      543,
+      380
+     ],
+     "text": "played, it will deplete the energy meter. If the",
+     "score": 0.87
+    },
+    {
+     "box": [
+      65,
+      383,
+      610,
+      407
+     ],
+     "text": "meteris depleted completely,Acewill be exhausted",
+     "score": 0.92
+    },
+    {
+     "box": [
+      66,
+      414,
+      602,
+      437
+     ],
+     "text": "and forced to return to his room torest and end the",
+     "score": 0.89
+    },
+    {
+     "box": [
+      66,
+      444,
+      196,
+      468
+     ],
+     "text": "current day!",
+     "score": 0.83
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "box": [
+    1433,
+    326,
+    1990,
+    513
+   ],
+   "n_lines": 5,
+   "line_h": 24.0,
+   "pitch": 41.0,
+   "color": "white",
+   "text": "Everybody needs to eat, including Ace! As the [c]Hunger[/c] meter depletes,Ace gets hungrier, and if this meter becomestoo low,Acewillbeunabletoperformcer- tain actions until he eats a meal. Relieve [c]Hunger[/c] with a [c]Meal[/c] or with a snack [c]Item![/c]",
+   "lines": [
+    {
+     "box": [
+      1433,
+      326,
+      1990,
+      354
+     ],
+     "text": "Everybody needs to eat, including Ace! As the Hunger",
+     "score": 0.93
+    },
+    {
+     "box": [
+      1434,
+      370,
+      1974,
+      393
+     ],
+     "text": "meter depletes,Ace gets hungrier, and if this meter",
+     "score": 0.9
+    },
+    {
+     "box": [
+      1435,
+      410,
+      1977,
+      433
+     ],
+     "text": "becomestoo low,Acewillbeunabletoperformcer-",
+     "score": 0.91
+    },
+    {
+     "box": [
+      1434,
+      450,
+      1988,
+      473
+     ],
+     "text": "tain actions until he eats a meal. Relieve Hunger with",
+     "score": 0.91
+    },
+    {
+     "box": [
+      1433,
+      490,
+      1729,
+      513
+     ],
+     "text": "a Meal or with a snack Item!",
+     "score": 0.86
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "box": [
+    748,
+    328,
+    1313,
+    513
+   ],
+   "n_lines": 5,
+   "line_h": 23.4,
+   "pitch": 40.5,
+   "color": "white",
+   "text": "There's only so many hours in the day, and you havetomakethemostofthem!Timealsodetermines the availability of a location, and when a location reaches closing time, Ace will beforced to leave the locationwhentheActionorEvent iscompleted.",
+   "lines": [
+    {
+     "box": [
+      749,
+      328,
+      1234,
+      353
+     ],
+     "text": "There's only so many hours in the day, and you",
+     "score": 0.93
+    },
+    {
+     "box": [
+      749,
+      369,
+      1313,
+      392
+     ],
+     "text": "havetomakethemostofthem!Timealsodetermines",
+     "score": 0.93
+    },
+    {
+     "box": [
+      749,
+      410,
+      1252,
+      433
+     ],
+     "text": "the availability of a location, and when a location",
+     "score": 0.87
+    },
+    {
+     "box": [
+      748,
+      450,
+      1290,
+      473
+     ],
+     "text": "reaches closing time, Ace will beforced to leave the",
+     "score": 0.9
+    },
+    {
+     "box": [
+      749,
+      490,
+      1241,
+      513
+     ],
+     "text": "locationwhentheActionorEvent iscompleted.",
+     "score": 0.85
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "box": [
+    65,
+    502,
+    634,
+    586
+   ],
+   "n_lines": 3,
+   "line_h": 26.0,
+   "pitch": 30.5,
+   "color": "white",
+   "text": "[c]Energy[/c] is fully restored after a good night's sleep,and bonus Energy can be acquired through various means, suchas certain [c]Actions,Items,andmore![/c]",
+   "lines": [
+    {
+     "box": [
+      66,
+      502,
+      634,
+      528
+     ],
+     "text": "Energy is fully restored after a good night's sleep,and",
+     "score": 0.89
+    },
+    {
+     "box": [
+      65,
+      531,
+      633,
+      560
+     ],
+     "text": "bonus Energy can be acquired through various means,",
+     "score": 0.91
+    },
+    {
+     "box": [
+      66,
+      563,
+      500,
+      586
+     ],
+     "text": "suchas certain Actions,Items,andmore!",
+     "score": 0.92
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "box": [
+    1167,
+    613,
+    1215,
+    642
+   ],
+   "n_lines": 1,
+   "line_h": 29.0,
+   "pitch": null,
+   "color": "white",
+   "text": "SAT",
+   "lines": [
+    {
+     "box": [
+      1167,
+      613,
+      1215,
+      642
+     ],
+     "text": "SAT",
+     "score": 0.75
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "box": [
+    791,
+    619,
+    855,
+    648
+   ],
+   "n_lines": 1,
+   "line_h": 29.0,
+   "pitch": null,
+   "color": "cyan",
+   "text": "Date",
+   "lines": [
+    {
+     "box": [
+      791,
+      619,
+      855,
+      648
+     ],
+     "text": "Date",
+     "score": 0.8
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "box": [
+    365,
+    644,
+    623,
+    710
+   ],
+   "n_lines": 3,
+   "line_h": 20.7,
+   "pitch": 22.5,
+   "color": "white",
+   "text": "Energymeterchangescolorto warn you to refrain from [c]Actions[/c] and [c]Events[/c] or recover [c]Energy[/c]",
+   "lines": [
+    {
+     "box": [
+      365,
+      644,
+      612,
+      665
+     ],
+     "text": "Energymeterchangescolorto",
+     "score": 0.91
+    },
+    {
+     "box": [
+      365,
+      666,
+      623,
+      686
+     ],
+     "text": "warn you to refrain from Actions",
+     "score": 0.88
+    },
+    {
+     "box": [
+      365,
+      689,
+      602,
+      710
+     ],
+     "text": "and Events or recover Energy",
+     "score": 0.89
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "box": [
+    1132,
+    659,
+    1245,
+    698
+   ],
+   "n_lines": 1,
+   "line_h": 39.0,
+   "pitch": null,
+   "color": "white",
+   "text": "12:59",
+   "lines": [
+    {
+     "box": [
+      1132,
+      659,
+      1245,
+      698
+     ],
+     "text": "12:59",
+     "score": 0.76
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "box": [
+    819,
+    663,
+    888,
+    691
+   ],
+   "n_lines": 1,
+   "line_h": 28.0,
+   "pitch": null,
+   "color": "cyan",
+   "text": "Time",
+   "lines": [
+    {
+     "box": [
+      819,
+      663,
+      888,
+      691
+     ],
+     "text": "Time",
+     "score": 0.8
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "box": [
+    1791,
+    695,
+    1857,
+    734
+   ],
+   "n_lines": 1,
+   "line_h": 39.0,
+   "pitch": null,
+   "color": "white",
+   "text": "Ok!",
+   "lines": [
+    {
+     "box": [
+      1791,
+      695,
+      1857,
+      734
+     ],
+     "text": "Ok!",
+     "score": 0.53
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "box": [
+    1212,
+    698,
+    1243,
+    721
+   ],
+   "n_lines": 1,
+   "line_h": 23.0,
+   "pitch": null,
+   "color": "white",
+   "text": "AM",
+   "lines": [
+    {
+     "box": [
+      1212,
+      698,
+      1243,
+      721
+     ],
+     "text": "AM",
+     "score": 0.66
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "box": [
+    345,
+    760,
+    605,
+    807
+   ],
+   "n_lines": 2,
+   "line_h": 23.5,
+   "pitch": 22.0,
+   "color": "white",
+   "text": "Activate [c]the Bonus Energymeter[/c] when you gain more Energy.",
+   "lines": [
+    {
+     "box": [
+      347,
+      760,
+      605,
+      782
+     ],
+     "text": "Activate the Bonus Energymeter",
+     "score": 0.85
+    },
+    {
+     "box": [
+      345,
+      782,
+      569,
+      807
+     ],
+     "text": "when you gain more Energy.",
+     "score": 0.91
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "box": [
+    824,
+    765,
+    872,
+    796
+   ],
+   "n_lines": 1,
+   "line_h": 31.0,
+   "pitch": null,
+   "color": "cyan",
+   "text": "Day",
+   "lines": [
+    {
+     "box": [
+      824,
+      765,
+      872,
+      796
+     ],
+     "text": "Day",
+     "score": 0.74
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "box": [
+    994,
+    768,
+    1060,
+    793
+   ],
+   "n_lines": 1,
+   "line_h": 25.0,
+   "pitch": null,
+   "color": "cyan",
+   "text": "Night",
+   "lines": [
+    {
+     "box": [
+      994,
+      768,
+      1060,
+      793
+     ],
+     "text": "Night",
+     "score": 0.69
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "box": [
+    901,
+    770,
+    985,
+    791
+   ],
+   "n_lines": 1,
+   "line_h": 21.0,
+   "pitch": null,
+   "color": "cyan",
+   "text": "Sunset",
+   "lines": [
+    {
+     "box": [
+      901,
+      770,
+      985,
+      791
+     ],
+     "text": "Sunset",
+     "score": 0.81
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "box": [
+    1436,
+    813,
+    1521,
+    861
+   ],
+   "n_lines": 1,
+   "line_h": 48.0,
+   "pitch": null,
+   "color": "white",
+   "text": "TIP:",
+   "lines": [
+    {
+     "box": [
+      1436,
+      813,
+      1521,
+      861
+     ],
+     "text": "TIP:",
+     "score": 0.68
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "box": [
+    1651,
+    828,
+    1945,
+    870
+   ],
+   "n_lines": 2,
+   "line_h": 20.0,
+   "pitch": 22.0,
+   "color": "white",
+   "text": "Dailymeals during [c]Lunch[/c] and [c]Dinner[/c] atthemesshall [c]isfree![/c]",
+   "lines": [
+    {
+     "box": [
+      1653,
+      828,
+      1945,
+      848
+     ],
+     "text": "Dailymeals during Lunch and Dinner",
+     "score": 0.86
+    },
+    {
+     "box": [
+      1651,
+      850,
+      1836,
+      870
+     ],
+     "text": "atthemesshall isfree!",
+     "score": 0.91
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "box": [
+    68,
+    838,
+    148,
+    886
+   ],
+   "n_lines": 1,
+   "line_h": 48.0,
+   "pitch": null,
+   "color": "white",
+   "text": "TIP:",
+   "lines": [
+    {
+     "box": [
+      68,
+      838,
+      148,
+      886
+     ],
+     "text": "TIP:",
+     "score": 0.77
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "box": [
+    334,
+    842,
+    573,
+    906
+   ],
+   "n_lines": 3,
+   "line_h": 19.3,
+   "pitch": 23.5,
+   "color": "white",
+   "text": "Endyour dayandsleepwhen your [c]Energyis[/c] running low,to avoid exhaustion.",
+   "lines": [
+    {
+     "box": [
+      336,
+      842,
+      565,
+      862
+     ],
+     "text": "Endyour dayandsleepwhen",
+     "score": 0.88
+    },
+    {
+     "box": [
+      334,
+      864,
+      573,
+      885
+     ],
+     "text": "your Energyis running low,to",
+     "score": 0.89
+    },
+    {
+     "box": [
+      335,
+      889,
+      472,
+      906
+     ],
+     "text": "avoid exhaustion.",
+     "score": 0.91
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "box": [
+    752,
+    848,
+    835,
+    894
+   ],
+   "n_lines": 1,
+   "line_h": 46.0,
+   "pitch": null,
+   "color": "white",
+   "text": "TIP:",
+   "lines": [
+    {
+     "box": [
+      752,
+      848,
+      835,
+      894
+     ],
+     "text": "TIP:",
+     "score": 0.77
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "box": [
+    966,
+    862,
+    1240,
+    905
+   ],
+   "n_lines": 2,
+   "line_h": 20.5,
+   "pitch": 23.0,
+   "color": "white",
+   "text": "See Calendartokeeptrackofyour schedule!",
+   "lines": [
+    {
+     "box": [
+      966,
+      862,
+      1240,
+      883
+     ],
+     "text": "See Calendartokeeptrackofyour",
+     "score": 0.93
+    },
+    {
+     "box": [
+      966,
+      885,
+      1047,
+      905
+     ],
+     "text": "schedule!",
+     "score": 0.89
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "box": [
+    1443,
+    923,
+    1914,
+    944
+   ],
+   "n_lines": 1,
+   "line_h": 21.0,
+   "pitch": null,
+   "color": "cyan",
+   "text": "Note -this feature is not available in the Jock Studio Demo.",
+   "lines": [
+    {
+     "box": [
+      1443,
+      923,
+      1914,
+      944
+     ],
+     "text": "Note -this feature is not available in the Jock Studio Demo.",
+     "score": 0.91
+    }
+   ]
+  }
+ ]
+}

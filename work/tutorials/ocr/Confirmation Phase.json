@@ -1,0 +1,1073 @@
+{
+ "name": "Confirmation Phase",
+ "size": [
+  2048,
+  1024
+ ],
+ "paragraphs": [
+  {
+   "id": 0,
+   "box": [
+    176,
+    40,
+    1086,
+    102
+   ],
+   "n_lines": 2,
+   "line_h": 26.0,
+   "pitch": 37.0,
+   "color": "white",
+   "text": "The [c]Confirmation Screen[/c] shows a summary of your selections for the workout plan. All that's left is to pick your Focus, Difficulty, Boosters and you'll be ready to get sweaty!",
+   "lines": [
+    {
+     "box": [
+      176,
+      40,
+      1042,
+      67
+     ],
+     "text": "The Confirmation Screen shows a summary of your selections for the workout plan.",
+     "score": 0.93
+    },
+    {
+     "box": [
+      176,
+      77,
+      1086,
+      102
+     ],
+     "text": "All that's left is to pick your Focus, Difficulty, Boosters and you'll be ready to get sweaty!",
+     "score": 0.94
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "box": [
+    1665,
+    79,
+    1882,
+    105
+   ],
+   "n_lines": 1,
+   "line_h": 26.0,
+   "pitch": null,
+   "color": "cyan",
+   "text": "Booster Selector",
+   "lines": [
+    {
+     "box": [
+      1665,
+      79,
+      1882,
+      105
+     ],
+     "text": "Booster Selector",
+     "score": 0.86
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "box": [
+    1620,
+    142,
+    1956,
+    313
+   ],
+   "n_lines": 6,
+   "line_h": 25.7,
+   "pitch": 28.4,
+   "color": "white",
+   "text": "Optionally,you may selecta [c]Booster[/c] to gain bonus Performance Stats for all Jocks. Boosters can be acquired through various means in the game.",
+   "lines": [
+    {
+     "box": [
+      1624,
+      142,
+      1913,
+      165
+     ],
+     "text": "Optionally,you may selecta",
+     "score": 0.89
+    },
+    {
+     "box": [
+      1622,
+      170,
+      1852,
+      195
+     ],
+     "text": "Booster to gain bonus",
+     "score": 0.88
+    },
+    {
+     "box": [
+      1622,
+      198,
+      1956,
+      223
+     ],
+     "text": "Performance Stats for all Jocks.",
+     "score": 0.9
+    },
+    {
+     "box": [
+      1622,
+      227,
+      1886,
+      252
+     ],
+     "text": "Boosters can be acquired",
+     "score": 0.92
+    },
+    {
+     "box": [
+      1621,
+      255,
+      1889,
+      282
+     ],
+     "text": "through various means in",
+     "score": 0.9
+    },
+    {
+     "box": [
+      1620,
+      284,
+      1729,
+      313
+     ],
+     "text": "the game.",
+     "score": 0.88
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "box": [
+    92,
+    189,
+    284,
+    218
+   ],
+   "n_lines": 1,
+   "line_h": 29.0,
+   "pitch": null,
+   "color": "cyan",
+   "text": "Focus Selector",
+   "lines": [
+    {
+     "box": [
+      92,
+      189,
+      284,
+      218
+     ],
+     "text": "Focus Selector",
+     "score": 0.9
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "box": [
+    45,
+    254,
+    388,
+    570
+   ],
+   "n_lines": 11,
+   "line_h": 24.6,
+   "pitch": 28.5,
+   "color": "white",
+   "text": "All Jocksaredisplayedwith their assigned workout, and you will be required [c]toclickona[/c] JocktoFocus'on.Thefocused Jockwill bethecharacteryou play in the workout and your performance will directly impact [c]howmuchPerformanceStat[/c] he gains. The better the performance,themore Stats you gain!",
+   "lines": [
+    {
+     "box": [
+      49,
+      254,
+      336,
+      277
+     ],
+     "text": "All Jocksaredisplayedwith",
+     "score": 0.92
+    },
+    {
+     "box": [
+      46,
+      281,
+      379,
+      308
+     ],
+     "text": "their assigned workout, and you",
+     "score": 0.91
+    },
+    {
+     "box": [
+      49,
+      312,
+      342,
+      335
+     ],
+     "text": "will be required toclickona",
+     "score": 0.88
+    },
+    {
+     "box": [
+      50,
+      340,
+      370,
+      363
+     ],
+     "text": "JocktoFocus'on.Thefocused",
+     "score": 0.91
+    },
+    {
+     "box": [
+      49,
+      367,
+      356,
+      393
+     ],
+     "text": "Jockwill bethecharacteryou",
+     "score": 0.88
+    },
+    {
+     "box": [
+      48,
+      399,
+      341,
+      422
+     ],
+     "text": "play in the workout and your",
+     "score": 0.91
+    },
+    {
+     "box": [
+      48,
+      426,
+      388,
+      451
+     ],
+     "text": "performance will directly impact",
+     "score": 0.86
+    },
+    {
+     "box": [
+      49,
+      457,
+      344,
+      477
+     ],
+     "text": "howmuchPerformanceStat",
+     "score": 0.94
+    },
+    {
+     "box": [
+      48,
+      483,
+      293,
+      508
+     ],
+     "text": "he gains. The better the",
+     "score": 0.9
+    },
+    {
+     "box": [
+      47,
+      512,
+      348,
+      537
+     ],
+     "text": "performance,themore Stats",
+     "score": 0.88
+    },
+    {
+     "box": [
+      45,
+      539,
+      145,
+      570
+     ],
+     "text": "you gain!",
+     "score": 0.86
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "box": [
+    770,
+    267,
+    1259,
+    308
+   ],
+   "n_lines": 1,
+   "line_h": 41.0,
+   "pitch": null,
+   "color": "white",
+   "text": "WORKOUT PLAN",
+   "lines": [
+    {
+     "box": [
+      770,
+      267,
+      1259,
+      308
+     ],
+     "text": "WORKOUT PLAN",
+     "score": 0.84
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "box": [
+    1621,
+    323,
+    1941,
+    366
+   ],
+   "n_lines": 2,
+   "line_h": 20.5,
+   "pitch": 22.0,
+   "color": "cyan",
+   "text": "Note -this feature is not available in the Jock Studio Demo.",
+   "lines": [
+    {
+     "box": [
+      1623,
+      323,
+      1941,
+      343
+     ],
+     "text": "Note -this feature is not available in the",
+     "score": 0.89
+    },
+    {
+     "box": [
+      1621,
+      345,
+      1770,
+      366
+     ],
+     "text": "Jock Studio Demo.",
+     "score": 0.9
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "box": [
+    737,
+    350,
+    1314,
+    386
+   ],
+   "n_lines": 1,
+   "line_h": 36.0,
+   "pitch": null,
+   "color": "white",
+   "text": "HOOSE A FOCUS CHARACTER",
+   "lines": [
+    {
+     "box": [
+      737,
+      350,
+      1314,
+      386
+     ],
+     "text": "HOOSE A FOCUS CHARACTER",
+     "score": 0.78
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "box": [
+    1712,
+    506,
+    1886,
+    535
+   ],
+   "n_lines": 1,
+   "line_h": 29.0,
+   "pitch": null,
+   "color": "cyan",
+   "text": "Oracle Phone",
+   "lines": [
+    {
+     "box": [
+      1712,
+      506,
+      1886,
+      535
+     ],
+     "text": "Oracle Phone",
+     "score": 0.86
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "box": [
+    1662,
+    564,
+    1936,
+    698
+   ],
+   "n_lines": 5,
+   "line_h": 22.6,
+   "pitch": 28.2,
+   "color": "white",
+   "text": "Accessyour [c]Oracle Phone[/c] if you need any quick references or [c]help! Note -this feature is not available in the Jock Studio Demo.[/c]",
+   "lines": [
+    {
+     "box": [
+      1665,
+      564,
+      1936,
+      589
+     ],
+     "text": "Accessyour Oracle Phone",
+     "score": 0.84
+    },
+    {
+     "box": [
+      1666,
+      595,
+      1882,
+      618
+     ],
+     "text": "if you need any quick",
+     "score": 0.87
+    },
+    {
+     "box": [
+      1666,
+      624,
+      1867,
+      647
+     ],
+     "text": "references or help!",
+     "score": 0.87
+    },
+    {
+     "box": [
+      1664,
+      658,
+      1862,
+      679
+     ],
+     "text": "Note -this feature is not",
+     "score": 0.9
+    },
+    {
+     "box": [
+      1662,
+      677,
+      1933,
+      698
+     ],
+     "text": "available in the Jock Studio Demo.",
+     "score": 0.9
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "box": [
+    827,
+    574,
+    852,
+    585
+   ],
+   "n_lines": 1,
+   "line_h": 11.0,
+   "pitch": null,
+   "color": "white",
+   "text": "LEO",
+   "lines": [
+    {
+     "box": [
+      827,
+      574,
+      852,
+      585
+     ],
+     "text": "LEO",
+     "score": 0.73
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "box": [
+    1365,
+    580,
+    1391,
+    590
+   ],
+   "n_lines": 1,
+   "line_h": 10.0,
+   "pitch": null,
+   "color": "white",
+   "text": "YUU",
+   "lines": [
+    {
+     "box": [
+      1365,
+      580,
+      1391,
+      590
+     ],
+     "text": "YUU",
+     "score": 0.66
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "box": [
+    1224,
+    585,
+    1274,
+    602
+   ],
+   "n_lines": 1,
+   "line_h": 17.0,
+   "pitch": null,
+   "color": "white",
+   "text": "ZAYNE",
+   "lines": [
+    {
+     "box": [
+      1224,
+      585,
+      1274,
+      602
+     ],
+     "text": "ZAYNE",
+     "score": 0.79
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "box": [
+    954,
+    590,
+    985,
+    605
+   ],
+   "n_lines": 1,
+   "line_h": 15.0,
+   "pitch": null,
+   "color": "white",
+   "text": "ACE",
+   "lines": [
+    {
+     "box": [
+      954,
+      590,
+      985,
+      605
+     ],
+     "text": "ACE",
+     "score": 0.73
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "box": [
+    148,
+    632,
+    383,
+    665
+   ],
+   "n_lines": 1,
+   "line_h": 33.0,
+   "pitch": null,
+   "color": "cyan",
+   "text": "Difficulty Selector",
+   "lines": [
+    {
+     "box": [
+      148,
+      632,
+      383,
+      665
+     ],
+     "text": "Difficulty Selector",
+     "score": 0.89
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "box": [
+    704,
+    673,
+    822,
+    693
+   ],
+   "n_lines": 1,
+   "line_h": 20.0,
+   "pitch": null,
+   "color": "white",
+   "text": "DIFFICULTY",
+   "lines": [
+    {
+     "box": [
+      704,
+      673,
+      822,
+      693
+     ],
+     "text": "DIFFICULTY",
+     "score": 0.89
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "box": [
+    1193,
+    677,
+    1256,
+    691
+   ],
+   "n_lines": 1,
+   "line_h": 14.0,
+   "pitch": null,
+   "color": "white",
+   "text": "BOOS",
+   "lines": [
+    {
+     "box": [
+      1193,
+      677,
+      1256,
+      691
+     ],
+     "text": "BOOS",
+     "score": 0.66
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "box": [
+    101,
+    698,
+    408,
+    869
+   ],
+   "n_lines": 6,
+   "line_h": 24.2,
+   "pitch": 28.2,
+   "color": "white",
+   "text": "Selectthe [c]Difficulty[/c] level for the workout of the focused Jock.Higher difficulties are more challenging,but offer a higherPerformanceStat reward!",
+   "lines": [
+    {
+     "box": [
+      105,
+      698,
+      400,
+      721
+     ],
+     "text": "Selectthe Difficulty level for",
+     "score": 0.86
+    },
+    {
+     "box": [
+      104,
+      727,
+      382,
+      750
+     ],
+     "text": "the workout of the focused",
+     "score": 0.88
+    },
+    {
+     "box": [
+      105,
+      756,
+      392,
+      779
+     ],
+     "text": "Jock.Higher difficulties are",
+     "score": 0.91
+    },
+    {
+     "box": [
+      105,
+      785,
+      408,
+      808
+     ],
+     "text": "more challenging,but offer a",
+     "score": 0.89
+    },
+    {
+     "box": [
+      105,
+      814,
+      363,
+      837
+     ],
+     "text": "higherPerformanceStat",
+     "score": 0.89
+    },
+    {
+     "box": [
+      101,
+      839,
+      191,
+      869
+     ],
+     "text": "reward!",
+     "score": 0.81
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "box": [
+    628,
+    713,
+    676,
+    732
+   ],
+   "n_lines": 1,
+   "line_h": 19.0,
+   "pitch": null,
+   "color": "white",
+   "text": "EASY",
+   "lines": [
+    {
+     "box": [
+      628,
+      713,
+      676,
+      732
+     ],
+     "text": "EASY",
+     "score": 0.79
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "box": [
+    690,
+    717,
+    757,
+    731
+   ],
+   "n_lines": 1,
+   "line_h": 14.0,
+   "pitch": null,
+   "color": "white",
+   "text": "NORMAL",
+   "lines": [
+    {
+     "box": [
+      690,
+      717,
+      757,
+      731
+     ],
+     "text": "NORMAL",
+     "score": 0.85
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "box": [
+    766,
+    717,
+    812,
+    731
+   ],
+   "n_lines": 1,
+   "line_h": 14.0,
+   "pitch": null,
+   "color": "white",
+   "text": "HARD",
+   "lines": [
+    {
+     "box": [
+      766,
+      717,
+      812,
+      731
+     ],
+     "text": "HARD",
+     "score": 0.79
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "box": [
+    820,
+    717,
+    897,
+    731
+   ],
+   "n_lines": 1,
+   "line_h": 14.0,
+   "pitch": null,
+   "color": "white",
+   "text": "EXTREME",
+   "lines": [
+    {
+     "box": [
+      820,
+      717,
+      897,
+      731
+     ],
+     "text": "EXTREME",
+     "score": 0.84
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "box": [
+    978,
+    813,
+    1055,
+    854
+   ],
+   "n_lines": 1,
+   "line_h": 41.0,
+   "pitch": null,
+   "color": "white",
+   "text": "GO!",
+   "lines": [
+    {
+     "box": [
+      978,
+      813,
+      1055,
+      854
+     ],
+     "text": "GO!",
+     "score": 0.72
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "box": [
+    1537,
+    813,
+    1954,
+    897
+   ],
+   "n_lines": 3,
+   "line_h": 26.3,
+   "pitch": 28.0,
+   "color": "white",
+   "text": "Skips the Workout Minigame, giving all characters a default score. [c]A[/c] Please note - [c]you can skip[/c] individual",
+   "lines": [
+    {
+     "box": [
+      1538,
+      813,
+      1941,
+      839
+     ],
+     "text": "Skips the Workout Minigame, giving all",
+     "score": 0.92
+    },
+    {
+     "box": [
+      1537,
+      842,
+      1813,
+      867
+     ],
+     "text": "characters a default score.",
+     "score": 0.87
+    },
+    {
+     "box": [
+      1540,
+      869,
+      1954,
+      897
+     ],
+     "text": "A Please note - you can skip individual",
+     "score": 0.88
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "box": [
+    792,
+    821,
+    877,
+    848
+   ],
+   "n_lines": 1,
+   "line_h": 27.0,
+   "pitch": null,
+   "color": "white",
+   "text": "BACK",
+   "lines": [
+    {
+     "box": [
+      792,
+      821,
+      877,
+      848
+     ],
+     "text": "BACK",
+     "score": 0.8
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "box": [
+    1158,
+    822,
+    1230,
+    851
+   ],
+   "n_lines": 1,
+   "line_h": 29.0,
+   "pitch": null,
+   "color": "white",
+   "text": "SKIP",
+   "lines": [
+    {
+     "box": [
+      1158,
+      822,
+      1230,
+      851
+     ],
+     "text": "SKIP",
+     "score": 0.7
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "box": [
+    994,
+    916,
+    1378,
+    996
+   ],
+   "n_lines": 3,
+   "line_h": 23.3,
+   "pitch": 28.5,
+   "color": "white",
+   "text": "Start theWorkout Minigamewiththe selected workouts, Focused Jock, Difficultyand Boosters!",
+   "lines": [
+    {
+     "box": [
+      996,
+      916,
+      1378,
+      939
+     ],
+     "text": "Start theWorkout Minigamewiththe",
+     "score": 0.88
+    },
+    {
+     "box": [
+      994,
+      944,
+      1345,
+      968
+     ],
+     "text": "selected workouts, Focused Jock,",
+     "score": 0.9
+    },
+    {
+     "box": [
+      997,
+      973,
+      1241,
+      996
+     ],
+     "text": "Difficultyand Boosters!",
+     "score": 0.9
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "box": [
+    1536,
+    927,
+    2022,
+    982
+   ],
+   "n_lines": 2,
+   "line_h": 25.5,
+   "pitch": 31.0,
+   "color": "white",
+   "text": "theones youwant, if you do notwishtoskipall minigames.",
+   "lines": [
+    {
+     "box": [
+      1536,
+      927,
+      2022,
+      954
+     ],
+     "text": "theones youwant, if you do notwishtoskipall",
+     "score": 0.88
+    },
+    {
+     "box": [
+      1537,
+      958,
+      1661,
+      982
+     ],
+     "text": "minigames.",
+     "score": 0.86
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "box": [
+    506,
+    950,
+    924,
+    975
+   ],
+   "n_lines": 1,
+   "line_h": 25.0,
+   "pitch": null,
+   "color": "white",
+   "text": "Return to the Workout Selection Screen.",
+   "lines": [
+    {
+     "box": [
+      506,
+      950,
+      924,
+      975
+     ],
+     "text": "Return to the Workout Selection Screen.",
+     "score": 0.91
+    }
+   ]
+  }
+ ]
+}

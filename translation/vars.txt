@@ -1,0 +1,73 @@
+# Значения переменных в сценариях: переменная <TAB> английское значение <TAB> русское
+# var_name — подпись безымянного говорящего, loc — название локации в шапке экрана
+var_name	COACH	ТРЕНЕР
+var_name	ANNOUNCER	КОММЕНТАТОР
+var_name	FANGIRL 1	ФАНАТКА 1
+var_name	FANGIRL 2	ФАНАТКА 2
+var_name	FANGIRL 3	ФАНАТКА 3
+var_name	FANGIRL 4	ФАНАТКА 4
+var_name	FANGIRL 5	ФАНАТКА 5
+var_name	FANGIRL 6	ФАНАТКА 6
+var_name	FANGIRLS	ФАНАТКИ
+var_name	Fans	ФАНАТЫ
+var_name	PLAYER	ИГРОК
+var_name	PLAYER 1	ИГРОК 1
+var_name	PLAYER 2	ИГРОК 2
+var_name	PLAYER 3	ИГРОК 3
+var_name	TEAMMATE 1	СОКОМАНДНИК 1
+var_name	TEAMMATE 2	СОКОМАНДНИК 2
+var_name	TEAMMATE 3	СОКОМАНДНИК 3
+var_name	ALL	ВСЕ
+var_name	STUDENT 1	СТУДЕНТ 1
+var_name	STUDENT 2	СТУДЕНТ 2
+var_name	PROFESSOR	ПРОФЕССОР
+var_name	WAITER	ОФИЦИАНТ
+var_name	CROWD	ТОЛПА
+var_name	OPPONENT	СОПЕРНИК
+var_name	LIBRARIAN	БИБЛИОТЕКАРЬ
+var_name	CLASSMATE	ОДНОКУРСНИК
+var_name	CLASS	ГРУППА
+loc	Mess Hall	Столовая
+loc	Filming Room	Съёмочная
+loc	filming room	Съёмочная
+loc	Ace's Room	Комната Эйса
+loc	Jock Studio − Entrance	Jock Studio − вход
+loc	Jock Studio − Lobby	Jock Studio − холл
+loc	Jock Studio − Lounge	Jock Studio − лаунж
+loc	Jock Studio - Exterior	Jock Studio - снаружи
+loc	Film Club - Lobby	Киноклуб - холл
+loc	Film Club - Exterior	Киноклуб - снаружи
+loc	Private Lockers	Личная раздевалка
+loc	Lockers	Раздевалка
+loc	Locker Room	Раздевалка
+loc	Showers	Душевая
+loc	Fitness Center − 1F	Фитнес-центр − 1 этаж
+loc	Lecture Hall	Аудитория
+loc	Storage	Кладовка
+loc	Indoor Pool	Крытый бассейн
+loc	Outdoor Pool	Открытый бассейн
+loc	University Center	Университетский центр
+loc	University Center − Lobby	Университетский центр − холл
+loc	University Center - Lobby	Университетский центр - холл
+loc	University Center − Facade	Университетский центр − фасад
+loc	University Center - Facade	Университетский центр - фасад
+loc	University	Университет
+loc	Campus Map	Карта кампуса
+loc	Central Park	Центральный парк
+loc	Soccer Field	Футбольное поле
+loc	Football Field	Поле для ам. футбола
+loc	Wrestling Gymnasium	Борцовский зал
+loc	Volleyball Gymnasium	Волейбольный зал
+loc	Basketball Gymnasium	Баскетбольный зал
+loc	Basketball Arena	Баскетбольная арена
+loc	Stadium − Facade	Стадион − фасад
+loc	Communal Lobby	Общий холл
+loc	Dormitory − Communal Lobby	Общежитие − общий холл
+loc	Library	Библиотека
+loc	Student Council Room	Кабинет студсовета
+loc	Avan and Yuuto's Room	Комната Авана и Юто
+loc	Dionysus Lockers	Раздевалка «Дионис»
+loc	Artemis Lockers	Раздевалка «Артемида»
+loc	Zeus Lockers	Раздевалка «Зевс»
+loc	Dionysus God House − Exterior	Дом Диониса − снаружи
+loc	Entrance Gate	Главные ворота

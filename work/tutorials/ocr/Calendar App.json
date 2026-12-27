@@ -1,0 +1,1591 @@
+{
+ "name": "Calendar App",
+ "size": [
+  2048,
+  1024
+ ],
+ "paragraphs": [
+  {
+   "id": 0,
+   "box": [
+    175,
+    23,
+    1102,
+    87
+   ],
+   "n_lines": 2,
+   "line_h": 27.0,
+   "pitch": 36.0,
+   "color": "white",
+   "text": "It's time to get organized! Accessible through your [c]Oracle Phone,[/c] the [c]Calendar App[/c] lets you plan out your activities by checking daily, weekly, and monthly events of the campus,",
+   "lines": [
+    {
+     "box": [
+      176,
+      23,
+      1102,
+      49
+     ],
+     "text": "It's time to get organized! Accessible through your Oracle Phone, the Calendar App lets",
+     "score": 0.92
+    },
+    {
+     "box": [
+      175,
+      59,
+      1098,
+      87
+     ],
+     "text": "you plan out your activities by checking daily, weekly, and monthly events of the campus,",
+     "score": 0.93
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "box": [
+    1432,
+    24,
+    1658,
+    56
+   ],
+   "n_lines": 1,
+   "line_h": 32.0,
+   "pitch": null,
+   "color": "cyan",
+   "text": "Weekly Schedule",
+   "lines": [
+    {
+     "box": [
+      1432,
+      24,
+      1658,
+      56
+     ],
+     "text": "Weekly Schedule",
+     "score": 0.83
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "box": [
+    1381,
+    92,
+    1988,
+    203
+   ],
+   "n_lines": 4,
+   "line_h": 23.8,
+   "pitch": 28.7,
+   "color": "white",
+   "text": "[c]Seethecurrentweekin[/c] adailyformat,including major eventsforthatweek,all color-coded andblockedoutby duration.You canalso [c]click[/c] onan individual dayto make it the selected day on the main screen.",
+   "lines": [
+    {
+     "box": [
+      1384,
+      92,
+      1955,
+      115
+     ],
+     "text": "Seethecurrentweekin adailyformat,including major",
+     "score": 0.91
+    },
+    {
+     "box": [
+      1381,
+      120,
+      1963,
+      144
+     ],
+     "text": "eventsforthatweek,all color-coded andblockedoutby",
+     "score": 0.92
+    },
+    {
+     "box": [
+      1383,
+      150,
+      1988,
+      173
+     ],
+     "text": "duration.You canalso click onan individual dayto make it",
+     "score": 0.89
+    },
+    {
+     "box": [
+      1382,
+      178,
+      1764,
+      203
+     ],
+     "text": "the selected day on the main screen.",
+     "score": 0.88
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "box": [
+    178,
+    99,
+    482,
+    119
+   ],
+   "n_lines": 1,
+   "line_h": 20.0,
+   "pitch": null,
+   "color": "white",
+   "text": "clubandpersonal schedules!",
+   "lines": [
+    {
+     "box": [
+      178,
+      99,
+      482,
+      119
+     ],
+     "text": "clubandpersonal schedules!",
+     "score": 0.93
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "box": [
+    78,
+    194,
+    308,
+    225
+   ],
+   "n_lines": 1,
+   "line_h": 31.0,
+   "pitch": null,
+   "color": "cyan",
+   "text": "Monthly Calendar",
+   "lines": [
+    {
+     "box": [
+      78,
+      194,
+      308,
+      225
+     ],
+     "text": "Monthly Calendar",
+     "score": 0.87
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "box": [
+    1316,
+    253,
+    1553,
+    298
+   ],
+   "n_lines": 1,
+   "line_h": 45.0,
+   "pitch": null,
+   "color": "white",
+   "text": "80555555",
+   "lines": [
+    {
+     "box": [
+      1316,
+      253,
+      1553,
+      298
+     ],
+     "text": "80555555",
+     "score": 0.62
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "box": [
+    32,
+    259,
+    429,
+    485
+   ],
+   "n_lines": 8,
+   "line_h": 23.1,
+   "pitch": 29.0,
+   "color": "white",
+   "text": "[c]Showsthegametimeline[/c] ina monthly format-withthe currentmonth displayed on default.Past days are crossed out while the current day is encircled.You may [c]click[/c] on a specific day on the month to update the Daily Scheduleand WeeklySchedule to that date!",
+   "lines": [
+    {
+     "box": [
+      34,
+      259,
+      429,
+      282
+     ],
+     "text": "Showsthegametimeline ina monthly",
+     "score": 0.87
+    },
+    {
+     "box": [
+      34,
+      288,
+      366,
+      308
+     ],
+     "text": "format-withthe currentmonth",
+     "score": 0.88
+    },
+    {
+     "box": [
+      34,
+      317,
+      396,
+      340
+     ],
+     "text": "displayed on default.Past days are",
+     "score": 0.91
+    },
+    {
+     "box": [
+      33,
+      346,
+      404,
+      369
+     ],
+     "text": "crossed out while the current day is",
+     "score": 0.89
+    },
+    {
+     "box": [
+      33,
+      375,
+      417,
+      398
+     ],
+     "text": "encircled.You may click on a specific",
+     "score": 0.92
+    },
+    {
+     "box": [
+      32,
+      402,
+      412,
+      429
+     ],
+     "text": "day on the month to update the Daily",
+     "score": 0.89
+    },
+    {
+     "box": [
+      33,
+      433,
+      356,
+      456
+     ],
+     "text": "Scheduleand WeeklySchedule",
+     "score": 0.91
+    },
+    {
+     "box": [
+      32,
+      462,
+      161,
+      485
+     ],
+     "text": "to that date!",
+     "score": 0.88
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "box": [
+    1789,
+    275,
+    1956,
+    308
+   ],
+   "n_lines": 1,
+   "line_h": 33.0,
+   "pitch": null,
+   "color": "cyan",
+   "text": "Sticky Notes",
+   "lines": [
+    {
+     "box": [
+      1789,
+      275,
+      1956,
+      308
+     ],
+     "text": "Sticky Notes",
+     "score": 0.91
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "box": [
+    912,
+    300,
+    953,
+    317
+   ],
+   "n_lines": 1,
+   "line_h": 17.0,
+   "pitch": null,
+   "color": "white",
+   "text": "GRACLE",
+   "lines": [
+    {
+     "box": [
+      912,
+      300,
+      953,
+      317
+     ],
+     "text": "GRACLE",
+     "score": 0.74
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "box": [
+    1498,
+    301,
+    1514,
+    314
+   ],
+   "n_lines": 1,
+   "line_h": 13.0,
+   "pitch": null,
+   "color": "white",
+   "text": "2nd",
+   "lines": [
+    {
+     "box": [
+      1498,
+      301,
+      1514,
+      314
+     ],
+     "text": "2nd",
+     "score": 0.65
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "box": [
+    1412,
+    303,
+    1450,
+    314
+   ],
+   "n_lines": 1,
+   "line_h": 11.0,
+   "pitch": null,
+   "color": "white",
+   "text": "SEMESTER",
+   "lines": [
+    {
+     "box": [
+      1412,
+      303,
+      1450,
+      314
+     ],
+     "text": "SEMESTER",
+     "score": 0.88
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "box": [
+    1182,
+    305,
+    1406,
+    328
+   ],
+   "n_lines": 1,
+   "line_h": 23.0,
+   "pitch": null,
+   "color": "white",
+   "text": "WEEKLY SCHEDULE",
+   "lines": [
+    {
+     "box": [
+      1182,
+      305,
+      1406,
+      328
+     ],
+     "text": "WEEKLY SCHEDULE",
+     "score": 0.87
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "box": [
+    611,
+    316,
+    738,
+    339
+   ],
+   "n_lines": 1,
+   "line_h": 23.0,
+   "pitch": null,
+   "color": "white",
+   "text": "FEBRUARY",
+   "lines": [
+    {
+     "box": [
+      611,
+      316,
+      738,
+      339
+     ],
+     "text": "FEBRUARY",
+     "score": 0.85
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "box": [
+    1411,
+    316,
+    1441,
+    354
+   ],
+   "n_lines": 2,
+   "line_h": 15.5,
+   "pitch": 22.0,
+   "color": "white",
+   "text": "WEEK THU",
+   "lines": [
+    {
+     "box": [
+      1411,
+      316,
+      1437,
+      331
+     ],
+     "text": "WEEK",
+     "score": 0.71
+    },
+    {
+     "box": [
+      1418,
+      338,
+      1441,
+      354
+     ],
+     "text": "THU",
+     "score": 0.74
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "box": [
+    950,
+    332,
+    1070,
+    355
+   ],
+   "n_lines": 1,
+   "line_h": 23.0,
+   "pitch": null,
+   "color": "white",
+   "text": "CALENDAR",
+   "lines": [
+    {
+     "box": [
+      950,
+      332,
+      1070,
+      355
+     ],
+     "text": "CALENDAR",
+     "score": 0.83
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "box": [
+    1223,
+    334,
+    1273,
+    357
+   ],
+   "n_lines": 1,
+   "line_h": 23.0,
+   "pitch": null,
+   "color": "white",
+   "text": "CMON",
+   "lines": [
+    {
+     "box": [
+      1223,
+      334,
+      1273,
+      357
+     ],
+     "text": "CMON",
+     "score": 0.63
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "box": [
+    1355,
+    337,
+    1384,
+    355
+   ],
+   "n_lines": 1,
+   "line_h": 18.0,
+   "pitch": null,
+   "color": "white",
+   "text": "WED",
+   "lines": [
+    {
+     "box": [
+      1355,
+      337,
+      1384,
+      355
+     ],
+     "text": "WED",
+     "score": 0.74
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "box": [
+    1298,
+    338,
+    1322,
+    354
+   ],
+   "n_lines": 1,
+   "line_h": 16.0,
+   "pitch": null,
+   "color": "white",
+   "text": "TUE",
+   "lines": [
+    {
+     "box": [
+      1298,
+      338,
+      1322,
+      354
+     ],
+     "text": "TUE",
+     "score": 0.75
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "box": [
+    1479,
+    339,
+    1499,
+    354
+   ],
+   "n_lines": 1,
+   "line_h": 15.0,
+   "pitch": null,
+   "color": "white",
+   "text": "FRI",
+   "lines": [
+    {
+     "box": [
+      1479,
+      339,
+      1499,
+      354
+     ],
+     "text": "FRI",
+     "score": 0.68
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "box": [
+    1751,
+    342,
+    2002,
+    453
+   ],
+   "n_lines": 4,
+   "line_h": 24.5,
+   "pitch": 30.3,
+   "color": "white",
+   "text": "These [c]helpful hints[/c] give you a preview of upcoming important eventsthroughoutthe",
+   "lines": [
+    {
+     "box": [
+      1752,
+      342,
+      2002,
+      367
+     ],
+     "text": "These helpful hints give",
+     "score": 0.87
+    },
+    {
+     "box": [
+      1751,
+      371,
+      1923,
+      398
+     ],
+     "text": "you a preview of",
+     "score": 0.88
+    },
+    {
+     "box": [
+      1752,
+      401,
+      1965,
+      427
+     ],
+     "text": "upcoming important",
+     "score": 0.9
+    },
+    {
+     "box": [
+      1753,
+      433,
+      1981,
+      453
+     ],
+     "text": "eventsthroughoutthe",
+     "score": 0.9
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "box": [
+    478,
+    365,
+    524,
+    402
+   ],
+   "n_lines": 1,
+   "line_h": 37.0,
+   "pitch": null,
+   "color": "white",
+   "text": "55",
+   "lines": [
+    {
+     "box": [
+      478,
+      365,
+      524,
+      402
+     ],
+     "text": "55",
+     "score": 0.56
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "box": [
+    954,
+    369,
+    1067,
+    403
+   ],
+   "n_lines": 1,
+   "line_h": 34.0,
+   "pitch": null,
+   "color": "white",
+   "text": "FEB23",
+   "lines": [
+    {
+     "box": [
+      954,
+      369,
+      1067,
+      403
+     ],
+     "text": "FEB23",
+     "score": 0.8
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "box": [
+    968,
+    398,
+    1055,
+    418
+   ],
+   "n_lines": 1,
+   "line_h": 20.0,
+   "pitch": null,
+   "color": "white",
+   "text": "MONDAY",
+   "lines": [
+    {
+     "box": [
+      968,
+      398,
+      1055,
+      418
+     ],
+     "text": "MONDAY",
+     "score": 0.69
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "box": [
+    1183,
+    406,
+    1208,
+    449
+   ],
+   "n_lines": 3,
+   "line_h": 14.3,
+   "pitch": 13.5,
+   "color": "white",
+   "text": "10am 11m 12 m",
+   "lines": [
+    {
+     "box": [
+      1185,
+      406,
+      1206,
+      418
+     ],
+     "text": "10am",
+     "score": 0.71
+    },
+    {
+     "box": [
+      1183,
+      419,
+      1208,
+      434
+     ],
+     "text": "11m",
+     "score": 0.69
+    },
+    {
+     "box": [
+      1184,
+      433,
+      1208,
+      449
+     ],
+     "text": "12 m",
+     "score": 0.67
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "box": [
+    912,
+    443,
+    940,
+    457
+   ],
+   "n_lines": 1,
+   "line_h": 14.0,
+   "pitch": null,
+   "color": "white",
+   "text": "9am",
+   "lines": [
+    {
+     "box": [
+      912,
+      443,
+      940,
+      457
+     ],
+     "text": "9am",
+     "score": 0.75
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "box": [
+    1750,
+    456,
+    1969,
+    598
+   ],
+   "n_lines": 5,
+   "line_h": 24.0,
+   "pitch": 30.2,
+   "color": "white",
+   "text": "week, including birthdays, tests and more! [c]Note -this feature is not available inthe Jock Studio[/c]",
+   "lines": [
+    {
+     "box": [
+      1750,
+      456,
+      1918,
+      486
+     ],
+     "text": "week, including",
+     "score": 0.92
+    },
+    {
+     "box": [
+      1751,
+      488,
+      1916,
+      514
+     ],
+     "text": "birthdays, tests",
+     "score": 0.91
+    },
+    {
+     "box": [
+      1750,
+      518,
+      1861,
+      541
+     ],
+     "text": "and more!",
+     "score": 0.77
+    },
+    {
+     "box": [
+      1752,
+      556,
+      1948,
+      576
+     ],
+     "text": "Note -this feature is not",
+     "score": 0.86
+    },
+    {
+     "box": [
+      1750,
+      577,
+      1969,
+      598
+     ],
+     "text": "available inthe Jock Studio",
+     "score": 0.9
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "box": [
+    913,
+    473,
+    944,
+    487
+   ],
+   "n_lines": 1,
+   "line_h": 14.0,
+   "pitch": null,
+   "color": "white",
+   "text": "10 am",
+   "lines": [
+    {
+     "box": [
+      913,
+      473,
+      944,
+      487
+     ],
+     "text": "10 am",
+     "score": 0.78
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "box": [
+    913,
+    503,
+    945,
+    517
+   ],
+   "n_lines": 1,
+   "line_h": 14.0,
+   "pitch": null,
+   "color": "white",
+   "text": "11 am",
+   "lines": [
+    {
+     "box": [
+      913,
+      503,
+      945,
+      517
+     ],
+     "text": "11 am",
+     "score": 0.78
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "box": [
+    990,
+    529,
+    1057,
+    548
+   ],
+   "n_lines": 1,
+   "line_h": 19.0,
+   "pitch": null,
+   "color": "white",
+   "text": " Classes",
+   "lines": [
+    {
+     "box": [
+      990,
+      529,
+      1057,
+      548
+     ],
+     "text": " Classes",
+     "score": 0.83
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "box": [
+    914,
+    532,
+    944,
+    547
+   ],
+   "n_lines": 1,
+   "line_h": 15.0,
+   "pitch": null,
+   "color": "white",
+   "text": "12 pm",
+   "lines": [
+    {
+     "box": [
+      914,
+      532,
+      944,
+      547
+     ],
+     "text": "12 pm",
+     "score": 0.76
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "box": [
+    911,
+    562,
+    941,
+    636
+   ],
+   "n_lines": 3,
+   "line_h": 16.0,
+   "pitch": 29.5,
+   "color": "white",
+   "text": "1 pm 2 pm 3 pm",
+   "lines": [
+    {
+     "box": [
+      913,
+      562,
+      940,
+      577
+     ],
+     "text": "1 pm",
+     "score": 0.71
+    },
+    {
+     "box": [
+      911,
+      590,
+      941,
+      608
+     ],
+     "text": "2 pm",
+     "score": 0.72
+    },
+    {
+     "box": [
+      912,
+      621,
+      940,
+      636
+     ],
+     "text": "3 pm",
+     "score": 0.78
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "box": [
+    1001,
+    633,
+    1049,
+    652
+   ],
+   "n_lines": 1,
+   "line_h": 19.0,
+   "pitch": null,
+   "color": "white",
+   "text": "★ Club",
+   "lines": [
+    {
+     "box": [
+      1001,
+      633,
+      1049,
+      652
+     ],
+     "text": "★ Club",
+     "score": 0.82
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "box": [
+    246,
+    638,
+    348,
+    672
+   ],
+   "n_lines": 1,
+   "line_h": 34.0,
+   "pitch": null,
+   "color": "cyan",
+   "text": "Legend",
+   "lines": [
+    {
+     "box": [
+      246,
+      638,
+      348,
+      672
+     ],
+     "text": "Legend",
+     "score": 0.84
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "box": [
+    912,
+    651,
+    940,
+    666
+   ],
+   "n_lines": 1,
+   "line_h": 15.0,
+   "pitch": null,
+   "color": "white",
+   "text": "4 pm",
+   "lines": [
+    {
+     "box": [
+      912,
+      651,
+      940,
+      666
+     ],
+     "text": "4 pm",
+     "score": 0.79
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "box": [
+    1545,
+    659,
+    1917,
+    685
+   ],
+   "n_lines": 1,
+   "line_h": 26.0,
+   "pitch": null,
+   "color": "cyan",
+   "text": "MainScreen-DailySchedule",
+   "lines": [
+    {
+     "box": [
+      1545,
+      659,
+      1917,
+      685
+     ],
+     "text": "MainScreen-DailySchedule",
+     "score": 0.9
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "box": [
+    1342,
+    662,
+    1382,
+    686
+   ],
+   "n_lines": 1,
+   "line_h": 24.0,
+   "pitch": null,
+   "color": "white",
+   "text": "Event!",
+   "lines": [
+    {
+     "box": [
+      1342,
+      662,
+      1382,
+      686
+     ],
+     "text": "Event!",
+     "score": 0.8
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "box": [
+    912,
+    681,
+    940,
+    695
+   ],
+   "n_lines": 1,
+   "line_h": 14.0,
+   "pitch": null,
+   "color": "white",
+   "text": "5 pm",
+   "lines": [
+    {
+     "box": [
+      912,
+      681,
+      940,
+      695
+     ],
+     "text": "5 pm",
+     "score": 0.76
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "box": [
+    587,
+    691,
+    722,
+    738
+   ],
+   "n_lines": 2,
+   "line_h": 16.5,
+   "pitch": 30.0,
+   "color": "white",
+   "text": "SYMBOLSLEGEND Club Events",
+   "lines": [
+    {
+     "box": [
+      594,
+      691,
+      722,
+      707
+     ],
+     "text": "SYMBOLSLEGEND",
+     "score": 0.91
+    },
+    {
+     "box": [
+      587,
+      721,
+      637,
+      738
+     ],
+     "text": "Club Events",
+     "score": 0.91
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "box": [
+    212,
+    701,
+    401,
+    842
+   ],
+   "n_lines": 5,
+   "line_h": 26.0,
+   "pitch": 29.2,
+   "color": "white",
+   "text": "A quick reference guide for the various types of [c]Events[/c] on the calendars!",
+   "lines": [
+    {
+     "box": [
+      214,
+      701,
+      401,
+      727
+     ],
+     "text": "A quick reference",
+     "score": 0.89
+    },
+    {
+     "box": [
+      214,
+      730,
+      349,
+      756
+     ],
+     "text": "guide for the",
+     "score": 0.8
+    },
+    {
+     "box": [
+      212,
+      758,
+      382,
+      787
+     ],
+     "text": "various types of",
+     "score": 0.84
+    },
+    {
+     "box": [
+      213,
+      788,
+      320,
+      813
+     ],
+     "text": "Events on",
+     "score": 0.81
+    },
+    {
+     "box": [
+      214,
+      818,
+      365,
+      842
+     ],
+     "text": "the calendars!",
+     "score": 0.9
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "box": [
+    912,
+    710,
+    940,
+    725
+   ],
+   "n_lines": 1,
+   "line_h": 15.0,
+   "pitch": null,
+   "color": "white",
+   "text": "6 pm",
+   "lines": [
+    {
+     "box": [
+      912,
+      710,
+      940,
+      725
+     ],
+     "text": "6 pm",
+     "score": 0.78
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "box": [
+    681,
+    723,
+    751,
+    737
+   ],
+   "n_lines": 1,
+   "line_h": 14.0,
+   "pitch": null,
+   "color": "white",
+   "text": "Academic Events",
+   "lines": [
+    {
+     "box": [
+      681,
+      723,
+      751,
+      737
+     ],
+     "text": "Academic Events",
+     "score": 0.93
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "box": [
+    1499,
+    726,
+    2013,
+    983
+   ],
+   "n_lines": 9,
+   "line_h": 23.6,
+   "pitch": 29.6,
+   "color": "white",
+   "text": "See the current day broken down by the hour, alongsidecolor-codedeventsandblocked-out durations.Additionally,clickingthe←/ Back / Next buttons at the top will let you change betweendays.Youcanalsotogglebetween CharacterIconsonthemenubelow,showingAce and other's personal daily schedules. [c]Note - Other characters' schedules are not available in the demo.[/c]",
+   "lines": [
+    {
+     "box": [
+      1501,
+      726,
+      1973,
+      751
+     ],
+     "text": "See the current day broken down by the hour,",
+     "score": 0.9
+    },
+    {
+     "box": [
+      1502,
+      757,
+      1982,
+      780
+     ],
+     "text": "alongsidecolor-codedeventsandblocked-out",
+     "score": 0.93
+    },
+    {
+     "box": [
+      1502,
+      785,
+      1928,
+      808
+     ],
+     "text": "durations.Additionally,clickingthe←/",
+     "score": 0.89
+    },
+    {
+     "box": [
+      1500,
+      811,
+      2010,
+      840
+     ],
+     "text": "Back / Next buttons at the top will let you change",
+     "score": 0.89
+    },
+    {
+     "box": [
+      1502,
+      844,
+      1952,
+      867
+     ],
+     "text": "betweendays.Youcanalsotogglebetween",
+     "score": 0.92
+    },
+    {
+     "box": [
+      1500,
+      871,
+      2013,
+      896
+     ],
+     "text": "CharacterIconsonthemenubelow,showingAce",
+     "score": 0.93
+    },
+    {
+     "box": [
+      1499,
+      901,
+      1889,
+      925
+     ],
+     "text": "and other's personal daily schedules.",
+     "score": 0.9
+    },
+    {
+     "box": [
+      1501,
+      941,
+      1912,
+      961
+     ],
+     "text": "Note - Other characters' schedules are not available",
+     "score": 0.89
+    },
+    {
+     "box": [
+      1500,
+      963,
+      1598,
+      983
+     ],
+     "text": "in the demo.",
+     "score": 0.85
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "box": [
+    564,
+    749,
+    645,
+    769
+   ],
+   "n_lines": 1,
+   "line_h": 20.0,
+   "pitch": null,
+   "color": "white",
+   "text": "三意 Schol Events",
+   "lines": [
+    {
+     "box": [
+      564,
+      749,
+      645,
+      769
+     ],
+     "text": "三意 Schol Events",
+     "score": 0.69
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "box": [
+    682,
+    752,
+    732,
+    766
+   ],
+   "n_lines": 1,
+   "line_h": 14.0,
+   "pitch": null,
+   "color": "white",
+   "text": "Misc Events",
+   "lines": [
+    {
+     "box": [
+      682,
+      752,
+      732,
+      766
+     ],
+     "text": "Misc Events",
+     "score": 0.87
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "box": [
+    776,
+    766,
+    885,
+    815
+   ],
+   "n_lines": 1,
+   "line_h": 49.0,
+   "pitch": null,
+   "color": "white",
+   "text": "5555",
+   "lines": [
+    {
+     "box": [
+      776,
+      766,
+      885,
+      815
+     ],
+     "text": "5555",
+     "score": 0.51
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "box": [
+    696,
+    780,
+    734,
+    794
+   ],
+   "n_lines": 1,
+   "line_h": 14.0,
+   "pitch": null,
+   "color": "white",
+   "text": "Character",
+   "lines": [
+    {
+     "box": [
+      696,
+      780,
+      734,
+      794
+     ],
+     "text": "Character",
+     "score": 0.81
+    }
+   ]
+  },
+  {
+   "id": 46,
+   "box": [
+    697,
+    791,
+    723,
+    801
+   ],
+   "n_lines": 1,
+   "line_h": 10.0,
+   "pitch": null,
+   "color": "white",
+   "text": "Events",
+   "lines": [
+    {
+     "box": [
+      697,
+      791,
+      723,
+      801
+     ],
+     "text": "Events",
+     "score": 0.79
+    }
+   ]
+  }
+ ]
+}

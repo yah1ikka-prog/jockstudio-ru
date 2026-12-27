@@ -1,0 +1,1335 @@
+{
+ "name": "Filming Minigame",
+ "size": [
+  2048,
+  1024
+ ],
+ "paragraphs": [
+  {
+   "id": 0,
+   "box": [
+    1277,
+    23,
+    1353,
+    53
+   ],
+   "n_lines": 1,
+   "line_h": 30.0,
+   "pitch": null,
+   "color": "cyan",
+   "text": "Stars",
+   "lines": [
+    {
+     "box": [
+      1277,
+      23,
+      1353,
+      53
+     ],
+     "text": "Stars",
+     "score": 0.79
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "box": [
+    175,
+    24,
+    1093,
+    125
+   ],
+   "n_lines": 3,
+   "line_h": 25.3,
+   "pitch": 39.0,
+   "color": "white",
+   "text": "Jocks, Camera Action! Direct the films and pleasure the Actors with [c]moves[/c] based around [c]Performance Stats -[/c] the fancier the [c]move,[/c] the more [c]pleasure.[/c] Get to work and make the best film out there!",
+   "lines": [
+    {
+     "box": [
+      176,
+      24,
+      1093,
+      51
+     ],
+     "text": "Jocks, Camera Action! Direct the films and pleasure the Actors with moves based around",
+     "score": 0.91
+    },
+    {
+     "box": [
+      175,
+      62,
+      1092,
+      88
+     ],
+     "text": "Performance Stats - the fancier the move, the more pleasure. Get to work and make the",
+     "score": 0.91
+    },
+    {
+     "box": [
+      176,
+      102,
+      376,
+      125
+     ],
+     "text": "best film out there!",
+     "score": 0.88
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "box": [
+    1232,
+    87,
+    1917,
+    142
+   ],
+   "n_lines": 2,
+   "line_h": 25.0,
+   "pitch": 28.0,
+   "color": "white",
+   "text": "Asyou reachcertainPleasurethresholds,youwill [c]earnaStar.[/c] The more [c]Stars[/c] you earn, the better your performance on camera!",
+   "lines": [
+    {
+     "box": [
+      1234,
+      87,
+      1875,
+      110
+     ],
+     "text": "Asyou reachcertainPleasurethresholds,youwill earnaStar.",
+     "score": 0.93
+    },
+    {
+     "box": [
+      1232,
+      115,
+      1917,
+      142
+     ],
+     "text": "The more Stars you earn, the better your performance on camera!",
+     "score": 0.89
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "box": [
+    78,
+    186,
+    232,
+    217
+   ],
+   "n_lines": 1,
+   "line_h": 31.0,
+   "pitch": null,
+   "color": "cyan",
+   "text": "Vigor Meter",
+   "lines": [
+    {
+     "box": [
+      78,
+      186,
+      232,
+      217
+     ],
+     "text": "Vigor Meter",
+     "score": 0.88
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "box": [
+    1386,
+    196,
+    1504,
+    226
+   ],
+   "n_lines": 1,
+   "line_h": 30.0,
+   "pitch": null,
+   "color": "cyan",
+   "text": "Film Info",
+   "lines": [
+    {
+     "box": [
+      1386,
+      196,
+      1504,
+      226
+     ],
+     "text": "Film Info",
+     "score": 0.88
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "box": [
+    1732,
+    198,
+    1974,
+    228
+   ],
+   "n_lines": 1,
+   "line_h": 30.0,
+   "pitch": null,
+   "color": "cyan",
+   "text": "Filming Act Screen",
+   "lines": [
+    {
+     "box": [
+      1732,
+      198,
+      1974,
+      228
+     ],
+     "text": "Filming Act Screen",
+     "score": 0.89
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "box": [
+    848,
+    208,
+    909,
+    228
+   ],
+   "n_lines": 1,
+   "line_h": 20.0,
+   "pitch": null,
+   "color": "white",
+   "text": "ACT 5",
+   "lines": [
+    {
+     "box": [
+      848,
+      208,
+      909,
+      228
+     ],
+     "text": "ACT 5",
+     "score": 0.71
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "box": [
+    620,
+    223,
+    662,
+    240
+   ],
+   "n_lines": 1,
+   "line_h": 17.0,
+   "pitch": null,
+   "color": "white",
+   "text": "ACE",
+   "lines": [
+    {
+     "box": [
+      620,
+      223,
+      662,
+      240
+     ],
+     "text": "ACE",
+     "score": 0.61
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "box": [
+    554,
+    225,
+    605,
+    238
+   ],
+   "n_lines": 1,
+   "line_h": 13.0,
+   "pitch": null,
+   "color": "white",
+   "text": "ZAYNE",
+   "lines": [
+    {
+     "box": [
+      554,
+      225,
+      605,
+      238
+     ],
+     "text": "ZAYNE",
+     "score": 0.81
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "box": [
+    1809,
+    243,
+    1845,
+    261
+   ],
+   "n_lines": 1,
+   "line_h": 18.0,
+   "pitch": null,
+   "color": "white",
+   "text": "ACT",
+   "lines": [
+    {
+     "box": [
+      1809,
+      243,
+      1845,
+      261
+     ],
+     "text": "ACT",
+     "score": 0.73
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "box": [
+    27,
+    249,
+    371,
+    395
+   ],
+   "n_lines": 5,
+   "line_h": 25.8,
+   "pitch": 30.8,
+   "color": "white",
+   "text": "The amount of [c]Vigor[/c] your Actors have left. When this meter runs out, they're out of [c]Sexual Energy,[/c] and the film will end. Get a high Score beforethat happens!",
+   "lines": [
+    {
+     "box": [
+      30,
+      249,
+      363,
+      276
+     ],
+     "text": "The amount of Vigor your Actors",
+     "score": 0.9
+    },
+    {
+     "box": [
+      28,
+      280,
+      356,
+      304
+     ],
+     "text": "have left. When this meter runs",
+     "score": 0.9
+    },
+    {
+     "box": [
+      27,
+      308,
+      371,
+      338
+     ],
+     "text": "out, they're out of Sexual Energy,",
+     "score": 0.89
+    },
+    {
+     "box": [
+      27,
+      340,
+      353,
+      365
+     ],
+     "text": "and the film will end. Get a high",
+     "score": 0.92
+    },
+    {
+     "box": [
+      30,
+      372,
+      309,
+      395
+     ],
+     "text": "Score beforethat happens!",
+     "score": 0.91
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "box": [
+    1668,
+    253,
+    1741,
+    281
+   ],
+   "n_lines": 2,
+   "line_h": 14.5,
+   "pitch": 15.0,
+   "color": "white",
+   "text": "ZAYNE ALEXANDER",
+   "lines": [
+    {
+     "box": [
+      1668,
+      253,
+      1725,
+      269
+     ],
+     "text": "ZAYNE",
+     "score": 0.78
+    },
+    {
+     "box": [
+      1673,
+      268,
+      1741,
+      281
+     ],
+     "text": "ALEXANDER",
+     "score": 0.84
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "box": [
+    1990,
+    255,
+    2024,
+    270
+   ],
+   "n_lines": 1,
+   "line_h": 15.0,
+   "pitch": null,
+   "color": "white",
+   "text": "ACE",
+   "lines": [
+    {
+     "box": [
+      1990,
+      255,
+      2024,
+      270
+     ],
+     "text": "ACE",
+     "score": 0.68
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "box": [
+    1337,
+    257,
+    1623,
+    373
+   ],
+   "n_lines": 4,
+   "line_h": 25.2,
+   "pitch": 31.0,
+   "color": "white",
+   "text": "The top part of the screen shows the current Actors in play, Film Act number, [c]Stage[/c] and [c]Outfit[/c] details.",
+   "lines": [
+    {
+     "box": [
+      1338,
+      257,
+      1606,
+      285
+     ],
+     "text": "The top part of the screen",
+     "score": 0.9
+    },
+    {
+     "box": [
+      1337,
+      288,
+      1623,
+      312
+     ],
+     "text": "shows the current Actors in",
+     "score": 0.87
+    },
+    {
+     "box": [
+      1338,
+      318,
+      1573,
+      344
+     ],
+     "text": "play, Film Act number,",
+     "score": 0.86
+    },
+    {
+     "box": [
+      1338,
+      350,
+      1582,
+      373
+     ],
+     "text": "Stage and Outfit details.",
+     "score": 0.89
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "box": [
+    1772,
+    269,
+    1822,
+    282
+   ],
+   "n_lines": 1,
+   "line_h": 13.0,
+   "pitch": null,
+   "color": "white",
+   "text": "FLMING ROOM",
+   "lines": [
+    {
+     "box": [
+      1772,
+      269,
+      1822,
+      282
+     ],
+     "text": "FLMING ROOM",
+     "score": 0.72
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "box": [
+    1957,
+    269,
+    2022,
+    282
+   ],
+   "n_lines": 1,
+   "line_h": 13.0,
+   "pitch": null,
+   "color": "white",
+   "text": "ANDERSON",
+   "lines": [
+    {
+     "box": [
+      1957,
+      269,
+      2022,
+      282
+     ],
+     "text": "ANDERSON",
+     "score": 0.81
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "box": [
+    1766,
+    425,
+    1839,
+    451
+   ],
+   "n_lines": 1,
+   "line_h": 26.0,
+   "pitch": null,
+   "color": "white",
+   "text": "PLAY",
+   "lines": [
+    {
+     "box": [
+      1766,
+      425,
+      1839,
+      451
+     ],
+     "text": "PLAY",
+     "score": 0.73
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "box": [
+    1388,
+    427,
+    1586,
+    454
+   ],
+   "n_lines": 1,
+   "line_h": 27.0,
+   "pitch": null,
+   "color": "cyan",
+   "text": "PleasureMeter",
+   "lines": [
+    {
+     "box": [
+      1388,
+      427,
+      1586,
+      454
+     ],
+     "text": "PleasureMeter",
+     "score": 0.86
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "box": [
+    1858,
+    428,
+    1919,
+    448
+   ],
+   "n_lines": 1,
+   "line_h": 20.0,
+   "pitch": null,
+   "color": "white",
+   "text": "MSKIP",
+   "lines": [
+    {
+     "box": [
+      1858,
+      428,
+      1919,
+      448
+     ],
+     "text": "MSKIP",
+     "score": 0.69
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "box": [
+    89,
+    448,
+    278,
+    483
+   ],
+   "n_lines": 1,
+   "line_h": 35.0,
+   "pitch": null,
+   "color": "cyan",
+   "text": "Filming Moves",
+   "lines": [
+    {
+     "box": [
+      89,
+      448,
+      278,
+      483
+     ],
+     "text": "Filming Moves",
+     "score": 0.81
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "box": [
+    1340,
+    485,
+    1601,
+    666
+   ],
+   "n_lines": 6,
+   "line_h": 26.5,
+   "pitch": 30.4,
+   "color": "white",
+   "text": "Fills up as you [c]Pleasure[/c] the Actors with their various filming [c]moves.If[/c] your bar fills completely, your Actors will climax, gaining you a [c]bonus star![/c]",
+   "lines": [
+    {
+     "box": [
+      1340,
+      485,
+      1591,
+      514
+     ],
+     "text": "Fills up as you Pleasure",
+     "score": 0.88
+    },
+    {
+     "box": [
+      1342,
+      519,
+      1553,
+      542
+     ],
+     "text": "the Actors with their",
+     "score": 0.86
+    },
+    {
+     "box": [
+      1341,
+      548,
+      1596,
+      571
+     ],
+     "text": "various filming moves.If",
+     "score": 0.89
+    },
+    {
+     "box": [
+      1340,
+      576,
+      1598,
+      605
+     ],
+     "text": "your bar fills completely,",
+     "score": 0.86
+    },
+    {
+     "box": [
+      1340,
+      607,
+      1585,
+      633
+     ],
+     "text": "your Actors will climax,",
+     "score": 0.89
+    },
+    {
+     "box": [
+      1340,
+      637,
+      1601,
+      666
+     ],
+     "text": "gaining you a bonus star!",
+     "score": 0.87
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "box": [
+    1681,
+    491,
+    2011,
+    649
+   ],
+   "n_lines": 7,
+   "line_h": 22.7,
+   "pitch": 22.3,
+   "color": "white",
+   "text": "Prior tobeginning a film,youwill be shown the filming act splash screen. [c]Click \"Play[/c] to begin theminigame, or [c]press[/c] ‘Skip'toskiptothenextavailablefilm [c]A[/c] Note that if you [c]skip the film,[/c] your scorewill begivengivenadefaultscorefor that film.",
+   "lines": [
+    {
+     "box": [
+      1682,
+      491,
+      1963,
+      512
+     ],
+     "text": "Prior tobeginning a film,youwill be",
+     "score": 0.86
+    },
+    {
+     "box": [
+      1681,
+      513,
+      2011,
+      537
+     ],
+     "text": "shown the filming act splash screen. Click",
+     "score": 0.89
+    },
+    {
+     "box": [
+      1684,
+      536,
+      1979,
+      560
+     ],
+     "text": "\"Play to begin theminigame, or press",
+     "score": 0.85
+    },
+    {
+     "box": [
+      1685,
+      559,
+      1980,
+      581
+     ],
+     "text": "‘Skip'toskiptothenextavailablefilm",
+     "score": 0.93
+    },
+    {
+     "box": [
+      1684,
+      581,
+      1971,
+      605
+     ],
+     "text": "A Note that if you skip the film, your",
+     "score": 0.87
+    },
+    {
+     "box": [
+      1682,
+      606,
+      2011,
+      626
+     ],
+     "text": "scorewill begivengivenadefaultscorefor",
+     "score": 0.91
+    },
+    {
+     "box": [
+      1681,
+      625,
+      1754,
+      649
+     ],
+     "text": "that film.",
+     "score": 0.9
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "box": [
+    41,
+    516,
+    366,
+    887
+   ],
+   "n_lines": 12,
+   "line_h": 24.2,
+   "pitch": 31.6,
+   "color": "white",
+   "text": "A list of moves your Actors can perform during the film. Each move has a [c]Vigor[/c] cost anda [c]Pleasure[/c] effect.These [c]moves[/c] can either be generic or tied to aspecificPerformanceStat, which is required for the [c]max Pleasure points[/c] from the move. [c]Moves[/c] are unlocked based on your Actor's [c]Performance Stat[/c] levels-levelthemupfor better moves!",
+   "lines": [
+    {
+     "box": [
+      42,
+      516,
+      361,
+      542
+     ],
+     "text": "A list of moves your Actors can",
+     "score": 0.91
+    },
+    {
+     "box": [
+      41,
+      546,
+      350,
+      573
+     ],
+     "text": "perform during the film. Each",
+     "score": 0.92
+    },
+    {
+     "box": [
+      42,
+      578,
+      330,
+      601
+     ],
+     "text": "move has a Vigor cost anda",
+     "score": 0.81
+    },
+    {
+     "box": [
+      42,
+      606,
+      350,
+      631
+     ],
+     "text": "Pleasure effect.These moves",
+     "score": 0.92
+    },
+    {
+     "box": [
+      43,
+      638,
+      359,
+      661
+     ],
+     "text": "can either be generic or tied to",
+     "score": 0.88
+    },
+    {
+     "box": [
+      43,
+      668,
+      332,
+      691
+     ],
+     "text": "aspecificPerformanceStat,",
+     "score": 0.92
+    },
+    {
+     "box": [
+      43,
+      697,
+      346,
+      720
+     ],
+     "text": "which is required for the max",
+     "score": 0.84
+    },
+    {
+     "box": [
+      41,
+      726,
+      366,
+      753
+     ],
+     "text": "Pleasure points from the move.",
+     "score": 0.9
+    },
+    {
+     "box": [
+      42,
+      772,
+      349,
+      796
+     ],
+     "text": "Moves are unlocked based on",
+     "score": 0.88
+    },
+    {
+     "box": [
+      43,
+      804,
+      358,
+      827
+     ],
+     "text": "your Actor's Performance Stat",
+     "score": 0.86
+    },
+    {
+     "box": [
+      43,
+      834,
+      303,
+      857
+     ],
+     "text": "levels-levelthemupfor",
+     "score": 0.92
+    },
+    {
+     "box": [
+      42,
+      864,
+      189,
+      887
+     ],
+     "text": "better moves!",
+     "score": 0.87
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "box": [
+    649,
+    562,
+    730,
+    576
+   ],
+   "n_lines": 1,
+   "line_h": 14.0,
+   "pitch": null,
+   "color": "white",
+   "text": "USAGE HUMP",
+   "lines": [
+    {
+     "box": [
+      649,
+      562,
+      730,
+      576
+     ],
+     "text": "USAGE HUMP",
+     "score": 0.83
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "box": [
+    778,
+    563,
+    851,
+    576
+   ],
+   "n_lines": 1,
+   "line_h": 13.0,
+   "pitch": null,
+   "color": "white",
+   "text": "TIPS AHOY",
+   "lines": [
+    {
+     "box": [
+      778,
+      563,
+      851,
+      576
+     ],
+     "text": "TIPS AHOY",
+     "score": 0.86
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "box": [
+    897,
+    563,
+    992,
+    577
+   ],
+   "n_lines": 1,
+   "line_h": 14.0,
+   "pitch": null,
+   "color": "white",
+   "text": "FAPBUDDIES",
+   "lines": [
+    {
+     "box": [
+      897,
+      563,
+      992,
+      577
+     ],
+     "text": "FAPBUDDIES",
+     "score": 0.9
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "box": [
+    527,
+    746,
+    694,
+    776
+   ],
+   "n_lines": 1,
+   "line_h": 30.0,
+   "pitch": null,
+   "color": "cyan",
+   "text": "Move Details",
+   "lines": [
+    {
+     "box": [
+      527,
+      746,
+      694,
+      776
+     ],
+     "text": "Move Details",
+     "score": 0.84
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "box": [
+    1653,
+    802,
+    1701,
+    815
+   ],
+   "n_lines": 1,
+   "line_h": 13.0,
+   "pitch": null,
+   "color": "white",
+   "text": "ROLES",
+   "lines": [
+    {
+     "box": [
+      1653,
+      802,
+      1701,
+      815
+     ],
+     "text": "ROLES",
+     "score": 0.75
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "box": [
+    474,
+    803,
+    1173,
+    941
+   ],
+   "n_lines": 6,
+   "line_h": 21.7,
+   "pitch": 22.6,
+   "color": "white",
+   "text": "When a move is [c]clicked[/c] on, you can see its description and more configurations. Rolesdeterminethesexualpositions (ToporBottom)oftheActorsforthatspecificmove. All Actors are versatile in thefilming minigamebut be warned-ANote that if an Actor doesnotmeettheminimumPerformanceStatsrequiredforthemove,itsPleasure effect will be reduced. Onceroles are decided,the move can be executedwith'Confirm'or press [c]'X'to[/c] close themovedetails and select adifferent [c]move![/c]",
+   "lines": [
+    {
+     "box": [
+      474,
+      803,
+      1089,
+      827
+     ],
+     "text": "When a move is clicked on, you can see its description and more configurations.",
+     "score": 0.94
+    },
+    {
+     "box": [
+      476,
+      829,
+      1164,
+      848
+     ],
+     "text": "Rolesdeterminethesexualpositions (ToporBottom)oftheActorsforthatspecificmove.",
+     "score": 0.93
+    },
+    {
+     "box": [
+      477,
+      851,
+      1154,
+      871
+     ],
+     "text": "All Actors are versatile in thefilming minigamebut be warned-ANote that if an Actor",
+     "score": 0.91
+    },
+    {
+     "box": [
+      476,
+      874,
+      1169,
+      894
+     ],
+     "text": "doesnotmeettheminimumPerformanceStatsrequiredforthemove,itsPleasure effect",
+     "score": 0.94
+    },
+    {
+     "box": [
+      475,
+      895,
+      1173,
+      917
+     ],
+     "text": "will be reduced. Onceroles are decided,the move can be executedwith'Confirm'or press",
+     "score": 0.92
+    },
+    {
+     "box": [
+      477,
+      916,
+      915,
+      941
+     ],
+     "text": "'X'to close themovedetails and select adifferent move!",
+     "score": 0.89
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "box": [
+    1414,
+    819,
+    1514,
+    832
+   ],
+   "n_lines": 1,
+   "line_h": 13.0,
+   "pitch": null,
+   "color": "white",
+   "text": "Fapping is great, but",
+   "lines": [
+    {
+     "box": [
+      1414,
+      819,
+      1514,
+      832
+     ],
+     "text": "Fapping is great, but",
+     "score": 0.91
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "box": [
+    1434,
+    829,
+    1496,
+    842
+   ],
+   "n_lines": 1,
+   "line_h": 13.0,
+   "pitch": null,
+   "color": "white",
+   "text": "better with ",
+   "lines": [
+    {
+     "box": [
+      1434,
+      829,
+      1496,
+      842
+     ],
+     "text": "better with ",
+     "score": 0.89
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "box": [
+    1414,
+    858,
+    1515,
+    890
+   ],
+   "n_lines": 2,
+   "line_h": 12.0,
+   "pitch": 21.0,
+   "color": "white",
+   "text": "on yourse1f and go to requ1 red!",
+   "lines": [
+    {
+     "box": [
+      1414,
+      858,
+      1515,
+      871
+     ],
+     "text": "on yourse1f and go to",
+     "score": 0.9
+    },
+    {
+     "box": [
+      1416,
+      879,
+      1456,
+      890
+     ],
+     "text": "requ1 red!",
+     "score": 0.83
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "box": [
+    1450,
+    868,
+    1510,
+    881
+   ],
+   "n_lines": 1,
+   "line_h": 13.0,
+   "pitch": null,
+   "color": "white",
+   "text": "extrastats",
+   "lines": [
+    {
+     "box": [
+      1450,
+      868,
+      1510,
+      881
+     ],
+     "text": "extrastats",
+     "score": 0.87
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "box": [
+    1854,
+    877,
+    1930,
+    896
+   ],
+   "n_lines": 1,
+   "line_h": 19.0,
+   "pitch": null,
+   "color": "white",
+   "text": "CONFIRM",
+   "lines": [
+    {
+     "box": [
+      1854,
+      877,
+      1930,
+      896
+     ],
+     "text": "CONFIRM",
+     "score": 0.85
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "box": [
+    1620,
+    879,
+    1652,
+    893
+   ],
+   "n_lines": 1,
+   "line_h": 14.0,
+   "pitch": null,
+   "color": "white",
+   "text": "TOP",
+   "lines": [
+    {
+     "box": [
+      1620,
+      879,
+      1652,
+      893
+     ],
+     "text": "TOP",
+     "score": 0.7
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "box": [
+    1700,
+    880,
+    1736,
+    894
+   ],
+   "n_lines": 1,
+   "line_h": 14.0,
+   "pitch": null,
+   "color": "white",
+   "text": "BTM",
+   "lines": [
+    {
+     "box": [
+      1700,
+      880,
+      1736,
+      894
+     ],
+     "text": "BTM",
+     "score": 0.75
+    }
+   ]
+  }
+ ]
+}

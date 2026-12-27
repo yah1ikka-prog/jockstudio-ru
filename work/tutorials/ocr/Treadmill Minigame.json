@@ -1,0 +1,821 @@
+{
+ "name": "Treadmill Minigame",
+ "size": [
+  2048,
+  1024
+ ],
+ "paragraphs": [
+  {
+   "id": 0,
+   "box": [
+    177,
+    44,
+    1113,
+    108
+   ],
+   "n_lines": 2,
+   "line_h": 27.0,
+   "pitch": 38.0,
+   "color": "white",
+   "text": "Increase your [c]Stamina[/c] by going for a run on the [c]Treadmill -[/c] this can be a light jog or intense sprint, depending on the [c]difficulty[/c] you chose!",
+   "lines": [
+    {
+     "box": [
+      177,
+      44,
+      1113,
+      72
+     ],
+     "text": "Increase your Stamina by going for a run on the Treadmill - this can be a light jog or",
+     "score": 0.92
+    },
+    {
+     "box": [
+      178,
+      82,
+      736,
+      108
+     ],
+     "text": "intense sprint, depending on the difficulty you chose!",
+     "score": 0.9
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "box": [
+    1358,
+    44,
+    1440,
+    74
+   ],
+   "n_lines": 1,
+   "line_h": 30.0,
+   "pitch": null,
+   "color": "cyan",
+   "text": "Score",
+   "lines": [
+    {
+     "box": [
+      1358,
+      44,
+      1440,
+      74
+     ],
+     "text": "Score",
+     "score": 0.77
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "box": [
+    1313,
+    105,
+    2009,
+    216
+   ],
+   "n_lines": 4,
+   "line_h": 25.5,
+   "pitch": 28.7,
+   "color": "white",
+   "text": "IncreaseyourScorewiththenumberofkeysequencesplayed correctly.YougainaStareachtimeyoureachacertainScore threshold. The more Stars you earn, the better your overall rating, and the more [c]Performance Stats[/c] you'll earn!",
+   "lines": [
+    {
+     "box": [
+      1315,
+      105,
+      1964,
+      129
+     ],
+     "text": "IncreaseyourScorewiththenumberofkeysequencesplayed",
+     "score": 0.95
+    },
+    {
+     "box": [
+      1315,
+      135,
+      1961,
+      158
+     ],
+     "text": "correctly.YougainaStareachtimeyoureachacertainScore",
+     "score": 0.92
+    },
+    {
+     "box": [
+      1313,
+      160,
+      2009,
+      190
+     ],
+     "text": "threshold. The more Stars you earn, the better your overall rating,",
+     "score": 0.92
+    },
+    {
+     "box": [
+      1313,
+      191,
+      1787,
+      216
+     ],
+     "text": "and the more Performance Stats you'll earn!",
+     "score": 0.9
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "box": [
+    86,
+    187,
+    224,
+    218
+   ],
+   "n_lines": 1,
+   "line_h": 31.0,
+   "pitch": null,
+   "color": "cyan",
+   "text": "Life Meter",
+   "lines": [
+    {
+     "box": [
+      86,
+      187,
+      224,
+      218
+     ],
+     "text": "Life Meter",
+     "score": 0.83
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "box": [
+    40,
+    248,
+    380,
+    361
+   ],
+   "n_lines": 4,
+   "line_h": 25.5,
+   "pitch": 30.0,
+   "color": "white",
+   "text": "Each time you make a mistake, [c]you lose a life.[/c] Run out of all lives, and the minigame will end earlywitha [c]low score![/c]",
+   "lines": [
+    {
+     "box": [
+      41,
+      248,
+      365,
+      275
+     ],
+     "text": "Each time you make a mistake,",
+     "score": 0.88
+    },
+    {
+     "box": [
+      40,
+      277,
+      341,
+      303
+     ],
+     "text": "you lose a life. Run out of all",
+     "score": 0.89
+    },
+    {
+     "box": [
+      41,
+      307,
+      380,
+      333
+     ],
+     "text": "lives, and the minigame will end",
+     "score": 0.9
+    },
+    {
+     "box": [
+      41,
+      338,
+      280,
+      361
+     ],
+     "text": "earlywitha low score!",
+     "score": 0.87
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "box": [
+    935,
+    269,
+    1115,
+    286
+   ],
+   "n_lines": 1,
+   "line_h": 17.0,
+   "pitch": null,
+   "color": "white",
+   "text": "TREADMILL-EASY",
+   "lines": [
+    {
+     "box": [
+      935,
+      269,
+      1115,
+      286
+     ],
+     "text": "TREADMILL-EASY",
+     "score": 0.88
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "box": [
+    1680,
+    285,
+    1765,
+    319
+   ],
+   "n_lines": 1,
+   "line_h": 34.0,
+   "pitch": null,
+   "color": "cyan",
+   "text": "Timer",
+   "lines": [
+    {
+     "box": [
+      1680,
+      285,
+      1765,
+      319
+     ],
+     "text": "Timer",
+     "score": 0.83
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "box": [
+    1493,
+    297,
+    1520,
+    311
+   ],
+   "n_lines": 1,
+   "line_h": 14.0,
+   "pitch": null,
+   "color": "white",
+   "text": "TIME",
+   "lines": [
+    {
+     "box": [
+      1493,
+      297,
+      1520,
+      311
+     ],
+     "text": "TIME",
+     "score": 0.79
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "box": [
+    533,
+    299,
+    560,
+    310
+   ],
+   "n_lines": 1,
+   "line_h": 11.0,
+   "pitch": null,
+   "color": "white",
+   "text": "LIVES",
+   "lines": [
+    {
+     "box": [
+      533,
+      299,
+      560,
+      310
+     ],
+     "text": "LIVES",
+     "score": 0.82
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "box": [
+    1478,
+    314,
+    1531,
+    360
+   ],
+   "n_lines": 1,
+   "line_h": 46.0,
+   "pitch": null,
+   "color": "white",
+   "text": "67",
+   "lines": [
+    {
+     "box": [
+      1478,
+      314,
+      1531,
+      360
+     ],
+     "text": "67",
+     "score": 0.67
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "box": [
+    1634,
+    346,
+    1977,
+    445
+   ],
+   "n_lines": 3,
+   "line_h": 25.0,
+   "pitch": 38.0,
+   "color": "white",
+   "text": "How long the minigame runs for. [c]AWhen[/c] the timer runs out, [c]the game is over![/c]",
+   "lines": [
+    {
+     "box": [
+      1634,
+      346,
+      1977,
+      373
+     ],
+     "text": "How long the minigame runs for.",
+     "score": 0.89
+    },
+    {
+     "box": [
+      1642,
+      391,
+      1928,
+      416
+     ],
+     "text": "AWhen the timer runs out,",
+     "score": 0.91
+    },
+    {
+     "box": [
+      1635,
+      422,
+      1819,
+      445
+     ],
+     "text": "the game is over!",
+     "score": 0.88
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "box": [
+    124,
+    508,
+    323,
+    538
+   ],
+   "n_lines": 1,
+   "line_h": 30.0,
+   "pitch": null,
+   "color": "cyan",
+   "text": "KeySequences",
+   "lines": [
+    {
+     "box": [
+      124,
+      508,
+      323,
+      538
+     ],
+     "text": "KeySequences",
+     "score": 0.88
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "box": [
+    1738,
+    525,
+    1887,
+    555
+   ],
+   "n_lines": 1,
+   "line_h": 30.0,
+   "pitch": null,
+   "color": "cyan",
+   "text": "Pace Timer",
+   "lines": [
+    {
+     "box": [
+      1738,
+      525,
+      1887,
+      555
+     ],
+     "text": "Pace Timer",
+     "score": 0.83
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "box": [
+    81,
+    570,
+    347,
+    590
+   ],
+   "n_lines": 1,
+   "line_h": 20.0,
+   "pitch": null,
+   "color": "white",
+   "text": "Thecoremechanicofthis",
+   "lines": [
+    {
+     "box": [
+      81,
+      570,
+      347,
+      590
+     ],
+     "text": "Thecoremechanicofthis",
+     "score": 0.92
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "box": [
+    1690,
+    587,
+    2011,
+    698
+   ],
+   "n_lines": 4,
+   "line_h": 25.0,
+   "pitch": 28.3,
+   "color": "white",
+   "text": "The time you haveto complete the [c]correct sequence of keys[/c] Finish the sequence before the timer runs out!",
+   "lines": [
+    {
+     "box": [
+      1694,
+      587,
+      2011,
+      610
+     ],
+     "text": "The time you haveto complete",
+     "score": 0.87
+    },
+    {
+     "box": [
+      1690,
+      615,
+      2000,
+      640
+     ],
+     "text": "the correct sequence of keys",
+     "score": 0.9
+    },
+    {
+     "box": [
+      1692,
+      643,
+      1978,
+      669
+     ],
+     "text": "Finish the sequence before",
+     "score": 0.88
+    },
+    {
+     "box": [
+      1690,
+      672,
+      1892,
+      698
+     ],
+     "text": "the timer runs out!",
+     "score": 0.93
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "box": [
+    76,
+    596,
+    398,
+    782
+   ],
+   "n_lines": 6,
+   "line_h": 25.5,
+   "pitch": 32.4,
+   "color": "white",
+   "text": "minigame, [c]press the keys in the correct order[/c] as they appear before the pace timer runs out! NumberofKeys increase based on time left in the game.",
+   "lines": [
+    {
+     "box": [
+      77,
+      596,
+      375,
+      624
+     ],
+     "text": "minigame, press the keys in",
+     "score": 0.92
+    },
+    {
+     "box": [
+      77,
+      626,
+      342,
+      651
+     ],
+     "text": "the correct order as they",
+     "score": 0.88
+    },
+    {
+     "box": [
+      76,
+      654,
+      383,
+      682
+     ],
+     "text": "appear before the pace timer",
+     "score": 0.9
+    },
+    {
+     "box": [
+      76,
+      684,
+      176,
+      709
+     ],
+     "text": "runs out!",
+     "score": 0.84
+    },
+    {
+     "box": [
+      79,
+      729,
+      345,
+      752
+     ],
+     "text": "NumberofKeys increase",
+     "score": 0.89
+    },
+    {
+     "box": [
+      77,
+      758,
+      398,
+      782
+     ],
+     "text": "based on time left in the game.",
+     "score": 0.88
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "box": [
+    1678,
+    757,
+    2002,
+    783
+   ],
+   "n_lines": 1,
+   "line_h": 26.0,
+   "pitch": null,
+   "color": "cyan",
+   "text": "Boosters&OraclePhone",
+   "lines": [
+    {
+     "box": [
+      1678,
+      757,
+      2002,
+      783
+     ],
+     "text": "Boosters&OraclePhone",
+     "score": 0.88
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "box": [
+    1629,
+    816,
+    1995,
+    979
+   ],
+   "n_lines": 6,
+   "line_h": 23.8,
+   "pitch": 28.2,
+   "color": "white",
+   "text": "Seeanyactiveboostersforthis minigame,aswellasaccessthe [c]Oracle Phone[/c] if you need [c]help[/c] during the game! [c]Note-thisfeature is not available inthe Jock Studio Demo.[/c]",
+   "lines": [
+    {
+     "box": [
+      1632,
+      816,
+      1961,
+      839
+     ],
+     "text": "Seeanyactiveboostersforthis",
+     "score": 0.89
+    },
+    {
+     "box": [
+      1632,
+      846,
+      1969,
+      869
+     ],
+     "text": "minigame,aswellasaccessthe",
+     "score": 0.88
+    },
+    {
+     "box": [
+      1630,
+      871,
+      1947,
+      900
+     ],
+     "text": "Oracle Phone if you need help",
+     "score": 0.9
+    },
+    {
+     "box": [
+      1630,
+      903,
+      1815,
+      929
+     ],
+     "text": "during the game!",
+     "score": 0.86
+    },
+    {
+     "box": [
+      1632,
+      939,
+      1995,
+      959
+     ],
+     "text": "Note-thisfeature is not available inthe Jock",
+     "score": 0.89
+    },
+    {
+     "box": [
+      1629,
+      957,
+      1739,
+      979
+     ],
+     "text": "Studio Demo.",
+     "score": 0.83
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "box": [
+    587,
+    819,
+    667,
+    850
+   ],
+   "n_lines": 1,
+   "line_h": 31.0,
+   "pitch": null,
+   "color": "white",
+   "text": "LEO",
+   "lines": [
+    {
+     "box": [
+      587,
+      819,
+      667,
+      850
+     ],
+     "text": "LEO",
+     "score": 0.6
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "box": [
+    611,
+    852,
+    722,
+    876
+   ],
+   "n_lines": 1,
+   "line_h": 24.0,
+   "pitch": null,
+   "color": "white",
+   "text": "MENDEZ",
+   "lines": [
+    {
+     "box": [
+      611,
+      852,
+      722,
+      876
+     ],
+     "text": "MENDEZ",
+     "score": 0.83
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "box": [
+    1333,
+    870,
+    1390,
+    880
+   ],
+   "n_lines": 1,
+   "line_h": 10.0,
+   "pitch": null,
+   "color": "white",
+   "text": "BOOSTER",
+   "lines": [
+    {
+     "box": [
+      1333,
+      870,
+      1390,
+      880
+     ],
+     "text": "BOOSTER",
+     "score": 0.87
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "box": [
+    503,
+    906,
+    1481,
+    994
+   ],
+   "n_lines": 3,
+   "line_h": 23.7,
+   "pitch": 33.5,
+   "color": "white",
+   "text": "See your currently focused Jock, as well as have access to a [c]help button,[/c] which brings up this tutorial, and skip button, which skips this minigame, but provides a [c]default score. Note -this feature is not available in the Jock Studio Demo[/c]",
+   "lines": [
+    {
+     "box": [
+      503,
+      906,
+      1481,
+      933
+     ],
+     "text": "See your currently focused Jock, as well as have access to a help button, which brings up this",
+     "score": 0.89
+    },
+    {
+     "box": [
+      504,
+      938,
+      1357,
+      961
+     ],
+     "text": "tutorial, and skip button, which skips this minigame, but provides a default score.",
+     "score": 0.92
+    },
+    {
+     "box": [
+      503,
+      973,
+      975,
+      994
+     ],
+     "text": "Note -this feature is not available in the Jock Studio Demo",
+     "score": 0.89
+    }
+   ]
+  }
+ ]
+}

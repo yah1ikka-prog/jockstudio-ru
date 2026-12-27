@@ -1,0 +1,503 @@
+#~a33249b choice
+Play Demo 1
+Играть: демо 1
+
+#~a693deab choice
+Play Demo 2
+Играть: демо 2
+
+#~434cf5df choice
+Demo 1 Content
+Сцены демо 1
+
+#~a2bce50b choice
+Demo 2 Content
+Сцены демо 2
+
+#~18e73f39 choice
+Minigame Tests
+Тесты мини-игр
+
+#~baaac87c choice
+Clear Scene BG/CG/FX/Sprites
+Очистить сцену: BG/CG/FX/спрайты
+
+#~dd017f3f choice
+Workout Miningame
+Мини-игра: тренировка
+
+#~b7936f90 choice
+Photoshoot Minigame
+Мини-игра: фотосессия
+
+#~c4768c33 choice
+Filming Minigame
+Мини-игра: съёмка
+
+#~c9826df9 choice
+Start at the beginning Demo 1
+Демо 1 с самого начала
+
+#~44c68c86 choice
+Goto day1a-Leo
+К day1a — Лео
+
+#~224cd313 choice
+Goto day1b-Avan
+К day1b — Аван
+
+#~68f245e0 choice
+Goto day1c-Bryce
+К day1c — Брайс
+
+#~3af7cdd2 choice
+Goto day1d-Yuuto
+К day1d — Юто
+
+#~182e188 choice
+Goto day1e-Zayne
+К day1e — Зейн
+
+#~d5f696bf choice
+Goto day1f-Derek
+К day1f — Дерек
+
+#~12ae8c04 choice
+Start at the beginning Demo 2
+Демо 2 с самого начала
+
+#~86363eb2 choice
+Day 1 Content
+Сцены дня 1
+
+#~5ea7e8ad choice
+Day 2 Content
+Сцены дня 2
+
+#~a819fb74 choice
+Day 3 Content
+Сцены дня 3
+
+#~e2b64bf6 choice
+Day 4 Content
+Сцены дня 4
+
+#~210a93d8 choice
+Day 5 Content
+Сцены дня 5
+
+#~24400db choice
+Goto SPR 1 - Ace Classroom
+К SPR 1 — Эйс: аудитория
+
+#~4d12ff13 choice
+Goto SPR 2 - UniMap Tutorial
+К SPR 2 — Обучение: карта кампуса
+
+#~b21037ce choice
+Goto SPR 3 - JS Lobby
+К SPR 3 — Холл JS
+
+#~87e5c766 choice
+Goto SPR 4 - JS Lounge
+К SPR 4 — Лаунж JS
+
+#~6ccf5a76 choice
+Goto SPR 6a - Leo Soccer Practice
+К SPR 6a — Лео: тренировка по футболу
+
+#~70c9a5fd choice
+To Page 2 >>>
+На стр. 2 >>>
+
+#~1e48f152 choice
+<<< Back to Page 1
+<<< Назад на стр. 1
+
+#~ad94eb40 choice
+Goto SPR 6b - Avan Swim Practice
+К SPR 6b — Аван: тренировка по плаванию
+
+#~77346ede choice
+Goto SPR 6c - Bryce Wrestling Practice
+К SPR 6c — Брайс: тренировка по борьбе
+
+#~c69128e choice
+Goto SPR 6d - Yuuto Volleyball Practice
+К SPR 6d — Юто: тренировка по волейболу
+
+#~1330937a choice
+Goto SPR 6e - Zayne Basketball Practice
+К SPR 6e — Зейн: тренировка по баскетболу
+
+#~be3e5367 choice
+To Page 3 >>>
+На стр. 3 >>>
+
+#~e76ccb2e choice
+<<< Back to Page 2
+<<< Назад на стр. 2
+
+#~f9d9603 choice
+Goto SPR 6f - Derek Football Practice
+К SPR 6f — Дерек: тренировка, ам. футбол
+
+#~cefe449a choice
+Goto SPR 7b - Avan Shower
+К SPR 7b — Аван: душ
+
+#~42489312 choice
+Goto SPR 7e - Zayne Lockers
+К SPR 7e — Зейн: раздевалка
+
+#~a347ce51 choice
+Goto SPR 7f - Derek Lockers
+К SPR 7f — Дерек: раздевалка
+
+#~faebfe14 choice
+To Page 4 >>>
+На стр. 4 >>>
+
+#~3ecc616c choice
+<<< Back to Page 3
+<<< Назад на стр. 3
+
+#~186938e1 choice
+Goto SPR 8 - After Practice
+К SPR 8 — После тренировки
+
+#~17a9a955 choice
+Goto SPR 9 - Ace Room Night
+К SPR 9 — Комната Эйса, ночь
+
+#~3a20522a choice
+Goto SPR 1 - Ace's Room
+К SPR 1 — Комната Эйса
+
+#~fdd1d8b4 choice
+Goto SPR 2 - Campus Map
+К SPR 2 — Карта кампуса
+
+#~a4205ce6 choice
+Goto SPR 3 - Fitness Center
+К SPR 3 — Фитнес-центр
+
+#~b97828ed choice
+Goto SPR 4 - Private Lockers 
+К SPR 4 — Приватная раздевалка
+
+#~a37d03fe choice
+Goto SPR 5 - Fitness Center - Gym
+К SPR 5 — Фитнес-центр: тренажёрка
+
+#~5b6d1e13 choice
+Goto SPR 6 - Private Lockers (After Workout)
+К SPR 6 — Приватная раздевалка (после зала)
+
+#~75bb5efc choice
+Goto SPR 8 - Campus Map 
+К SPR 8 — Карта кампуса
+
+#~db6b94ee choice
+Goto SPR 9 - Messhall
+К SPR 9 — Столовая
+
+#~1a22152f choice
+Start at the beginning day 3
+День 3 с самого начала
+
+#~3afe35e8 choice
+Goto SX1 - Ace Fap
+К SX1 — Эйс дрочит
+
+#~86b12938 choice
+Goto SPR 3 - Academia
+К SPR 3 — Учебный корпус
+
+#~f7e8952b choice
+Goto SPR 4a - Leo Messhall
+К SPR 4a — Лео: столовая
+
+#~e8c5ebab choice
+Goto SPR 5a - Leo library
+К SPR 5a — Лео: библиотека
+
+#~514d667d choice
+Goto SPR 6a - Study Buddies
+К SPR 6a — Учимся вместе
+
+#~1f75c787 choice
+Goto SPR 7a - Soccer Practice
+К SPR 7a — Футбол: тренировка
+
+#~d11721c choice
+Goto SPR 8a - Later Soccer Practice
+К SPR 8a — Футбол: тренировка, позже
+
+#~7d139468 choice
+Goto SPR 9a - Leo Dinner
+К SPR 9a — Лео: ужин
+
+#~e0830282 choice
+Goto SPR 10a - Leo Dorms
+К SPR 10a — Лео: общага
+
+#~e3f1d23f choice
+Goto SPR 11a - Leo Dorms Later
+К SPR 11a — Лео: общага, позже
+
+#~eaf91e59 choice
+Goto SPR 4b - Avan Messhall
+К SPR 4b — Аван: столовая
+
+#~5122f509 choice
+Goto SPR 5b - Avan Council Chambers
+К SPR 5b — Аван: зал студсовета
+
+#~bc889c52 choice
+Goto SPR 6b - Avan Council Chambers Later
+К SPR 6b — Аван: зал студсовета, позже
+
+#~2ae6ad77 choice
+Goto SPR 7b - Avan Pool
+К SPR 7b — Аван: бассейн
+
+#~2d063866 choice
+Goto SPR 8b - Avan Pool Later
+К SPR 8b — Аван: бассейн, позже
+
+#~60ab8948 choice
+Goto SPR 9b - Avan Dinner
+К SPR 9b — Аван: ужин
+
+#~ef1789a8 choice
+Goto SPR 10b - Avan Dorms
+К SPR 10b — Аван: общага
+
+#~2cb53262 choice
+Goto SPR 11b - Avan Room
+К SPR 11b — Аван: комната
+
+#~2901e25 choice
+Goto SPR 12b - Avan Room later
+К SPR 12b — Аван: комната, позже
+
+#~6389fad6 choice
+Goto SPR 4c - Bryce Messhall
+К SPR 4c — Брайс: столовая
+
+#~5fce372b choice
+Goto SPR 5c - Bryce Fitness
+К SPR 5c — Брайс: фитнес-центр
+
+#~f88f42f2 choice
+Goto SPR 6c - Bryce Fitness
+К SPR 6c — Брайс: фитнес-центр
+
+#~75385afb choice
+Goto SPR 7c - Bryce Gym
+К SPR 7c — Брайс: зал
+
+#~88ebbe43 choice
+Goto SPR 8c - Bryce Gym Later
+К SPR 8c — Брайс: зал, позже
+
+#~5ce809bd choice
+Goto SPR 9c - Bryce Dinner
+К SPR 9c — Брайс: ужин
+
+#~3a9bd8b8 choice
+Goto SPR 10c - Bryce God house
+К SPR 10c — Брайс: Дом богов
+
+#~693294df choice
+Goto SPR 4d - Yuuto Messhall
+К SPR 4d — Юто: столовая
+
+#~104cba20 choice
+Goto SPR 5d - Yuuto Park
+К SPR 5d — Юто: парк
+
+#~39a7e5fe choice
+Goto SPR 7d - Yuuto Volleyball
+К SPR 7d — Юто: волейбол
+
+#~4eb26528 choice
+Goto SPR 8d - Yuuto Volleyball Later
+К SPR 8d — Юто: волейбол, позже
+
+#~68046bfd choice
+Goto SPR 9d - Yuuto Dinner
+К SPR 9d — Юто: ужин
+
+#~1aef024 choice
+Goto SPR 4e - Zayne Messhall
+К SPR 4e — Зейн: столовая
+
+#~ffd5acfb choice
+Goto SPR 7e - Zayne Basketball
+К SPR 7e — Зейн: баскетбол
+
+#~2b40ca5e choice
+To Page 5 >>>
+На стр. 5 >>>
+
+#~eee20054 choice
+Goto SPR 7e - Zayne Basketball later
+К SPR 7e — Зейн: баскетбол, позже
+
+#~78965993 choice
+Goto SPR 9e - Zayne Dinner
+К SPR 9e — Зейн: ужин
+
+#~aaf624ab choice
+Goto SPR 10e - Zayne Entrance
+К SPR 10e — Зейн: вход
+
+#~9cafb744 choice
+Goto SPR 4f - Derek Messhall
+К SPR 4f — Дерек: столовая
+
+#~ea3898a1 choice
+Goto SPR 7f - Derek Football
+К SPR 7f — Дерек: ам. футбол
+
+#~5c51d9ac choice
+Goto SPR 8f - Derek Football later
+К SPR 8f — Дерек: ам. футбол, позже
+
+#~25d3923d choice
+Goto SPR 9f - Derek Dinner
+К SPR 9f — Дерек: ужин
+
+#~ca03dc76 choice
+Goto SPR 10f - Derek Park
+К SPR 10f — Дерек: парк
+
+#~fb6d3587 choice
+To Page 6 >>>
+На стр. 6 >>>
+
+#~4229cc9 choice
+Goto SPR 4g - Jacques Library
+К SPR 4g — Жак: библиотека
+
+#~ce033c29 choice
+Goto SPR 5g - Jacques Library
+К SPR 5g — Жак: библиотека
+
+#~bba17137 choice
+Goto SPR 6g - Jacques Club
+К SPR 6g — Жак: клуб
+
+#~af5971 choice
+Goto SPR 7g - Jacques Club later
+К SPR 7g — Жак: клуб, позже
+
+#~f8adb068 choice
+Goto SPR 8g - Jacques Uni Cen
+К SPR 8g — Жак: студ. центр
+
+#~4e96b502 choice
+Goto SPR 4h - Matt Uni Cen
+К SPR 4h — Мэтт: студ. центр
+
+#~d6a90b0f choice
+Goto SPR 5h - Matt Messhall
+К SPR 5h — Мэтт: столовая
+
+#~10439fc1 choice
+Goto SPR 6h - Matt Fitness
+К SPR 6h — Мэтт: фитнес-центр
+
+#~c4878abe choice
+To Page 7 >>>
+На стр. 7 >>>
+
+#~ecd61a63 choice
+Goto SPR 7h - Matt Fitness lockers
+К SPR 7h — Мэтт: раздевалка в фитнесе
+
+#~50329041 choice
+Goto SPR 8h - Matt Fitness lockers later
+К SPR 8h — Мэтт: раздевалка в фитнесе, позже
+
+#~1c7ea8ee choice
+Goto SPR 9h - Matt Fitness Park
+К SPR 9h — Мэтт: фитнес, парк
+
+#~1dc2ccf9 choice
+Goto SPR 10h - Matt Fitness Messhall
+К SPR 10h — Мэтт: фитнес, столовая
+
+#~52a8ee6b choice
+Goto SPR 13 - End of day
+К SPR 13 — Конец дня
+
+#~f217318b choice
+Goto SPR 1 - Ace Room
+К SPR 1 — Комната Эйса
+
+#~51c4a64c choice
+Goto SPR 2 - Dorm Lobby
+К SPR 2 — Холл общаги
+
+#~31f46e5 choice
+Goto SPR 10 - JS Filming
+К SPR 10 — Съёмка в JS
+
+#~ab9b98bb choice
+Goto SPR 11 - JS Filming After
+К SPR 11 — После съёмки в JS
+
+#~39cd889d choice
+Goto SPR 15 - Ace Room Night
+К SPR 15 — Комната Эйса, ночь
+
+#~8b7ca139 choice
+Goto SPR 2 - Club Lobby
+К SPR 2 — Холл клуба
+
+#~86275ba9 choice
+Goto SPR 3 - Filming Room
+К SPR 3 — Съёмочная
+
+#~c98f886d choice
+Goto SPR 4a - Leo SX
+К SPR 4a — Лео: SX
+
+#~6656a2d choice
+Goto SPR 4b - Avan SX
+К SPR 4b — Аван: SX
+
+#~7b68a3fa choice
+Goto SPR 4c - Bryce SX
+К SPR 4c — Брайс: SX
+
+#~f0f2316d choice
+Goto SPR 4d - Yuuto SX
+К SPR 4d — Юто: SX
+
+#~1d5cf7e9 choice
+Goto SPR 4e - Zayne SX
+К SPR 4e — Зейн: SX
+
+#~7a02feb8 choice
+Goto SPR 4f - Derek SX
+К SPR 4f — Дерек: SX
+
+#~7bfd4222 choice
+<<< To Page 1
+<<< На стр. 1
+
+#~72eae5f8 choice
+Goto SPR 6 - Lounge - SX After
+К SPR 6 — Лаунж: после SX
+
+#~fddc4844 choice
+Goto SPR 7 - Asked Out
+К SPR 7 — Позвали на свидание
+
+#~6d8917ae choice
+Goto SPR 8 - Ace's Room / End Scene
+К SPR 8 — Комната Эйса / финал

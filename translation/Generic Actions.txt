@@ -1,0 +1,479 @@
+#1 ace
+I need to get dressed first! I can't go out like this!
+Сначала надо одеться! Не пойду же я в таком виде!
+
+#2 ace
+Ugh, I'm bored - maybe there's something interesting online to pass the time.
+Эх, скукота… Может, в интернете найдётся что-нибудь интересное, чтобы убить время.
+
+#3 ace
+<i>I spent the next hour doomscrolling various different sites, reading random articles and memes - it was a waste of time.</i>
+<i>Целый час я залипал на разных сайтах, листал случайные статьи и мемы… Время коту под хвост.</i>
+
+#4 ace
+*sigh* I really wanna just kill some time. Maybe I should scroll for a bit?
+*вздох* Хочется просто убить время. Может, полистать ленту?
+
+#5 ace
+<i>I spent the next hour doomscrolling various different sites, reading random articles and memes - it was a waste of time.</i>
+<i>Целый час я залипал на разных сайтах, листал случайные статьи и мемы… Время коту под хвост.</i>
+
+#6 ace
+I really don't have anything better to do, so I guess I'll just scroll online randomly for a while.
+Заняться всё равно нечем, так что позалипаю-ка в интернете без всякой цели.
+
+#7 ace
+<i>I spent the next hour doomscrolling various different sites, reading random articles and memes - it was a waste of time.</i>
+<i>Целый час я залипал на разных сайтах, листал случайные статьи и мемы… Время коту под хвост.</i>
+
+#8 ace
+Hmmm, there's a new comedy anime I've been wanting to check out - the main character's cute, and all the forums online are saying it's hilarious. Let's give it a try!
+Хм-м, вышло новое комедийное аниме, давно хотел глянуть: главный герой милашка, а на форумах пишут, что это просто умора. Попробуем!
+
+#9 ace
+<i>I watched a couple episodes of the show, and just like I read, it was hilarious, and time passed quickly since I was laughing so much!</i>
+<i>Я посмотрел пару серий — и правда умора, как и писали. Я так ржал, что время пролетело незаметно!</i>
+
+#a ace
+I really enjoyed the last couple episodes of that show - I think there's a few more out, so I'll watch them too!
+Последние серии мне очень зашли. Кажется, вышло ещё несколько — гляну и их!
+
+#b ace
+<i>I watched a couple more episodes of the comedy show, and they were just as funny as the first few, making an hour go by before I knew it.</i>
+<i>Я посмотрел ещё пару серий комедии — они оказались не хуже первых, и час пролетел незаметно.</i>
+
+#c ace
+I think I'm all caught up on the most recent episodes, but I could watch it again! Let's see if it holds up on a rewatch.
+Кажется, все вышедшие серии я уже посмотрел, но можно и пересмотреть! Проверим, зайдёт ли во второй раз.
+
+#d ace
+<i>Rewatching the show, it was still pretty much as funny as the first watch. I ended up not paying quite as much attention as the first time, but it was still fun and killed some time.</i>
+<i>При пересмотре было почти так же смешно, как в первый раз. Правда, смотрел я уже вполглаза, но всё равно было весело, и время убил.</i>
+
+#e ace
+Hmmm, there's a new fantasy anime I've been wanting to check out - there's some really cute side characters, and the world's supposed to be really cool. Let's give it a try!
+Хм-м, вышло новое фэнтези-аниме, давно хотел глянуть: там очень милые второстепенные персонажи, да и мир, говорят, классный. Попробуем!
+
+#f ace
+<i>I watched a couple episodes of the show, and the world was really intriguing, so the time passed quickly!</i>
+<i>Я посмотрел пару серий — мир и правда затягивает, так что время пролетело незаметно!</i>
+
+#10 ace
+I really enjoyed the last couple episodes of that show - I think there's a few more out, so I'll watch them too!
+Последние серии мне очень зашли. Кажется, вышло ещё несколько — гляну и их!
+
+#11 ace
+<i>I watched a couple more episodes of the fantasy show, and they were just as interesting as the first few, making an hour go by before I knew it.</i>
+<i>Я посмотрел ещё пару серий фэнтези — они оказались не менее интересными, чем первые, и час пролетел незаметно.</i>
+
+#12 ace
+I think I'm all caught up on the most recent episodes, but I could watch it again! Let's see if it holds up on a rewatch.
+Кажется, все вышедшие серии я уже посмотрел, но можно и пересмотреть! Проверим, зайдёт ли во второй раз.
+
+#13 ace
+<i>Rewatching the show, it was still pretty much as intriguing as the first watch. I ended up not paying quite as much attention as the first time, but it was still fun and killed some time.</i>
+<i>При пересмотре затягивало почти так же, как в первый раз. Правда, смотрел я уже вполглаза, но всё равно было весело, и время убил.</i>
+
+#14 ace
+Hmmm, there's a new action anime I've been wanting to check out - one of the main characters is really hot, and the fight scenes are supposed to be epic. Let's give it a try!
+Хм-м, вышло новое экшен-аниме, давно хотел глянуть: один из главных героев — просто огонь, а бои, говорят, эпичные. Попробуем!
+
+#15 ace
+<i>I watched a couple episodes of the show, and the fight scenes were crazy good, so the time passed quickly!</i>
+<i>Я посмотрел пару серий — бои там просто отвал башки, так что время пролетело незаметно!</i>
+
+#16 ace
+I really enjoyed the last couple episodes of that show - I think there's a few more out, so I'll watch them too!
+Последние серии мне очень зашли. Кажется, вышло ещё несколько — гляну и их!
+
+#17 ace
+<i>I watched a couple more episodes of the action show, and they were just as jam-packed with fight scenes as the first few, making an hour go by before I knew it.</i>
+<i>Я посмотрел ещё пару серий экшена — драк там было не меньше, чем в первых, и час пролетел незаметно.</i>
+
+#18 ace
+I think I'm all caught up on the most recent episodes, but I could watch it again! Let's see if it holds up on a rewatch.
+Кажется, все вышедшие серии я уже посмотрел, но можно и пересмотреть! Проверим, зайдёт ли во второй раз.
+
+#19 ace
+<i>Rewatching the show, it was still pretty much as fun to watch as the first time. I ended up not paying quite as much attention as the first time, but it was still fun and killed some time.</i>
+<i>Пересматривать было почти так же кайфово, как в первый раз. Правда, смотрел я уже вполглаза, но всё равно было весело, и время убил.</i>
+
+#1a ace
+Hmmm, there's a new horror anime I've been wanting to check out - I bet it'll scare the crap out of me, but I don't mind a good thrill. Let's give it a try!
+Хм-м, вышел новый аниме-хоррор, давно хотел глянуть. Наверняка перепугаюсь до усрачки, но я не прочь пощекотать нервы. Попробуем!
+
+#1b ace
+<i>I watched a couple episodes of the show, and the jump scares definitely got me - I screamed more than once. But it did make the time pass quickly!</i>
+<i>Я посмотрел пару серий, и скримеры сработали как надо — орал я не раз. Зато время пролетело незаметно!</i>
+
+#1c ace
+I really enjoyed the last couple episodes of that show - I think there's a few more out, so I'll watch them too!
+Последние серии мне очень зашли. Кажется, вышло ещё несколько — гляну и их!
+
+#1d ace
+<i>I watched a couple more episodes of the horror show, and they were just as scary as the first few, making an hour go by before I knew it.</i>
+<i>Я посмотрел ещё пару серий хоррора — они оказались не менее жуткими, чем первые, и час пролетел незаметно.</i>
+
+#1e ace
+I think I'm all caught up on the most recent episodes, but I could watch it again! Let's see if it holds up on a rewatch.
+Кажется, все вышедшие серии я уже посмотрел, но можно и пересмотреть! Проверим, зайдёт ли во второй раз.
+
+#1f ace
+<i>Rewatching the show, I was able to see most of the scares coming, but some still caught me off guard, so it was still fun and killed some time.</i>
+<i>При пересмотре я уже знал, где ждать большинство скримеров, но некоторые всё равно застали врасплох. Так что было весело, и время убил.</i>
+
+#20 ace
+Hmmm, there's a new mystery anime I've been wanting to check out - I'm not usually good at solving puzzles, but the characters are cute. Let's give it a try!
+Хм-м, вышел новый аниме-детектив, давно хотел глянуть. Загадки — не мой конёк, зато персонажи милые. Попробуем!
+
+#21 ace
+<i>I watched a couple episodes of the show, and I was definitely confused throughout the whole thing, but there was some nice fanservice, so it did make the time pass quickly!</i>
+<i>Я посмотрел пару серий и, если честно, вообще ничего не понял. Зато фансервис порадовал, так что время пролетело незаметно!</i>
+
+#22 ace
+I really enjoyed the last couple episodes of that show - I think there's a few more out, so I'll watch them too!
+Последние серии мне очень зашли. Кажется, вышло ещё несколько — гляну и их!
+
+#23 ace
+<i>I watched a couple more episodes of the mystery show, and they were just as confusing as the first few, but I think I was starting to figure it out, making the time go by quickly.</i>
+<i>Я посмотрел ещё пару серий детектива — такие же запутанные, как первые, но я вроде начал что-то понимать, и время пролетело быстро.</i>
+
+#24 ace
+I think I'm all caught up on the most recent episodes, but I could watch it again! Let's see if it holds up on a rewatch.
+Кажется, все вышедшие серии я уже посмотрел, но можно и пересмотреть! Проверим, зайдёт ли во второй раз.
+
+#25 ace
+<i>Rewatching the show, I was able to follow the mystery a little better and actually have an idea of what might happen next, so it made the time go by quickly!</i>
+<i>При пересмотре я уже лучше следил за сюжетом и даже догадывался, что будет дальше, так что время пролетело незаметно!</i>
+
+#26 ace
+Hmmm, there's a new BL romance anime I've been wanting to check out - the boys are all hot, and I'm crossing my fingers for lots of fanservice. Let's give it a try!
+Хм-м, вышло новое романтическое BL-аниме, давно хотел глянуть: парни там все горячие, и я держу кулачки за тонну фансервиса. Попробуем!
+
+#27 ace
+<i>I watched a couple episodes of the show, and I definitely started crushing on the characters - they even introduced one with a big fanservice scene, so it did make the time pass quickly!</i>
+<i>Я посмотрел пару серий и точно запал на персонажей — одного вообще представили через жирную фансервисную сцену. Так что время пролетело незаметно!</i>
+
+#28 ace
+I really enjoyed the last couple episodes of that show - I think there's a few more out, so I'll watch them too!
+Последние серии мне очень зашли. Кажется, вышло ещё несколько — гляну и их!
+
+#29 ace
+<i>I watched a couple more episodes of the romance show, and they were even more fanservicey than the first few, so it made the time go by quickly. </i>
+<i>Я посмотрел ещё пару серий романтики — фансервиса там оказалось ещё больше, чем в первых, так что время пролетело быстро.</i>
+
+#2a ace
+I think I'm all caught up on the most recent episodes, but I could watch it again! Let's see if it holds up on a rewatch.
+Кажется, все вышедшие серии я уже посмотрел, но можно и пересмотреть! Проверим, зайдёт ли во второй раз.
+
+#2b ace
+<i>Rewatching the show, I actually got attached to some of the characters even more, plus it was nice seeing skin, so it made the time go by quickly!</i>
+<i>При пересмотре я привязался к некоторым персонажам ещё сильнее, да и на обнажёнку поглазеть приятно. Так что время пролетело незаметно!</i>
+
+#2c ace
+Just some chill time listening to some pop music sounds really nice - let's check out the latest album from One Erection!
+Просто почилить под попсу — звучит отлично. Заценим свежий альбом One Erection!
+
+#2d ace
+<i>I laid down on my bed, popped some headphones in and enjoyed some pop music for the next hour, tuning everything else out.</i>
+<i>Я лёг на кровать, воткнул наушники и целый час кайфовал под попсу, отключившись от всего на свете.</i>
+
+#2e ace
+Maybe another hour of chill music time would be nice. I'm still feeling the pop vibe, so let's try out some Jung Cock.
+Может, почилить под музыку ещё часик? Меня всё ещё тянет на попсу, так что включу-ка Членгука.
+
+#2f ace
+<i>I laid down on my bed, popped some headphones in and enjoyed some pop music for the next hour, tuning everything else out.</i>
+<i>Я лёг на кровать, воткнул наушники и целый час кайфовал под попсу, отключившись от всего на свете.</i>
+
+#30 ace
+I feel like chilling to some pop music again - let's just turn the songs on shuffle this time and see what comes up!
+Снова хочется почилить под попсу. В этот раз просто включу вперемешку — посмотрим, что выпадет!
+
+#31 ace
+<i>I laid down on my bed, popped some headphones in and enjoyed some pop music for the next hour, tuning everything else out.</i>
+<i>Я лёг на кровать, воткнул наушники и целый час кайфовал под попсу, отключившись от всего на свете.</i>
+
+#32 ace
+Just some chill time listening to some classical music sounds really nice - I don't normally go for this, but Debussy seems fun now.
+Просто почилить под классику — звучит отлично. Обычно я такое не слушаю, но сейчас Дебюсси, кажется, зайдёт.
+
+#33 ace
+<i>I laid down on my bed, popped some headphones in and enjoyed some classical music for the next hour, tuning everything else out.</i>
+<i>Я лёг на кровать, воткнул наушники и целый час кайфовал под классику, отключившись от всего на свете.</i>
+
+#34 ace
+Maybe another hour of chill music time would be nice. I'm still feeling the classical vibe, so let's try out some Wolfbang Mozart.
+Может, почилить под музыку ещё часик? Меня всё ещё тянет на классику, так что включу-ка Вольфгангбанга Моцарта.
+
+#35 ace
+<i>I laid down on my bed, popped some headphones in and enjoyed some classical music for the next hour, tuning everything else out.</i>
+<i>Я лёг на кровать, воткнул наушники и целый час кайфовал под классику, отключившись от всего на свете.</i>
+
+#36 ace
+I feel like chilling to some classical music again - let's just turn the songs on shuffle this time and see what comes up!
+Снова хочется почилить под классику. В этот раз просто включу вперемешку — посмотрим, что выпадет!
+
+#37 ace
+<i>I laid down on my bed, popped some headphones in and enjoyed some classical music for the next hour, tuning everything else out.</i>
+<i>Я лёг на кровать, воткнул наушники и целый час кайфовал под классику, отключившись от всего на свете.</i>
+
+#38 ace
+Just some chill time listening to some country music sounds really nice - how about a classic George Notstraight Album?
+Просто почилить под кантри — звучит отлично. Как насчёт классического альбома Джорджа Нестрейта?
+
+#39 ace
+<i>I laid down on my bed, popped some headphones in and enjoyed some country music for the next hour, tuning everything else out.</i>
+<i>Я лёг на кровать, воткнул наушники и целый час кайфовал под кантри, отключившись от всего на свете.</i>
+
+#3a ace
+Maybe another hour of chill music time would be nice. I'm still feeling the country vibe, so let's try out some Carrie Morningwood.
+Может, почилить под музыку ещё часик? Меня всё ещё тянет на кантри, так что включу-ка Кэрри Андерстояк.
+
+#3b ace
+<i>I laid down on my bed, popped some headphones in and enjoyed some country music for the next hour, tuning everything else out.</i>
+<i>Я лёг на кровать, воткнул наушники и целый час кайфовал под кантри, отключившись от всего на свете.</i>
+
+#3c ace
+I feel like chilling to some country music again - let's just turn the songs on shuffle this time and see what comes up!
+Снова хочется почилить под кантри. В этот раз просто включу вперемешку — посмотрим, что выпадет!
+
+#3d ace
+<i>I laid down on my bed, popped some headphones in and enjoyed some country music for the next hour, tuning everything else out.</i>
+<i>Я лёг на кровать, воткнул наушники и целый час кайфовал под кантри, отключившись от всего на свете.</i>
+
+#3e ace
+Just some chill time listening to some rock music sounds really nice - how about a classic AC/DZNuts Album?
+Просто почилить под рок — звучит отлично. Как насчёт классического альбома AC/DZNuts?
+
+#3f ace
+<i>I laid down on my bed, popped some headphones in and enjoyed some rock music for the next hour, tuning everything else out.</i>
+<i>Я лёг на кровать, воткнул наушники и целый час кайфовал под рок, отключившись от всего на свете.</i>
+
+#40 ace
+Maybe another hour of chill music time would be nice. I'm still feeling the rock vibe, so let's try out some ZZ Top & Bottom!
+Может, почилить под музыку ещё часик? Меня всё ещё тянет на рок, так что включу-ка ZZ Top & Bottom!
+
+#41 ace
+<i>I laid down on my bed, popped some headphones in and enjoyed some rock music for the next hour, tuning everything else out.</i>
+<i>Я лёг на кровать, воткнул наушники и целый час кайфовал под рок, отключившись от всего на свете.</i>
+
+#42 ace
+I feel like chilling to some rock music again - let's just turn the songs on shuffle this time and see what comes up!
+Снова хочется почилить под рок. В этот раз просто включу вперемешку — посмотрим, что выпадет!
+
+#43 ace
+<i>I laid down on my bed, popped some headphones in and enjoyed some rock music for the next hour, tuning everything else out.</i>
+<i>Я лёг на кровать, воткнул наушники и целый час кайфовал под рок, отключившись от всего на свете.</i>
+
+#44 ace
+Just some chill time listening to some jazz music sounds really nice - how about a classic Frank Sinasstra Album?
+Просто почилить под джаз — звучит отлично. Как насчёт классического альбома Фрэнка Синатраха?
+
+#45 ace
+<i>I laid down on my bed, popped some headphones in and enjoyed some jazz music for the next hour, tuning everything else out.</i>
+<i>Я лёг на кровать, воткнул наушники и целый час кайфовал под джаз, отключившись от всего на свете.</i>
+
+#46 ace
+Maybe another hour of chill music time would be nice. I'm still feeling the jazz vibe, so let's try out some Billie Holeaday!
+Может, почилить под музыку ещё часик? Меня всё ещё тянет на джаз, так что включу-ка Билли Холидырку!
+
+#47 ace
+<i>I laid down on my bed, popped some headphones in and enjoyed some jazz music for the next hour, tuning everything else out.</i>
+<i>Я лёг на кровать, воткнул наушники и целый час кайфовал под джаз, отключившись от всего на свете.</i>
+
+#48 ace
+I feel like chilling to some jazz music again - let's just turn the songs on shuffle this time and see what comes up!
+Снова хочется почилить под джаз. В этот раз просто включу вперемешку — посмотрим, что выпадет!
+
+#49 ace
+<i>I laid down on my bed, popped some headphones in and enjoyed some jazz music for the next hour, tuning everything else out.</i>
+<i>Я лёг на кровать, воткнул наушники и целый час кайфовал под джаз, отключившись от всего на свете.</i>
+
+#4a ace
+Just some chill time listening to some R&B music sounds really nice - how about a classic Michael Jackoffson Album?
+Просто почилить под R&B — звучит отлично. Как насчёт классического альбома Майкла Дрочсона?
+
+#4b ace
+<i>I laid down on my bed, popped some headphones in and enjoyed some rhythm and blues music for the next hour, tuning everything else out.</i>
+<i>Я лёг на кровать, воткнул наушники и целый час кайфовал под ритм-энд-блюз, отключившись от всего на свете.</i>
+
+#4c ace
+Maybe another hour of chill music time would be nice. I'm still feeling the R&B vibe, so let's try out some TheWanknd!
+Может, почилить под музыку ещё часик? Меня всё ещё тянет на R&B, так что включу-ка TheWanknd!
+
+#4d ace
+<i>I laid down on my bed, popped some headphones in and enjoyed some rhythm and blues for the next hour, tuning everything else out.</i>
+<i>Я лёг на кровать, воткнул наушники и целый час кайфовал под ритм-энд-блюз, отключившись от всего на свете.</i>
+
+#4e ace
+I feel like chilling to some R&B music again - let's just turn the songs on shuffle this time and see what comes up!
+Снова хочется почилить под R&B. В этот раз просто включу вперемешку — посмотрим, что выпадет!
+
+#4f ace
+<i>I laid down on my bed, popped some headphones in and enjoyed some rhythm and blues music for the next hour, tuning everything else out.</i>
+<i>Я лёг на кровать, воткнул наушники и целый час кайфовал под ритм-энд-блюз, отключившись от всего на свете.</i>
+
+#50 ace
+*sigh* I guess I could spend a little time studying for my math class - there's some problems I can practice in case there's a quiz later. Let's get to it!
+*вздох* Наверное, можно немного позаниматься математикой: там есть задачки, на которых можно потренироваться — вдруг потом тест. За дело!
+
+#51 ace
+<i>I spent the next half-hour practicing math problems from my class, and although I got stuck a couple times, I think it helped get me prepped for any future quizzes we might have.</i>
+<i>Следующие полчаса я решал задачи по математике. Пару раз застрял, но, думаю, к будущим тестам это меня подготовило.</i>
+
+#52 ace
+Hmm, there were a few problems that I was stumped on the last time I studied math... Maybe I should go for another hour.
+Хм, в прошлый раз я застрял на нескольких задачах по математике… Может, позаниматься ещё часик?
+
+#53 ace
+<i>I spent the next half-hour working on the problems I was stuck on the first time, and I managed to figure most of them out! I think I'm pretty ready for any future quizzes!</i>
+<i>Следующие полчаса я сидел над задачами, на которых застрял в прошлый раз, и почти все добил! Думаю, к будущим тестам я готов!</i>
+
+#54 ace
+I feel pretty good about our current math workload, but it wouldn't hurt to review a bit more. Let's take a look!
+С математикой у меня сейчас вроде всё неплохо, но повторить лишний раз не помешает. Посмотрим!
+
+#55 ace
+<i>I spent the next half-hour reviewing the problems I'd done before, and reminding myself how to do them - I'm definitely ready for any pop quizzes that come up in class!</i>
+<i>Следующие полчаса я повторял уже решённые задачи и вспоминал, как они делаются. Теперь никакой внезапный тест на паре мне не страшен!</i>
+
+#56 ace
+*sigh* I guess I could spend a little time studying for my literature class - there's some assigned reading I haven't done yet. Let's get to it!
+*вздох* Наверное, можно немного позаниматься литературой: там задали чтение, а я за него ещё не брался. За дело!
+
+#57 ace
+<i>I spent the next half-hour reading some assignments for my literature class, and answering some provided prompts about the text - I think it helped get me prepped for any future quizzes we might have.</i>
+<i>Следующие полчаса я читал заданное по литературе и отвечал на вопросы к тексту. Думаю, к будущим тестам это меня подготовило.</i>
+
+#58 ace
+Hmm, there were a few passages in that literature reading I didn't really follow... Maybe I should go for another hour.
+Хм, в том тексте по литературе я пару отрывков не особо понял… Может, позаниматься ещё часик?
+
+#59 ace
+<i>I spent the next half-hour re-reading the passages I was confused about, and I'm pretty sure I understand them now! I think I'm pretty ready for any future quizzes!</i>
+<i>Следующие полчаса я перечитывал непонятные отрывки, и теперь, кажется, во всём разобрался! Думаю, к будущим тестам я готов!</i>
+
+#5a ace
+I feel pretty good about our current literature workload, but it wouldn't hurt to review a bit more. Let's take a look!
+С литературой у меня сейчас вроде всё неплохо, но повторить лишний раз не помешает. Посмотрим!
+
+#5b ace
+<i>I spent the next half-hour reviewing the readings I'd done before, and reminding myself about the questions - I'm definitely ready for any pop quizzes that come up in class!</i>
+<i>Следующие полчаса я повторял прочитанное и вспоминал вопросы к текстам. Теперь никакой внезапный тест на паре мне не страшен!</i>
+
+#5c ace
+*sigh* I guess I could spend a little time studying for my history class - there's some assigned reading I haven't done yet. Let's get to it!
+*вздох* Наверное, можно немного позаниматься историей: там задали чтение, а я за него ещё не брался. За дело!
+
+#5d ace
+<i>I spent the next half-hour reading some assignments for my history class, and answering some provided prompts about the text - I think it helped get me prepped for any future quizzes we might have.</i>
+<i>Следующие полчаса я читал заданное по истории и отвечал на вопросы к тексту. Думаю, к будущим тестам это меня подготовило.</i>
+
+#5e ace
+Hmm, there were a few passages in that history reading I didn't really follow... Maybe I should go for another hour.
+Хм, в том тексте по истории я пару отрывков не особо понял… Может, позаниматься ещё часик?
+
+#5f ace
+<i>I spent the next half-hour re-reading the passages I was confused about, and I'm pretty sure I understand them now! I think I'm pretty ready for any future quizzes!</i>
+<i>Следующие полчаса я перечитывал непонятные отрывки, и теперь, кажется, во всём разобрался! Думаю, к будущим тестам я готов!</i>
+
+#60 ace
+I feel pretty good about our current history workload, but it wouldn't hurt to review a bit more. Let's take a look!
+С историей у меня сейчас вроде всё неплохо, но повторить лишний раз не помешает. Посмотрим!
+
+#61 ace
+<i>I spent the next half-hour reviewing the readings I'd done before, and reminding myself about the questions - I'm definitely ready for any pop quizzes that come up in class!</i>
+<i>Следующие полчаса я повторял прочитанное и вспоминал вопросы к текстам. Теперь никакой внезапный тест на паре мне не страшен!</i>
+
+#62 ace
+*sigh* I guess I could spend a little time studying for my art class - there's some paintings we're supposed to memorize and analyze. Let's get to it!
+*вздох* Наверное, можно немного позаниматься искусством: там есть картины, которые надо запомнить и разобрать. За дело!
+
+#63 ace
+<i>I spent the next half-hour reading looking at paintings for my art class, and answering some provided prompts about them - I think it helped get me prepped for any future quizzes we might have.</i>
+<i>Следующие полчаса я разглядывал картины для пары по искусству и отвечал на вопросы о них. Думаю, к будущим тестам это меня подготовило.</i>
+
+#64 ace
+Hmm, there's a few paintings I really can't remember... Maybe I should go for another hour.
+Хм, несколько картин я никак не могу запомнить… Может, позаниматься ещё часик?
+
+#65 ace
+<i>I spent the next half-hour memorizing the paintings again, and I think I remember them all now! I think I'm pretty ready for any future quizzes!</i>
+<i>Следующие полчаса я заново заучивал картины и теперь, кажется, помню все! Думаю, к будущим тестам я готов!</i>
+
+#66 ace
+I feel pretty good about our current art workload, but it wouldn't hurt to review a bit more. Let's take a look!
+С искусством у меня сейчас вроде всё неплохо, но повторить лишний раз не помешает. Посмотрим!
+
+#67 ace
+<i>I spent the next half-hour reviewing the paintings I'd done before, and reminding myself about who painted them and what they mean - I'm definitely ready for any pop quizzes that come up in class!</i>
+<i>Следующие полчаса я повторял уже пройденные картины и вспоминал, кто их написал и в чём их смысл. Теперь никакой внезапный тест на паре мне не страшен!</i>
+
+#68 ace
+*sigh* I guess I could spend a little time studying for my biology class - there's some assigned reading I haven't done yet. Let's get to it!
+*вздох* Наверное, можно немного позаниматься биологией: там задали чтение, а я за него ещё не брался. За дело!
+
+#69 ace
+<i>I spent the next half-hour reading some assignments for my biology class, and answering some provided questions about the text - I think it helped get me prepped for any future quizzes we might have.</i>
+<i>Следующие полчаса я читал заданное по биологии и отвечал на вопросы к тексту. Думаю, к будущим тестам это меня подготовило.</i>
+
+#6a ace
+Hmm, there were a few questions in that biology reading I didn't really follow... Maybe I should go for another hour.
+Хм, в том задании по биологии я пару вопросов не особо понял… Может, позаниматься ещё часик?
+
+#6b ace
+<i>I spent the next half-hour re-doing the biology assignment I was confused about, and I'm pretty sure I understand them now! I think I'm pretty ready for any future quizzes!</i>
+<i>Следующие полчаса я переделывал задание по биологии, в котором запутался, и теперь, кажется, во всём разобрался! Думаю, к будущим тестам я готов!</i>
+
+#6c ace
+I feel pretty good about our current biology workload, but it wouldn't hurt to review a bit more. Let's take a look!
+С биологией у меня сейчас вроде всё неплохо, но повторить лишний раз не помешает. Посмотрим!
+
+#6d ace
+<i>I spent the next half-hour reviewing the readings I'd done before, and reminding myself about the questions - I'm definitely ready for any pop quizzes that come up in class!</i>
+<i>Следующие полчаса я повторял прочитанное и вспоминал вопросы к текстам. Теперь никакой внезапный тест на паре мне не страшен!</i>
+
+#6e ace
+*sigh* I guess I could spend a little time studying for my physical ed class - there's some assigned reading I haven't done yet. Let's get to it!
+*вздох* Наверное, можно немного позаниматься физрой: там задали чтение, а я за него ещё не брался. За дело!
+
+#6f ace
+<i>I spent the next half-hour reading some assignments for my physical ed class, and answering some provided questions about the text - I think it helped get me prepped for any future quizzes we might have.</i>
+<i>Следующие полчаса я читал заданное по физре и отвечал на вопросы к тексту. Думаю, к будущим тестам это меня подготовило.</i>
+
+#70 ace
+Hmm, there were a few questions in that physical ed reading I didn't really follow... Maybe I should go for another hour.
+Хм, в том задании по физре я пару вопросов не особо понял… Может, позаниматься ещё часик?
+
+#71 ace
+<i>I spent the next half-hour re-doing the physical ed assignment I was confused about, and I'm pretty sure I understand them now! I think I'm pretty ready for any future quizzes!</i>
+<i>Следующие полчаса я переделывал задание по физре, в котором запутался, и теперь, кажется, во всём разобрался! Думаю, к будущим тестам я готов!</i>
+
+#72 ace
+I feel pretty good about our current physical ed workload, but it wouldn't hurt to review a bit more. Let's take a look!
+С физрой у меня сейчас вроде всё неплохо, но повторить лишний раз не помешает. Посмотрим!
+
+#73 ace
+<i>I spent the next half-hour reviewing the readings I'd done before, and reminding myself about the questions - I'm definitely ready for any pop quizzes that come up in class!</i>
+<i>Следующие полчаса я повторял прочитанное и вспоминал вопросы к текстам. Теперь никакой внезапный тест на паре мне не страшен!</i>
+
+#74 ace
+Looks like the vending machine is out of comission today - no snacks for me!
+Похоже, автомат с едой сегодня не работает — останусь без перекуса!
+
+#75 ace
+Maybe I can grab a quick snack or a drink to go!
+Может, быстренько взять с собой что-нибудь перекусить или попить!
+
+#76 ace
+<i>As soon as I finished up, I realized the facilities were about to close, so I rushed to the lockers to get changed and then headed out.</i>
+<i>Едва закончив, я понял, что тут всё вот-вот закроется, так что рванул в раздевалку переодеться и пошёл на выход.</i>
+
+#77 ace
+<i>I looked at the time and realized the facilities were about to close, so I quickly grabbed my stuff and headed out.</i>
+<i>Я глянул на время и понял, что тут всё вот-вот закроется, так что быстро схватил вещи и пошёл на выход.</i>
+
+#78 ace
+I looked at the time and realized the facilities were about to close, so I quickly grabbed my stuff and headed out.
+Я глянул на время и понял, что тут всё вот-вот закроется, так что быстро схватил вещи и пошёл на выход.

@@ -1,0 +1,257 @@
+# Названия в данных игры: поле <TAB> английское значение <TAB> русское.
+# Сюда входят только поля, которые (по проверке кода и сценариев) игра показывает, но не ищет по ним ресурсы.
+# НЕ переводить: itemName (иконки и магазин ищут предмет по имени), buildingName (кнопка карты ищется по имени),
+# firstName и имена в actionName (ключи симпатии), названия разделов обучения (вызываются из кода по имени),
+# likes/dislikes (путь к ресурсу), effectName/removesStatus, actionName "Shop".
+defaultValue	SUBMIT	ГОТОВО
+defaultValue	Select a script to play	Выберите сценарий
+defaultValue	RETURN	НАЗАД
+defaultValue	EXTERNAL SCRIPTS	ВНЕШНИЕ СЦЕНАРИИ
+defaultValue	TITLE	В МЕНЮ
+defaultValue	SAVE	СОХРАНИТЬ
+defaultValue	TIPS	СОВЕТЫ
+defaultValue	LOG	ЖУРНАЛ
+defaultValue	SETTINGS	НАСТРОЙКИ
+defaultValue	LOAD	ЗАГРУЗИТЬ
+defaultValue	PAGE	СТР.
+defaultValue	SCROLL	ЛИСТАТЬ
+defaultValue	TAB	ВКЛАДКА
+defaultValue	CLOSE	ЗАКРЫТЬ
+defaultValue	DELETE	УДАЛИТЬ
+defaultValue	SELECT	ВЫБРАТЬ
+defaultValue	NAV.	НАВ.
+#! actionName	Weights	Веса
+#! actionName	Machines	Тренажёры
+#! actionName	Treadmill	Дорожка
+#! actionName	Casual	Повседневное
+#! actionName	Gym	Для зала
+#! actionName	Swim	Плавки
+#! actionName	Underwear	Бельё
+#! actionName	Naked	Голышом
+#! actionName	Change Clothes	Переодеться
+#! actionName	Exit	Выйти
+#! actionName	Observe	Понаблюдать
+#! actionName	Sleep	Лечь спать
+#! actionName	Rest	Отдохнуть
+#! actionName	Nap	Вздремнуть
+#! actionName	Shower	Принять душ
+#! actionName	Lounge	Побездельничать
+#! actionName	Fap	Подрочить
+#! actionName	Exercise	Размяться
+#! actionName	Study	Позаниматься
+#! actionName	Eat a Meal	Поесть
+#! actionName	Vending Machine	Автомат
+#! actionName	Video Games	Видеоигры
+#! actionName	Watch TV	Посмотреть ТВ
+#! actionName	Chill to Music	Послушать музыку
+#! actionName	Doomscroll	Думскроллить
+#! actionName	Interact	Пообщаться
+#! actionName	Chat with Leo	Поболтать с Лео
+#! actionName	Practice Volleyball	Волейбол
+#! actionName	Practice Kettlebell	Гири
+#! actionName	Practice Football	Ам. футбол
+#! actionName	Practice Soccer	Футбол
+#! actionName	Practice Basketball	Баскетбол
+#! actionName	Biology	Биология
+#! actionName	History	История
+#! actionName	Literature	Литература
+#! actionName	Physical Education	Физкультура
+#! actionName	Arts	Искусство
+#! actionName	Math	Математика
+#! actionName	Battle Royale	Батл-рояль
+#! actionName	Fighting	Файтинг
+#! actionName	Shooter	Шутер
+#! actionName	Strategy	Стратегия
+#! actionName	RPG	RPG
+#! actionName	Dating	Симулятор свиданий
+#! actionName	Romance	Мелодрама
+#! actionName	Horror	Ужасы
+#! actionName	Fantasy	Фэнтези
+#! actionName	Mystery	Детектив
+#! actionName	Comedy	Комедия
+#! actionName	Action	Боевик
+#! actionName	Travel	Путешествия
+#! actionName	Country	Кантри
+#! actionName	Jazz	Джаз
+#! actionName	Classical	Классика
+#! actionName	Rock	Рок
+#! actionName	Pop	Поп
+#! destName	Filming Room	Съёмочная
+#! destName	Lounge	Лаунж
+#! destName	First Floor	Первый этаж
+#! destName	Lockers	Раздевалка
+#! destName	Practice Field	Тренировочное поле
+#! destName	Lecture Hall	Аудитория
+#! destName	Ace's Room	Комната Эйса
+#! destName	Field	Поле
+#! destName	Basketball Arena	Баскетбольная арена
+#! destName	Basketball Gym	Баскетбольный зал
+#! destName	Volleyball Gym	Волейбольный зал
+#! destName	South Exterior	Южная сторона
+#! destName	Indoor Pool	Крытый бассейн
+#! destName	Outdoor Pool	Открытый бассейн
+#! destName	Wrestling Gym	Борцовский зал
+#! destName	Exterior	Снаружи
+#! destName	Lobby	Холл
+#! destName	Communal Lobby	Общий холл
+#! destName	Interior	Внутри
+#! destName	Student Council Chambers	Зал студсовета
+#! destName	South Entrance Gate	Южные ворота
+#! destName	Central Park	Центральный парк
+#! destName	Exterior (South)	Снаружи (юг)
+#! destName	Library	Библиотека
+#! destName	Basketball Lockers	Раздевалка баскетболистов
+#! destName	Basketball Showers	Душевая баскетболистов
+#! destName	Volleyball Lockers	Раздевалка волейболистов
+#! destName	Volleyball Showers	Душевая волейболистов
+#! firstDestination	Ace's Room	Комната Эйса
+#! firstDestination	Exterior (South)	Снаружи (юг)
+words[]	JANUARY	ЯНВАРЬ
+words[]	FEBRUARY	ФЕВРАЛЬ
+words[]	MARCH	МАРТ
+words[]	APRIL	АПРЕЛЬ
+words[]	MAY	МАЙ
+words[]	JUNE	ИЮНЬ
+words[]	JULY	ИЮЛЬ
+words[]	AUGUST	АВГУСТ
+words[]	SEPTEMBER	СЕНТЯБРЬ
+words[]	OCTOBER	ОКТЯБРЬ
+words[]	NOVEMBER	НОЯБРЬ
+words[]	DECEMBER	ДЕКАБРЬ
+words[]	sunday	воскресенье
+words[]	monday	понедельник
+words[]	tuesday	вторник
+words[]	wednesday	среда
+words[]	thursday	четверг
+words[]	friday	пятница
+words[]	saturday	суббота
+words[]	Fullscreen	Полный экран
+words[]	Windowed	В окне
+words[]	Story Mode	Сюжетный режим
+words[]	Standard Mode	Стандартный режим
+words[]	Cheat Mode	Режим читов
+words[]	Off	Выкл.
+words[]	Naked (Flaccid)	Голышом (вялый)
+words[]	Naked (Erect)	Голышом (стоит)
+moveName	Chest Rub	Погладить грудь
+moveName	Sword Fighting	Бой на мечах
+moveName	Tips Ahoy	Головка к головке
+moveName	Nipple Flick	Щелчок по соску
+moveName	Helping Hand	Рука помощи
+moveName	Poler Opposite	Полюс к полюсу
+moveName	Nipple Rub	Потереть сосок
+moveName	Slider	Скольжение
+moveName	Sausage Hump	Трение сосисок
+moveName	Jerk Off	Дрочка
+moveName	Nipple Twist	Покрутить сосок
+moveName	Fap Buddies	Кореша по дрочке
+moveName	Chest Grope	Помять грудь
+moveName	Ready Player Two	Игрок два, на старт
+moveName	Legspreader	Ноги врозь
+moveName	Okie Dinkey	Оки-доки
+moveName	Nipple Pinch	Щипок за сосок
+trainingName	Weights	Веса
+trainingName	Machines	Тренажёры
+trainingName	Yoga	Йога
+trainingName	Calisthenics	Калистеника
+trainingName	Treadmill	Дорожка
+trainingName	Swimming	Плавание
+#! outfitName	Undies	Бельё
+#! outfitName	Sport	Спортивная форма
+#! outfitName	Casual	Повседневное
+#! outfitName	Gym	Для зала
+#! outfitName	Swim	Плавки
+#! outfitName	Nude	Голышом
+poseName	Sexy	Секси
+poseName	Cool	Крутая
+poseName	Quirky	Чудная
+#! propName	High Stool	Барный стул
+#! propName	Bare	Без реквизита
+#! propName	Couch	Диван
+stageName	Filming Room	Съёмочная
+rarityNames[]	Common	Обычный
+rarityNames[]	Uncommon	Необычный
+rarityNames[]	Rare	Редкий
+rarityNames[]	Epic	Эпический
+rarityNames[]	Legendary	Легендарный
+headerMonths[]	jan	янв
+headerMonths[]	feb	фев
+headerMonths[]	mar	мар
+headerMonths[]	apr	апр
+headerMonths[]	may	май
+headerMonths[]	jun	июн
+headerMonths[]	jul	июл
+headerMonths[]	aug	авг
+headerMonths[]	sep	сен
+headerMonths[]	oct	окт
+headerMonths[]	nov	ноя
+headerMonths[]	dec	дек
+#! contactName	Zayne Alexander	Зейн Александер
+#! contactName	Leo Mendez	Лео Мендес
+#! contactName	Derek Kingsfield	Дерек Кингсфилд
+#! contactName	Bryce Callahan	Брайс Каллахан
+#! contactName	Jacques Laurent	Жак Лоран
+#! contactName	Ace Anderson	Эйс Андерсон
+#! contactName	Avan Geiserford	Аван Гайзерфорд
+#! contactName	Yuuto Nakajima	Юто Накадзима
+#! contactName	Matt Carter	Мэтт Картер
+subtitles[]	Olympus	Олимп
+subtitles[]	Poseidon	Посейдон
+subtitles[]	Dionysus	Дионис
+subtitles[]	Ares	Арес
+subtitles[]	Apollo	Аполлон
+subtitles[]	Artemis	Артемида
+subtitles[]	Zeus	Зевс
+DisplayName	Workout Plan	План тренировки
+DisplayName	Workout Report	Итоги тренировки
+DisplayName	Workout (Machines)	Тренировка (тренажёры)
+DisplayName	Workout (Weights)	Тренировка (веса)
+DisplayName	Workout (Treadmill)	Тренировка (дорожка)
+DisplayName	Photoshoot	Фотосессия
+DisplayName	Photoshoot Plan	План фотосессии
+DisplayName	Photoshoot Report	Итоги фотосессии
+DisplayName	Filming	Съёмка
+DisplayName	Filming Plan	План съёмки
+DisplayName	Filming Report	Итоги съёмки
+DisplayName	Derek's Theme	Тема Дерека
+DisplayName	Derek's Theme (Ember)	Тема Дерека (Уголёк)
+DisplayName	Derek's Theme (Cinder)	Тема Дерека (Пепел)
+DisplayName	Zayne's Theme	Тема Зейна
+DisplayName	Zayne's Theme (Stasis)	Тема Зейна (Покой)
+DisplayName	Zayne's Theme (Spark)	Тема Зейна (Искра)
+DisplayName	Leo's Theme	Тема Лео
+DisplayName	Leo's Theme (Sunrise)	Тема Лео (Рассвет)
+DisplayName	Leo's Theme (Sunset)	Тема Лео (Закат)
+DisplayName	Bryce's Theme	Тема Брайса
+DisplayName	Bryce's Theme (Harvest)	Тема Брайса (Урожай)
+DisplayName	Bryce's Theme (Wither)	Тема Брайса (Увядание)
+DisplayName	Ace's Theme	Тема Эйса
+DisplayName	Ace's Theme (Active)	Тема Эйса (Бодрая)
+DisplayName	Ace's Theme (Sports)	Тема Эйса (Спорт)
+DisplayName	Ace's Theme (Casual)	Тема Эйса (Будни)
+DisplayName	Yuuto's Theme	Тема Юто
+DisplayName	Yuuto's Theme (Refuge)	Тема Юто (Убежище)
+DisplayName	Yuuto's Theme (Haven)	Тема Юто (Тихая гавань)
+DisplayName	Avan's Theme	Тема Авана
+DisplayName	Avan's Theme (Shallows)	Тема Авана (Мелководье)
+DisplayName	Avan's Theme (Abyss)	Тема Авана (Бездна)
+DisplayName	Jacques' Theme	Тема Жака
+DisplayName	Matt's Theme	Тема Мэтта
+DisplayName	Matt's Theme (Breeze)	Тема Мэтта (Бриз)
+DisplayName	Tiptoe	На цыпочках
+DisplayName	Olympus University	Университет «Олимп»
+DisplayName	After a Long Day	После долгого дня
+DisplayName	Jocky Wacky Jocky	Качки-чудачки-качки
+DisplayName	Wacky Jocky	Качки-чудачки
+DisplayName	Purpose (Instrumental)	Предназначение (инструментал)
+DisplayName	Purpose (Ascent)	Предназначение (Восхождение)
+DisplayName	Reverie	Грёзы
+DisplayName	Invitation	Приглашение
+DisplayName	Oracle Phone	Оракул-фон
+DisplayName	Conclusion	Финал
+DisplayName	Time for Us	Время для нас
+DisplayName	The Film Club	Киноклуб
+DisplayName	Bright Day Ahead	Впереди светлый день
+DisplayName	Animals Within	Звери внутри
+DisplayName	Under the Night Sky	Под ночным небом
+DisplayName	Interactive Oracle	Интерактивный Оракул

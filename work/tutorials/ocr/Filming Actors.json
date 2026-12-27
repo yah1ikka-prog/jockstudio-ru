@@ -1,0 +1,883 @@
+{
+ "name": "Filming Actors",
+ "size": [
+  2048,
+  1024
+ ],
+ "paragraphs": [
+  {
+   "id": 0,
+   "box": [
+    1497,
+    32,
+    1743,
+    61
+   ],
+   "n_lines": 1,
+   "line_h": 29.0,
+   "pitch": null,
+   "color": "cyan",
+   "text": "Character Selector",
+   "lines": [
+    {
+     "box": [
+      1497,
+      32,
+      1743,
+      61
+     ],
+     "text": "Character Selector",
+     "score": 0.9
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "box": [
+    178,
+    47,
+    1079,
+    112
+   ],
+   "n_lines": 2,
+   "line_h": 26.5,
+   "pitch": 39.0,
+   "color": "white",
+   "text": "After preparing all week, it's finally time to let loose for some raunchy, filming action! To get started, select which Actors will be paired with each other before proceeding!",
+   "lines": [
+    {
+     "box": [
+      178,
+      47,
+      1079,
+      74
+     ],
+     "text": "After preparing all week, it's finally time to let loose for some raunchy, filming action!",
+     "score": 0.93
+    },
+    {
+     "box": [
+      178,
+      86,
+      1063,
+      112
+     ],
+     "text": "To get started, select which Actors will be paired with each other before proceeding!",
+     "score": 0.92
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "box": [
+    1458,
+    96,
+    1810,
+    116
+   ],
+   "n_lines": 1,
+   "line_h": 20.0,
+   "pitch": null,
+   "color": "white",
+   "text": "SelectActorsinheretoviewtheir",
+   "lines": [
+    {
+     "box": [
+      1458,
+      96,
+      1810,
+      116
+     ],
+     "text": "SelectActorsinheretoviewtheir",
+     "score": 0.91
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "box": [
+    1455,
+    123,
+    1881,
+    210
+   ],
+   "n_lines": 3,
+   "line_h": 25.3,
+   "pitch": 30.5,
+   "color": "white",
+   "text": "portraits and [c]Performance Stat Graph[/c] ontheright,aswellastoassignthemto the currently selected [c]Filming Slot.[/c]",
+   "lines": [
+    {
+     "box": [
+      1455,
+      123,
+      1858,
+      150
+     ],
+     "text": "portraits and Performance Stat Graph",
+     "score": 0.91
+    },
+    {
+     "box": [
+      1456,
+      156,
+      1881,
+      179
+     ],
+     "text": "ontheright,aswellastoassignthemto",
+     "score": 0.9
+    },
+    {
+     "box": [
+      1455,
+      184,
+      1828,
+      210
+     ],
+     "text": "the currently selected Filming Slot.",
+     "score": 0.91
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "box": [
+    114,
+    213,
+    291,
+    242
+   ],
+   "n_lines": 1,
+   "line_h": 29.0,
+   "pitch": null,
+   "color": "cyan",
+   "text": "FilmSelector",
+   "lines": [
+    {
+     "box": [
+      114,
+      213,
+      291,
+      242
+     ],
+     "text": "FilmSelector",
+     "score": 0.87
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "box": [
+    1473,
+    279,
+    1569,
+    324
+   ],
+   "n_lines": 1,
+   "line_h": 45.0,
+   "pitch": null,
+   "color": "white",
+   "text": "ACE",
+   "lines": [
+    {
+     "box": [
+      1473,
+      279,
+      1569,
+      324
+     ],
+     "text": "ACE",
+     "score": 0.69
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "box": [
+    70,
+    280,
+    378,
+    485
+   ],
+   "n_lines": 7,
+   "line_h": 23.7,
+   "pitch": 30.3,
+   "color": "white",
+   "text": "To proceed to the next phase, all Actors must be assigned either a solo or pairing film. To add a Actor to a [c]Film Slot[/c] click on the+ button, then click on the Actor in the character selector.",
+   "lines": [
+    {
+     "box": [
+      70,
+      280,
+      378,
+      306
+     ],
+     "text": "To proceed to the next phase,",
+     "score": 0.91
+    },
+    {
+     "box": [
+      70,
+      310,
+      363,
+      335
+     ],
+     "text": "all Actors must be assigned",
+     "score": 0.87
+    },
+    {
+     "box": [
+      70,
+      341,
+      360,
+      364
+     ],
+     "text": "either a solo or pairing film.",
+     "score": 0.87
+    },
+    {
+     "box": [
+      71,
+      371,
+      370,
+      394
+     ],
+     "text": "To add a Actor to a Film Slot",
+     "score": 0.83
+    },
+    {
+     "box": [
+      71,
+      402,
+      358,
+      425
+     ],
+     "text": "click on the+ button, then",
+     "score": 0.87
+    },
+    {
+     "box": [
+      71,
+      431,
+      320,
+      454
+     ],
+     "text": "click on the Actor in the",
+     "score": 0.86
+    },
+    {
+     "box": [
+      70,
+      462,
+      272,
+      485
+     ],
+     "text": "character selector.",
+     "score": 0.91
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "box": [
+    1749,
+    280,
+    2018,
+    343
+   ],
+   "n_lines": 2,
+   "line_h": 27.5,
+   "pitch": 37.0,
+   "color": "cyan",
+   "text": "Character Portrait & Performance Stats",
+   "lines": [
+    {
+     "box": [
+      1749,
+      280,
+      2018,
+      309
+     ],
+     "text": "Character Portrait &",
+     "score": 0.91
+    },
+    {
+     "box": [
+      1749,
+      317,
+      1995,
+      343
+     ],
+     "text": "Performance Stats",
+     "score": 0.89
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "box": [
+    847,
+    284,
+    1033,
+    317
+   ],
+   "n_lines": 1,
+   "line_h": 33.0,
+   "pitch": null,
+   "color": "white",
+   "text": "SELECT",
+   "lines": [
+    {
+     "box": [
+      847,
+      284,
+      1033,
+      317
+     ],
+     "text": "SELECT",
+     "score": 0.77
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "box": [
+    1107,
+    285,
+    1308,
+    319
+   ],
+   "n_lines": 1,
+   "line_h": 34.0,
+   "pitch": null,
+   "color": "cyan",
+   "text": "ACTORS",
+   "lines": [
+    {
+     "box": [
+      1107,
+      285,
+      1308,
+      319
+     ],
+     "text": "ACTORS",
+     "score": 0.79
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "box": [
+    1390,
+    321,
+    1552,
+    348
+   ],
+   "n_lines": 1,
+   "line_h": 27.0,
+   "pitch": null,
+   "color": "white",
+   "text": "ANDERSON",
+   "lines": [
+    {
+     "box": [
+      1390,
+      321,
+      1552,
+      348
+     ],
+     "text": "ANDERSON",
+     "score": 0.85
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "box": [
+    994,
+    345,
+    1059,
+    365
+   ],
+   "n_lines": 1,
+   "line_h": 20.0,
+   "pitch": null,
+   "color": "white",
+   "text": "BRYCE",
+   "lines": [
+    {
+     "box": [
+      994,
+      345,
+      1059,
+      365
+     ],
+     "text": "BRYCE",
+     "score": 0.82
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "box": [
+    1657,
+    380,
+    2021,
+    466
+   ],
+   "n_lines": 3,
+   "line_h": 25.7,
+   "pitch": 29.5,
+   "color": "white",
+   "text": "A reference for the selected Actor, as well as a quick look at their current [c]Performance Stat Graph.[/c]",
+   "lines": [
+    {
+     "box": [
+      1658,
+      380,
+      2021,
+      405
+     ],
+     "text": "A reference for the selected Actor,",
+     "score": 0.89
+    },
+    {
+     "box": [
+      1658,
+      410,
+      1977,
+      435
+     ],
+     "text": "as well as a quick look at their",
+     "score": 0.87
+    },
+    {
+     "box": [
+      1657,
+      439,
+      2006,
+      466
+     ],
+     "text": "current Performance Stat Graph.",
+     "score": 0.91
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "box": [
+    870,
+    430,
+    929,
+    447
+   ],
+   "n_lines": 1,
+   "line_h": 17.0,
+   "pitch": null,
+   "color": "white",
+   "text": "DEREK",
+   "lines": [
+    {
+     "box": [
+      870,
+      430,
+      929,
+      447
+     ],
+     "text": "DEREK",
+     "score": 0.75
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "box": [
+    1143,
+    433,
+    1170,
+    447
+   ],
+   "n_lines": 1,
+   "line_h": 14.0,
+   "pitch": null,
+   "color": "white",
+   "text": "EO",
+   "lines": [
+    {
+     "box": [
+      1143,
+      433,
+      1170,
+      447
+     ],
+     "text": "EO",
+     "score": 0.64
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "box": [
+    69,
+    506,
+    384,
+    683
+   ],
+   "n_lines": 6,
+   "line_h": 25.2,
+   "pitch": 30.0,
+   "color": "white",
+   "text": "As each film is assigned, you can then create another [c]Film Slot,[/c] or assign a partner to an existing Slot.Additionally,all Actors can be re-assigned as you wish!",
+   "lines": [
+    {
+     "box": [
+      70,
+      506,
+      373,
+      531
+     ],
+     "text": "As each film is assigned, you",
+     "score": 0.89
+    },
+    {
+     "box": [
+      70,
+      537,
+      377,
+      560
+     ],
+     "text": "can then create another Film",
+     "score": 0.89
+    },
+    {
+     "box": [
+      69,
+      567,
+      384,
+      592
+     ],
+     "text": "Slot, or assign a partner to an",
+     "score": 0.92
+    },
+    {
+     "box": [
+      70,
+      598,
+      378,
+      621
+     ],
+     "text": "existing Slot.Additionally,all",
+     "score": 0.9
+    },
+    {
+     "box": [
+      70,
+      625,
+      376,
+      653
+     ],
+     "text": "Actors can be re-assigned as",
+     "score": 0.9
+    },
+    {
+     "box": [
+      69,
+      656,
+      172,
+      683
+     ],
+     "text": "you wish!",
+     "score": 0.88
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "box": [
+    1008,
+    514,
+    1047,
+    532
+   ],
+   "n_lines": 1,
+   "line_h": 18.0,
+   "pitch": null,
+   "color": "white",
+   "text": "ACE",
+   "lines": [
+    {
+     "box": [
+      1008,
+      514,
+      1047,
+      532
+     ],
+     "text": "ACE",
+     "score": 0.74
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "box": [
+    1738,
+    574,
+    1913,
+    601
+   ],
+   "n_lines": 1,
+   "line_h": 27.0,
+   "pitch": null,
+   "color": "cyan",
+   "text": "Oracle Phone",
+   "lines": [
+    {
+     "box": [
+      1738,
+      574,
+      1913,
+      601
+     ],
+     "text": "Oracle Phone",
+     "score": 0.86
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "box": [
+    1126,
+    599,
+    1180,
+    616
+   ],
+   "n_lines": 1,
+   "line_h": 17.0,
+   "pitch": null,
+   "color": "white",
+   "text": "AVAN",
+   "lines": [
+    {
+     "box": [
+      1126,
+      599,
+      1180,
+      616
+     ],
+     "text": "AVAN",
+     "score": 0.78
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "box": [
+    1685,
+    633,
+    1963,
+    771
+   ],
+   "n_lines": 5,
+   "line_h": 23.0,
+   "pitch": 29.2,
+   "color": "white",
+   "text": "[c]AccessyourOraclePhone[/c] if you need any quick references or [c]help! Note - this feature is not available in the Jock Studio Demo.[/c]",
+   "lines": [
+    {
+     "box": [
+      1688,
+      633,
+      1963,
+      658
+     ],
+     "text": "AccessyourOraclePhone",
+     "score": 0.9
+    },
+    {
+     "box": [
+      1688,
+      663,
+      1910,
+      689
+     ],
+     "text": "if you need any quick",
+     "score": 0.75
+    },
+    {
+     "box": [
+      1688,
+      695,
+      1893,
+      718
+     ],
+     "text": "references or help!",
+     "score": 0.9
+    },
+    {
+     "box": [
+      1688,
+      731,
+      1887,
+      751
+     ],
+     "text": "Note - this feature is not",
+     "score": 0.89
+    },
+    {
+     "box": [
+      1685,
+      750,
+      1960,
+      771
+     ],
+     "text": "available in the Jock Studio Demo.",
+     "score": 0.89
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "box": [
+    994,
+    683,
+    1059,
+    702
+   ],
+   "n_lines": 1,
+   "line_h": 19.0,
+   "pitch": null,
+   "color": "white",
+   "text": "ZAYNE",
+   "lines": [
+    {
+     "box": [
+      994,
+      683,
+      1059,
+      702
+     ],
+     "text": "ZAYNE",
+     "score": 0.82
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "box": [
+    157,
+    730,
+    376,
+    819
+   ],
+   "n_lines": 4,
+   "line_h": 22.5,
+   "pitch": 23.0,
+   "color": "white",
+   "text": "Pressthis buttontoreseta [c]Film Slot,[/c] clearing the pairing and freeing up the selected Actors.",
+   "lines": [
+    {
+     "box": [
+      159,
+      730,
+      376,
+      752
+     ],
+     "text": "Pressthis buttontoreseta",
+     "score": 0.89
+    },
+    {
+     "box": [
+      159,
+      752,
+      337,
+      776
+     ],
+     "text": "Film Slot, clearing the",
+     "score": 0.84
+    },
+    {
+     "box": [
+      157,
+      775,
+      366,
+      799
+     ],
+     "text": "pairing and freeing up the",
+     "score": 0.9
+    },
+    {
+     "box": [
+      157,
+      799,
+      287,
+      819
+     ],
+     "text": "selected Actors.",
+     "score": 0.87
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "box": [
+    988,
+    869,
+    1070,
+    896
+   ],
+   "n_lines": 1,
+   "line_h": 27.0,
+   "pitch": null,
+   "color": "white",
+   "text": "NEXT",
+   "lines": [
+    {
+     "box": [
+      988,
+      869,
+      1070,
+      896
+     ],
+     "text": "NEXT",
+     "score": 0.69
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "box": [
+    1353,
+    908,
+    1950,
+    963
+   ],
+   "n_lines": 2,
+   "line_h": 24.5,
+   "pitch": 29.0,
+   "color": "white",
+   "text": "ProceedtoFilmStageSelectionScreen.AThisbuttonis [c]notavailable[/c] until all Actors havebeenassigned afilm!",
+   "lines": [
+    {
+     "box": [
+      1355,
+      908,
+      1950,
+      931
+     ],
+     "text": "ProceedtoFilmStageSelectionScreen.AThisbuttonis",
+     "score": 0.91
+    },
+    {
+     "box": [
+      1353,
+      937,
+      1937,
+      963
+     ],
+     "text": "notavailable until all Actors havebeenassigned afilm!",
+     "score": 0.89
+    }
+   ]
+  }
+ ]
+}

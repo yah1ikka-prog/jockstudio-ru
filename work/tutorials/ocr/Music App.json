@@ -1,0 +1,833 @@
+{
+ "name": "Music App",
+ "size": [
+  2048,
+  1024
+ ],
+ "paragraphs": [
+  {
+   "id": 0,
+   "box": [
+    177,
+    43,
+    1069,
+    106
+   ],
+   "n_lines": 2,
+   "line_h": 27.0,
+   "pitch": 36.0,
+   "color": "white",
+   "text": "Ready to jam out to some tunes? Available on the home screen of your [c]Oracle Phone,[/c] the [c]Music App[/c] lets you listen to [c]all the original soundtracks[/c] in the game!",
+   "lines": [
+    {
+     "box": [
+      177,
+      43,
+      1069,
+      70
+     ],
+     "text": "Ready to jam out to some tunes? Available on the home screen of your Oracle Phone,",
+     "score": 0.92
+    },
+    {
+     "box": [
+      177,
+      79,
+      943,
+      106
+     ],
+     "text": "the Music App lets you listen to all the original soundtracks in the game!",
+     "score": 0.92
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "box": [
+    1369,
+    66,
+    1574,
+    93
+   ],
+   "n_lines": 1,
+   "line_h": 27.0,
+   "pitch": null,
+   "color": "cyan",
+   "text": "FavoriteTracks",
+   "lines": [
+    {
+     "box": [
+      1369,
+      66,
+      1574,
+      93
+     ],
+     "text": "FavoriteTracks",
+     "score": 0.91
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "box": [
+    1438,
+    132,
+    1977,
+    160
+   ],
+   "n_lines": 1,
+   "line_h": 28.0,
+   "pitch": null,
+   "color": "white",
+   "text": "Toggletoadd orremoveatrack [c]fromFavorites list.[/c]",
+   "lines": [
+    {
+     "box": [
+      1438,
+      132,
+      1977,
+      160
+     ],
+     "text": "Toggletoadd orremoveatrack fromFavorites list.",
+     "score": 0.89
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "box": [
+    85,
+    199,
+    260,
+    225
+   ],
+   "n_lines": 1,
+   "line_h": 26.0,
+   "pitch": null,
+   "color": "cyan",
+   "text": "Track Details",
+   "lines": [
+    {
+     "box": [
+      85,
+      199,
+      260,
+      225
+     ],
+     "text": "Track Details",
+     "score": 0.89
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "box": [
+    44,
+    255,
+    365,
+    398
+   ],
+   "n_lines": 5,
+   "line_h": 24.2,
+   "pitch": 30.0,
+   "color": "white",
+   "text": "[c]Track Details[/c] for the currently playing track,including the track'stitle,composer,and track navigation buttons,as described in the [c]Legend.[/c]",
+   "lines": [
+    {
+     "box": [
+      46,
+      255,
+      365,
+      281
+     ],
+     "text": "Track Details for the currently",
+     "score": 0.88
+    },
+    {
+     "box": [
+      46,
+      287,
+      331,
+      310
+     ],
+     "text": "playing track,including the",
+     "score": 0.92
+    },
+    {
+     "box": [
+      44,
+      315,
+      334,
+      339
+     ],
+     "text": "track'stitle,composer,and",
+     "score": 0.87
+    },
+    {
+     "box": [
+      44,
+      344,
+      338,
+      369
+     ],
+     "text": "track navigation buttons,as",
+     "score": 0.89
+    },
+    {
+     "box": [
+      44,
+      375,
+      304,
+      398
+     ],
+     "text": "described in the Legend.",
+     "score": 0.88
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "box": [
+    1752,
+    280,
+    1886,
+    310
+   ],
+   "n_lines": 1,
+   "line_h": 30.0,
+   "pitch": null,
+   "color": "cyan",
+   "text": "Track List",
+   "lines": [
+    {
+     "box": [
+      1752,
+      280,
+      1886,
+      310
+     ],
+     "text": "Track List",
+     "score": 0.81
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "box": [
+    927,
+    305,
+    966,
+    319
+   ],
+   "n_lines": 1,
+   "line_h": 14.0,
+   "pitch": null,
+   "color": "white",
+   "text": "GRACLE",
+   "lines": [
+    {
+     "box": [
+      927,
+      305,
+      966,
+      319
+     ],
+     "text": "GRACLE",
+     "score": 0.69
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "box": [
+    986,
+    334,
+    1069,
+    364
+   ],
+   "n_lines": 1,
+   "line_h": 30.0,
+   "pitch": null,
+   "color": "white",
+   "text": "MUSIC",
+   "lines": [
+    {
+     "box": [
+      986,
+      334,
+      1069,
+      364
+     ],
+     "text": "MUSIC",
+     "score": 0.74
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "box": [
+    1706,
+    348,
+    2012,
+    552
+   ],
+   "n_lines": 7,
+   "line_h": 25.4,
+   "pitch": 29.2,
+   "color": "white",
+   "text": "[c]TheTrack List[/c] is ascrollable list of all music in game You can [c]click[/c] on any of these tracks to start playing them, and when one track ends, the next track will play automatically.",
+   "lines": [
+    {
+     "box": [
+      1708,
+      348,
+      2012,
+      372
+     ],
+     "text": "TheTrack List is ascrollable",
+     "score": 0.9
+    },
+    {
+     "box": [
+      1707,
+      377,
+      1961,
+      403
+     ],
+     "text": "list of all music in game",
+     "score": 0.85
+    },
+    {
+     "box": [
+      1707,
+      407,
+      1948,
+      433
+     ],
+     "text": "You can click on any of",
+     "score": 0.91
+    },
+    {
+     "box": [
+      1706,
+      436,
+      2002,
+      462
+     ],
+     "text": "these tracks to start playing",
+     "score": 0.93
+    },
+    {
+     "box": [
+      1707,
+      467,
+      1981,
+      490
+     ],
+     "text": "them, and when one track",
+     "score": 0.87
+    },
+    {
+     "box": [
+      1707,
+      495,
+      1961,
+      519
+     ],
+     "text": "ends, the next track will",
+     "score": 0.87
+    },
+    {
+     "box": [
+      1706,
+      523,
+      1906,
+      552
+     ],
+     "text": "play automatically.",
+     "score": 0.79
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "box": [
+    923,
+    400,
+    1029,
+    438
+   ],
+   "n_lines": 2,
+   "line_h": 16.0,
+   "pitch": 23.0,
+   "color": "white",
+   "text": "ice'sTheme HMNK",
+   "lines": [
+    {
+     "box": [
+      932,
+      400,
+      1029,
+      417
+     ],
+     "text": "ice'sTheme",
+     "score": 0.75
+    },
+    {
+     "box": [
+      923,
+      423,
+      957,
+      438
+     ],
+     "text": "HMNK",
+     "score": 0.79
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "box": [
+    1308,
+    431,
+    1503,
+    457
+   ],
+   "n_lines": 1,
+   "line_h": 26.0,
+   "pitch": null,
+   "color": "cyan",
+   "text": "TrackDuration",
+   "lines": [
+    {
+     "box": [
+      1308,
+      431,
+      1503,
+      457
+     ],
+     "text": "TrackDuration",
+     "score": 0.89
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "box": [
+    208,
+    494,
+    412,
+    521
+   ],
+   "n_lines": 1,
+   "line_h": 27.0,
+   "pitch": null,
+   "color": "cyan",
+   "text": "Sorting Options",
+   "lines": [
+    {
+     "box": [
+      208,
+      494,
+      412,
+      521
+     ],
+     "text": "Sorting Options",
+     "score": 0.89
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "box": [
+    939,
+    510,
+    976,
+    524
+   ],
+   "n_lines": 1,
+   "line_h": 14.0,
+   "pitch": null,
+   "color": "white",
+   "text": "DEFAULT",
+   "lines": [
+    {
+     "box": [
+      939,
+      510,
+      976,
+      524
+     ],
+     "text": "DEFAULT",
+     "score": 0.86
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "box": [
+    1069,
+    510,
+    1100,
+    525
+   ],
+   "n_lines": 1,
+   "line_h": 15.0,
+   "pitch": null,
+   "color": "cyan",
+   "text": "FAVOU",
+   "lines": [
+    {
+     "box": [
+      1069,
+      510,
+      1100,
+      525
+     ],
+     "text": "FAVOU",
+     "score": 0.78
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "box": [
+    1012,
+    511,
+    1041,
+    526
+   ],
+   "n_lines": 1,
+   "line_h": 15.0,
+   "pitch": null,
+   "color": "white",
+   "text": "A-2",
+   "lines": [
+    {
+     "box": [
+      1012,
+      511,
+      1041,
+      526
+     ],
+     "text": "A-2",
+     "score": 0.58
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "box": [
+    164,
+    555,
+    467,
+    610
+   ],
+   "n_lines": 2,
+   "line_h": 25.5,
+   "pitch": 30.0,
+   "color": "white",
+   "text": "There are three ways to sort the tracks:",
+   "lines": [
+    {
+     "box": [
+      167,
+      555,
+      467,
+      581
+     ],
+     "text": "There are three ways to sort",
+     "score": 0.88
+    },
+    {
+     "box": [
+      164,
+      585,
+      283,
+      610
+     ],
+     "text": "the tracks:",
+     "score": 0.85
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "box": [
+    163,
+    643,
+    479,
+    874
+   ],
+   "n_lines": 8,
+   "line_h": 24.4,
+   "pitch": 29.1,
+   "color": "white",
+   "text": "[c]Default[/c] -Original Playlist Order A-Z-AlphabeticalTrack Title Order [c]Favorites-PlacesFavorite[/c] Tracks on top and all the rest below,inAlphabeticalTrack Title Order.",
+   "lines": [
+    {
+     "box": [
+      176,
+      643,
+      462,
+      668
+     ],
+     "text": "Default -Original Playlist",
+     "score": 0.86
+    },
+    {
+     "box": [
+      164,
+      671,
+      231,
+      698
+     ],
+     "text": "Order",
+     "score": 0.76
+    },
+    {
+     "box": [
+      163,
+      702,
+      452,
+      725
+     ],
+     "text": "A-Z-AlphabeticalTrack",
+     "score": 0.91
+    },
+    {
+     "box": [
+      167,
+      731,
+      282,
+      755
+     ],
+     "text": "Title Order",
+     "score": 0.84
+    },
+    {
+     "box": [
+      169,
+      763,
+      479,
+      783
+     ],
+     "text": "Favorites-PlacesFavorite",
+     "score": 0.91
+    },
+    {
+     "box": [
+      166,
+      790,
+      477,
+      816
+     ],
+     "text": "Tracks on top and all the rest",
+     "score": 0.87
+    },
+    {
+     "box": [
+      166,
+      821,
+      465,
+      844
+     ],
+     "text": "below,inAlphabeticalTrack",
+     "score": 0.89
+    },
+    {
+     "box": [
+      166,
+      847,
+      289,
+      874
+     ],
+     "text": "Title Order.",
+     "score": 0.92
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "box": [
+    1732,
+    714,
+    1821,
+    738
+   ],
+   "n_lines": 1,
+   "line_h": 24.0,
+   "pitch": null,
+   "color": "cyan",
+   "text": "Legend",
+   "lines": [
+    {
+     "box": [
+      1732,
+      714,
+      1821,
+      738
+     ],
+     "text": "Legend",
+     "score": 0.8
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "box": [
+    684,
+    751,
+    731,
+    777
+   ],
+   "n_lines": 1,
+   "line_h": 26.0,
+   "pitch": null,
+   "color": "white",
+   "text": "ACE",
+   "lines": [
+    {
+     "box": [
+      684,
+      751,
+      731,
+      777
+     ],
+     "text": "ACE",
+     "score": 0.69
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "box": [
+    1833,
+    766,
+    1938,
+    789
+   ],
+   "n_lines": 1,
+   "line_h": 23.0,
+   "pitch": null,
+   "color": "white",
+   "text": "Play / Pause",
+   "lines": [
+    {
+     "box": [
+      1833,
+      766,
+      1938,
+      789
+     ],
+     "text": "Play / Pause",
+     "score": 0.83
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "box": [
+    1833,
+    824,
+    1896,
+    848
+   ],
+   "n_lines": 1,
+   "line_h": 24.0,
+   "pitch": null,
+   "color": "white",
+   "text": "Shuffle",
+   "lines": [
+    {
+     "box": [
+      1833,
+      824,
+      1896,
+      848
+     ],
+     "text": "Shuffle",
+     "score": 0.74
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "box": [
+    1832,
+    884,
+    1896,
+    911
+   ],
+   "n_lines": 1,
+   "line_h": 27.0,
+   "pitch": null,
+   "color": "white",
+   "text": "Repeat",
+   "lines": [
+    {
+     "box": [
+      1832,
+      884,
+      1896,
+      911
+     ],
+     "text": "Repeat",
+     "score": 0.81
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "box": [
+    1514,
+    891,
+    1537,
+    898
+   ],
+   "n_lines": 1,
+   "line_h": 7.0,
+   "pitch": null,
+   "color": "white",
+   "text": "levelop",
+   "lines": [
+    {
+     "box": [
+      1514,
+      891,
+      1537,
+      898
+     ],
+     "text": "levelop",
+     "score": 0.7
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "box": [
+    1834,
+    946,
+    1904,
+    967
+   ],
+   "n_lines": 1,
+   "line_h": 21.0,
+   "pitch": null,
+   "color": "white",
+   "text": "Favorite",
+   "lines": [
+    {
+     "box": [
+      1834,
+      946,
+      1904,
+      967
+     ],
+     "text": "Favorite",
+     "score": 0.87
+    }
+   ]
+  }
+ ]
+}
