@@ -64,4 +64,22 @@ Python: .venv (3.13, UnityPy 1.25.2) — под 3.15 нет сборок UnityPy
   Чтобы их перевести, нужно заодно менять строки в DLL.
 - Субтитры вступительного ролика вшиты в видео — текстом не правятся.
 - SoccerLeague-Italic заменён прямым Roboto Slab (без наклона).
-- Сборка русификатора для раздачи (установщик без Python) не делалась.
+
+РАЗДАЧА ИГРОКАМ (архив в Releases на GitHub)
+- tools\make_release.py: накладки картинок обучения (tools\tut_overlay.py -> tutorials_overlay\) -> чистая сборка ->
+  work\release.json (файлы игры версии 2.1: размер и SHA-256 оригинала и собранного файла) -> .release\JockStudio_RU_v<версия>.zip.
+  Нужен .tools\python-embed.zip — официальный python-3.13.x-embed-amd64.zip с python.org.
+- В архиве: installer\*.bat и ПРОЧТИ.txt, python\ (переносной Python + UnityPy и Pillow с зависимостями),
+  app\ (tools\install.py, build.py, catalog.py, quiz.py, ui_prepare.py; translation\*.txt; fonts\out — готовые шрифты;
+  tutorials_overlay; work\index.jsonl, ui.json, src\ui.json, scripts.json, tutorials\index.json, release.json).
+  Файлов игры в архиве нет: картинки обучения идут накладками (только изменённые точки), шрифты — свои.
+- tools\install.py у игрока: ищет игру в Steam, сверяет все 103 файла с release.json, копирует оригиналы в папку игры
+  RU_backup, собирает (build.run с JOCKSTUDIO_BACKUP / JOCKSTUDIO_BUILD), ставит, пишет RU_backup\installed.json.
+  «Наш» файл = совпал с installed.json, «оригинал» = совпал с release.json, остальное не трогает. --remove возвращает оригиналы.
+- Проверка перед выкладкой: work\test_release.py (install | remove | fake | nopython) и work\verify_install.py (built | orig).
+  27.12.2026: установка, переустановка поверх, удаление — файлы в игре побайтно совпали со сборкой автора и с оригиналами.
+- У автора игра теперь стоит через установщик (оригиналы и в RU_backup, и в work\orig). Перед tools\build.py --install
+  сначала «Удалить русификатор.bat», иначе установщик потом сочтёт файлы чужими.
+- ВАЖНО: tools\merge_all.py пересобирает translation\*.txt из черновиков parts\. Правки вносить через translation\fixes.txt
+  (или в parts\), а не руками в готовые файлы: merge их затрёт. До 27.12.2026 merge_all не применял fixes.txt к ui — исправлено.
+- Новая версия перевода: поднять VERSION в tools\make_release.py и версию в installer\ПРОЧТИ.txt и README.md.

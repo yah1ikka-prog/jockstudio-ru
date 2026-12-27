@@ -9,10 +9,13 @@ GAME = os.environ.get("JOCKSTUDIO_DATA", r"E:\SteamLibrary\steamapps\common\Jock
 AA = os.path.join(GAME, "StreamingAssets", "aa", "StandaloneWindows64")
 CATALOG = os.path.join(GAME, "StreamingAssets", "aa", "catalog.bin")
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-ORIG = os.path.join(ROOT, "work", "orig")
-BUILD = os.path.join(ROOT, "build", "StreamingAssets", "aa", "StandaloneWindows64")
+# Установщик задаёт JOCKSTUDIO_BACKUP (резервные копии рядом с игрой) и JOCKSTUDIO_BUILD (временная сборка);
+# без них всё лежит в папке проекта, как при разработке.
+ORIG = os.environ.get("JOCKSTUDIO_BACKUP") or os.path.join(ROOT, "work", "orig")
+BUILD_ROOT = os.environ.get("JOCKSTUDIO_BUILD") or os.path.join(ROOT, "build")
+BUILD = os.path.join(BUILD_ROOT, "StreamingAssets", "aa", "StandaloneWindows64")
 CATALOG_ORIG = os.path.join(ORIG, "catalog.bin")
-REGISTRY = os.path.join(ROOT, "work", "patched.json")
+REGISTRY = os.path.join(ORIG, "patched.json") if os.environ.get("JOCKSTUDIO_BACKUP") else os.path.join(ROOT, "work", "patched.json")
 
 
 def original(bundle):

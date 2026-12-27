@@ -288,7 +288,7 @@ Health App
 
 #u48 m_text
 Nom
-Ням
+Nom
 
 #u49 m_text
 gameplay
@@ -1620,7 +1620,7 @@ Settings
 
 #u195 m_text
 IO
-IO
+Ио
 
 #u196 m_text
 Main Menu

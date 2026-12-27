@@ -14,7 +14,9 @@ for name in names:
     probs = [l for l in lines[2:] if "ТЕГИ" in l or "НЕ ПЕРЕВЕДЕНО" in l]
     for l in (lines[1:] if verbose else probs[:12]):
         print("   ", l)
+    # термины и точечные правки из fixes.txt нужны и интерфейсу: без них merge откатывает их к черновику
+    d = "-"
     if name != "ui":
         d = subprocess.run([sys.executable, os.path.join(T, "dupes.py"), name, "--fix"], capture_output=True, text=True, encoding="utf-8").stdout
-        f = subprocess.run([sys.executable, os.path.join(T, "termfix.py"), name], capture_output=True, text=True, encoding="utf-8").stdout
-        print("    повторы:", d.strip().split("\n")[-1], "| термины:", f.strip().split("\n")[-1])
+    f = subprocess.run([sys.executable, os.path.join(T, "termfix.py"), name], capture_output=True, text=True, encoding="utf-8").stdout
+    print("    повторы:", d.strip().split("\n")[-1], "| термины:", f.strip().split("\n")[-1])

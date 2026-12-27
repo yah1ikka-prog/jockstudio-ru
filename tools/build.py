@@ -39,7 +39,7 @@ FONT_PLAN = {
 }
 GAME_DATA = os.path.join(catalog.GAME, "data.unity3d")
 DATA_ORIG = os.path.join(catalog.ORIG, "data.unity3d")
-DATA_BUILD = os.path.join(ROOT, "build", "data.unity3d")
+DATA_BUILD = os.path.join(catalog.BUILD_ROOT, "data.unity3d")
 # бандл, из которого берётся описание структуры TMP_FontAsset (в data.unity3d его нет)
 FONT_ASSET_SAMPLE = "f6dce504ac4b15f5a61d9d1fb59ca603.bundle"
 
@@ -63,6 +63,7 @@ def build_data():
     import shutil
     import UnityPy
     os.makedirs(catalog.ORIG, exist_ok=True)
+    os.makedirs(catalog.BUILD_ROOT, exist_ok=True)
     if not os.path.exists(DATA_ORIG):
         shutil.copy2(GAME_DATA, DATA_ORIG)
     nodes = None
@@ -121,12 +122,12 @@ def load_tl(path):
 
 def make_font(target):
     """Статический шрифт нужной жирности, подогнанный по высоте прописных к оригиналу."""
+    dst = os.path.join(OUT, target + ".ttf")
+    if os.path.exists(dst):   # готовый шрифт (в установщике лежат только готовые, fontTools там нет)
+        return open(dst, "rb").read()
     from fontTools.ttLib import TTFont
     from fontTools.pens.boundsPen import BoundsPen
     from fontTools.varLib import instancer
-    dst = os.path.join(OUT, target + ".ttf")
-    if os.path.exists(dst):
-        return open(dst, "rb").read()
 
     def cap_height(font):
         gs = font.getGlyphSet(); pen = BoundsPen(gs)
@@ -149,7 +150,27 @@ def make_font(target):
 # перерисованные картинки обучения: work/tutorials/out/<имя>.png, список бандлов — work/tutorials/index.json
 TUT_OUT = os.path.join(ROOT, "work", "tutorials", "out")
 _tut_index = os.path.join(ROOT, "work", "tutorials", "index.json")
-TUT_BUNDLES = {x["bundle"] for x in json.load(open(_tut_index, encoding="utf-8"))} if os.path.exists(_tut_index) and os.path.isdir(TUT_OUT) else set()
+# в установщике вместо готовых картинок лежат «накладки» (tools/tut_overlay.py): только изменённые точки
+TUT_OVERLAY = os.path.join(ROOT, "tutorials_overlay")
+TUT_BUNDLES = {x["bundle"] for x in json.load(open(_tut_index, encoding="utf-8"))} if os.path.exists(_tut_index) and (os.path.isdir(TUT_OUT) or os.path.isdir(TUT_OVERLAY)) else set()
+
+
+def tutorial_image(name, tex):
+    """Новая картинка обучения для текстуры tex или None: готовая из work/tutorials/out либо оригинал + накладка."""
+    from PIL import Image
+    png = os.path.join(TUT_OUT, name + ".png")
+    if os.path.exists(png):
+        return Image.open(png).convert("RGBA")
+    ov = os.path.join(TUT_OVERLAY, name + ".png")
+    if not os.path.exists(ov):
+        return None
+    over = Image.open(ov).convert("RGBA")
+    base = tex.image.convert("RGBA")
+    if over.size != base.size:
+        return over   # размер не совпал — пусть вызывающий код сообщит об этом
+    out = Image.composite(over.convert("RGB"), base.convert("RGB"), over.getchannel("A")).convert("RGBA")
+    out.putalpha(base.getchannel("A"))
+    return out
 
 
 def _patch_unitypy():
@@ -274,11 +295,10 @@ def build_bundle(args):
                 o.save_typetree(t); stat["font"] += 1
             continue
         if tname == "Texture2D" and bundle in TUT_BUNDLES:
-            png = os.path.join(TUT_OUT, (o.peek_name() or "") + ".png")
-            if os.path.exists(png):
-                from PIL import Image
+            name = o.peek_name() or ""
+            if os.path.exists(os.path.join(TUT_OUT, name + ".png")) or os.path.exists(os.path.join(TUT_OVERLAY, name + ".png")):
                 d = o.read()
-                img = Image.open(png).convert("RGBA")
+                img = tutorial_image(name, d)
                 if img.size == (d.m_Width, d.m_Height):
                     d.image = img; d.save(); stat["ui"] += 1
                 else:
@@ -349,7 +369,14 @@ def main():
             import shutil
             shutil.copy2(DATA_ORIG, GAME_DATA); print("возвращён data.unity3d")
         return
-    install = "--install" in sys.argv
+    run(install="--install" in sys.argv, data="--no-data" not in sys.argv)
+
+
+def run(install=False, data=True, only=None, print=print, progress=None):
+    """Собирает перевод и, если install, кладёт его в игру.
+    only — имена бандлов, которыми ограничиться (установщик берёт список из work/release.json);
+    print — куда писать подробности; progress(готово, всего) зовётся после каждого бандла.
+    Возвращает {"built": [...], "warnings": [...], "stat": {...}, "data": {...} или None}."""
     manifest = json.load(open(os.path.join(ROOT, "work", "scripts.json"), encoding="utf-8"))
     index = [json.loads(l) for l in open(os.path.join(ROOT, "work", "index.jsonl"), encoding="utf-8")]
 
@@ -399,26 +426,32 @@ def main():
 
     extra = {quiz.BUNDLE} if os.path.exists(os.path.join(TL, "quiz.txt")) else set()
     todo = sorted(set(scripts) | set(ui_objs) | font_bundles | extra | TUT_BUNDLES)
+    if only is not None:
+        todo = [b for b in todo if b in only]
     jobs = [(b, scripts.get(b, {}), ui_objs.get(b, set()), ui_tl if b in ui_objs else {}) for b in todo]
-    built = []; tot = {"script": 0, "ui": 0, "font": 0, "atlas": 0, "var": 0}
-    with ProcessPoolExecutor(12) as ex:
-        for bundle, changed, stat, warn in ex.map(build_bundle, jobs, chunksize=4):
+    built = []; warnings = []; tot = {"script": 0, "ui": 0, "font": 0, "atlas": 0, "var": 0}
+    with ProcessPoolExecutor(max(1, min(12, os.cpu_count() or 4))) as ex:
+        for n, (bundle, changed, stat, warn) in enumerate(ex.map(build_bundle, jobs, chunksize=2), 1):
             for w in warn:
-                print("  !", w)
+                print("  !", w); warnings.append(w)
             if changed:
                 built.append(bundle)
                 for k in tot:
                     tot[k] += stat[k]
+            if progress:
+                progress(n, len(jobs))
     print(f"собрано бандлов: {len(built)}; реплик сценария {tot['script']}, строк интерфейса {tot['ui']}, шрифтов {tot['font']}, атласов {tot['atlas']}, подписей и локаций {tot['var']}")
-    if install and built:
-        print("установлено; проверка CRC отключена для", catalog.install(built), "бандлов")
-    if "--no-data" not in sys.argv:
+    ds = None
+    if data:   # сначала собирается всё, потом ставится: при сбое сборки игра остаётся нетронутой
         ds = build_data()
         print(f"data.unity3d: документов {ds['text']}, шрифтов {ds['font']}, атласов {ds['atlas']}; размер {os.path.getsize(DATA_BUILD)} (оригинал {os.path.getsize(DATA_ORIG)})")
-        if install:
-            import shutil
-            shutil.copy2(DATA_BUILD, GAME_DATA); print("data.unity3d установлен")
+    if install and built:
+        print("установлено; проверка CRC отключена для", catalog.install(built), "бандлов")
+    if install and data:
+        import shutil
+        shutil.copy2(DATA_BUILD, GAME_DATA); print("data.unity3d установлен")
     print(f"переведено {done}/{total} реплик сюжета ({100 * done / max(total, 1):.1f}%)")
+    return {"built": built, "warnings": warnings, "stat": tot, "data": ds}
 
 
 if __name__ == "__main__":
