@@ -91,45 +91,14 @@
 
 - `Установить русификатор.bat`, `Удалить русификатор.bat` — запуск установки и удаления;
 - `ПРОЧТИ.txt` — короткая инструкция;
-- `app\` — установщик (открытый код на Python, тот же, что в этом репозитории) и перевод;
+- `app\` — установщик (открытый код на Python) и перевод;
 - `python\` — официальная переносная сборка Python с python.org.
 
 Установщик меняет 101 файл с ресурсами в `JockStudio_Data\StreamingAssets\aa\StandaloneWindows64`, список ресурсов `catalog.bin` рядом с ними и `JockStudio_Data\data.unity3d`. Перед этим он сверяет каждый из них с оригиналом версии 2.1.
 
-## Для тех, кто хочет править перевод
-
-Весь перевод и инструменты лежат в этом репозитории:
-
-- `translation\` — перевод. Сюжет и интерфейс: блоки «номер / английский / русский». `tutorials\` — тексты для картинок обучения.
-- `glossary.txt` — словарь и правила стиля.
-- `tools\` — инструменты: извлечение текста из игры, сборка, проверки, установщик (`install.py`) и сборка архива (`make_release.py`).
-- `installer\` — файлы, которые кладутся в корень архива.
-- `fonts\src\` — шрифты (Sofia Sans, Roboto Slab, Montserrat) и их лицензии.
-- `work\` — рабочая папка; почти всё в ней создаётся инструментами и в репозиторий не попадает. `work\release.json` — список файлов игры версии 2.1 с контрольными суммами, по нему установщик узнаёт версию.
-
-Сборка из исходников (Windows, Python 3.13, игра закрыта):
-
-```
-python -m venv .venv
-.venv\Scripts\pip install -r requirements.txt
-$env:JOCKSTUDIO_DATA = "D:\Games\Jock Studio Demo\JockStudio_Data"   # папка JockStudio_Data вашей копии игры
-
-.venv\Scripts\python tools\index.py          # опись файлов игры
-.venv\Scripts\python tools\extract.py        # сценарии
-.venv\Scripts\python tools\extract_ui.py     # интерфейс
-.venv\Scripts\python tools\ui_prepare.py
-.venv\Scripts\python tools\quiz.py           # опрос
-.venv\Scripts\python tools\fonts_get.py      # шрифты
-.venv\Scripts\python tools\tut_extract.py    # картинки обучения
-.venv\Scripts\python tools\tut_render.py
-.venv\Scripts\python tools\build.py --install
-```
-
-Оригиналы при такой сборке сохраняются в `work\orig`, вернуть игру как была — `tools\build.py --restore`. Архив для игроков собирает `tools\make_release.py`. Сборка из исходников проверена только на машине, где русификатор делался; как всё устроено, описано в `work\СОСТОЯНИЕ.txt`.
-
 ## Права
 
-Jock Studio и все материалы игры принадлежат BLits Games. Это фанатский перевод, он не связан с разработчиками, распространяется бесплатно и не содержит файлов игры. Английский текст в файлах перевода приведён только как основа для сверки.
+Jock Studio и все материалы игры принадлежат BLits Games. Это фанатский перевод, он не связан с разработчиками, распространяется бесплатно и не содержит файлов игры.
 
 ---
 
